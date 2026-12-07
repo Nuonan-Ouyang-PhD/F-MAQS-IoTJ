@@ -1,0 +1,35 @@
+[
+  {
+    "meter_position": "pi4b",
+    "planned": 189,
+    "outcome_counts": {
+      "VALID": 183,
+      "ABORTED_AUTHOR_DECISION": 3,
+      "EXCLUDED": 3
+    },
+    "sealed_full_evidence_sha256": "bb0e4652faed97e9b4a7de36bb3166c866f9cf79808d4c05e70ef501a57357b3",
+    "source_receipt_sha256": "02f95445ae110a758b1f8e008a2b1b1849e3b6bf8bcfc4f04b0e365ba19e30c4"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "planned": 189,
+    "outcome_counts": {
+      "VALID": 187,
+      "EXCLUDED": 2
+    },
+    "sealed_full_evidence_sha256": "520034fce7cd13d6b21f698dba067ef61e9ce2d01ead07beb290ac176389a826",
+    "source_receipt_sha256": "3b6b885199e2076c07287a4de032f37549543f1559c89418b623a037f6fb94bb"
+  },
+  {
+    "meter_position": "pi5",
+    "planned": 189,
+    "outcome_counts": {
+      "VALID": 182,
+      "ABORTED_ORIGINAL_PROTOCOL": 1,
+      "EXCLUDED": 4,
+      "ABORTED_AUTHOR_DECISION": 2
+    },
+    "sealed_full_evidence_sha256": "693b58babc735cfa68809ed922401e61f2e60f65e58e11b1db75e0f488230a7d",
+    "source_receipt_sha256": "64506c298a94936c564a8f8da9808ae9697f485824af51b6145162866978c928"
+  }
+]

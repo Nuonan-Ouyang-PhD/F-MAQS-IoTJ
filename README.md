@@ -19,3 +19,11 @@ python3 -B evidence/verify_full.py
 The verifier checks the archived file digests, detector confusion matrices, simulated records, training and physical trial ledgers, paired intervals, exact sign-flip tests and Holm corrections. The deployed experiment source is identified by the original sealed hashes. This repository archives the reproduction bundle after the trials.
 
 The evidence bundle was sealed before this repository was created. Its repository-verification note describes the provenance available at the time of sealing.
+
+## Additional physical and deployment evidence
+
+The [supplement](supplement/README.md) provides the three separate power phases per valid trial, physical block confusion counts, frozen eligibility addenda, board archive checksums and exact source matches for 27 board/module bindings.
+
+```sh
+python3 -B supplement/verify.py
+```

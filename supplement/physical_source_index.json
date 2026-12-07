@@ -1,0 +1,3314 @@
+[
+  {
+    "meter_position": "pi4b",
+    "slot": 1,
+    "project_relative_source": "runs/20261205T175820_compact_resource_pi4b_101_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "8fd8262f762d66a24cdc88addaa5dc7d5b5dbabf498095f36ce2484614127399"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 4,
+    "project_relative_source": "runs/20261206T000057_compact_resource_pi4b_101_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "31a08e8f2c433d47338f35b315e5103e012b9bd30e1f5c94c81158eaee0731b5"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 5,
+    "project_relative_source": "runs/20261206T000306_compact_resource_pi4b_101_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "9051ca7f0bfc84273b50c251791afe02ed77716298f1bd324a3cb8c96abce973"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 6,
+    "project_relative_source": "runs/20261206T000747_compact_resource_pi4b_101_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "46ec27ce0ea41575cf8b90d36af730d2e61c96bbd2c265ad9d313c5826721dcc"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 7,
+    "project_relative_source": "runs/20261206T001228_compact_resource_pi4b_101_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "375edbf5deecbbb1fbad07ca3ef9fcce06b40d1a90b5e41462e9a96ae8abd452"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 8,
+    "project_relative_source": "runs/20261206T001437_compact_resource_pi4b_101_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "bf14ca7fabc4bfacb8657c53bd8bf1a322dd2c3ae365dcdfd1e9eb5744f7cbc2"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 9,
+    "project_relative_source": "runs/20261206T001918_compact_resource_pi4b_101_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "086baea42867f2446853cd35cfd4c570cbea4a9d8f5921820b15ca2c0d64fe7e"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 10,
+    "project_relative_source": "runs/20261206T002359_compact_resource_pi4b_101_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "dbdffb821bcb173c6579afdfe144df894c99950e3fb9815a53c3679266e15871"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 11,
+    "project_relative_source": "runs/20261206T002607_compact_resource_pi4b_101_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "1a28efd2450b6bae8a45641fc5e7e2ef01bebdd6bf55dc2d75708abea97675a1"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 12,
+    "project_relative_source": "runs/20261206T003048_compact_resource_pi4b_101_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "14ef55e555f103658994622097a28383a4967a5079f58c180c94a444cc87f9c2"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 13,
+    "project_relative_source": "runs/20261206T003530_compact_resource_pi4b_101_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "e8fee44c5f35da7da818ec0b6451a2635c01334b599ac9d5e7c684fbec9f1031"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 14,
+    "project_relative_source": "runs/20261206T003738_compact_resource_pi4b_101_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "b9e8a99b4b4353fdbb0e1ff27a9a1a33f2bcbf9debb416af955f2069e454e923"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 15,
+    "project_relative_source": "runs/20261206T004219_compact_resource_pi4b_101_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "ae92a9097538463423c5f2c34497e42b9407d9fd534771665d30003d1671fc4a"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 16,
+    "project_relative_source": "runs/20261206T004701_compact_resource_pi4b_101_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "cd9ce05f7c455b85e48c8bb10ff9f84da4dc561e08d43a65f55c68aedcd7ba5a"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 17,
+    "project_relative_source": "runs/20261206T004909_compact_resource_pi4b_101_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "cad135e385cb8f1226da2dc5c33fc4c62fb9fdba67fdc5b59d2dfa54a771fa0d"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 18,
+    "project_relative_source": "runs/20261206T005350_compact_resource_pi4b_101_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "28312a934a69933ad65f99f1f8b2ccd450951eaaa42153df086c7102c3862dea"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 19,
+    "project_relative_source": "runs/20261206T005831_compact_resource_pi4b_101_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "8bcd5c71d1f7a497f0a12c8c3b077d935616eac980d4646895f96879ebb747cd"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 20,
+    "project_relative_source": "runs/20261206T010040_compact_resource_pi4b_101_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "cbec5dac9f87604b6dfd454e43fcb8d05f54a2e40817d1306617abe638f5ea08"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 21,
+    "project_relative_source": "runs/20261206T010521_compact_resource_pi4b_101_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "4c39436d6a085a4c409062feada2d4322435e14b1fe60dd5593c8286e1288373"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 22,
+    "project_relative_source": "runs/20261206T011003_compact_resource_pi4b_102_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "0bf0ea3c06e1244ca5435784fa2cfd1df1e0e841eb2c79c0906868a91657b8bb"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 23,
+    "project_relative_source": "runs/20261206T011211_compact_resource_pi4b_102_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "a7d71ecd9a2c5e3754d8d4a1a4b08858188e73d8b70366cb34cf78339cb8331e"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 24,
+    "project_relative_source": "runs/20261206T011652_compact_resource_pi4b_102_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "da70ee076b0a31f614551195fe0805bcd02c52319bab4a44544f46ccc93b7edd"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 25,
+    "project_relative_source": "runs/20261206T012134_compact_resource_pi4b_102_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "791895c608930e348f1d4d4d63191531eecd5b52672f0f16d46f63198193514c"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 26,
+    "project_relative_source": "runs/20261206T012342_compact_resource_pi4b_102_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "2079052bda761863b9b462fd90cae71b27a6571226d50a3d88396bcceefd8704"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 27,
+    "project_relative_source": "runs/20261206T012823_compact_resource_pi4b_102_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "d368bb1ee47ca4e66a8ecd5a9b4c7e10688e15f8992e581dd4383a5f238e1c84"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 28,
+    "project_relative_source": "runs/20261206T013305_compact_resource_pi4b_102_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "59d0478bde7461b4a69c952e8c6761ce79d602151564757d098b3f4cb2c49a0e"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 29,
+    "project_relative_source": "runs/20261206T013512_compact_resource_pi4b_102_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "a149f147e61de37aec396a5856011790f2264821d629ec604f0674d350babfa6"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 30,
+    "project_relative_source": "runs/20261206T013954_compact_resource_pi4b_102_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "feccedee48bb390a793cf863313204e41656ad3308489e3645d2bbb7c92d0a8b"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 31,
+    "project_relative_source": "runs/20261206T014434_compact_resource_pi4b_102_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "a406977044af8c79fc6be1b4f0a1ced11081f8ad56f6d5af24e767315f33227f"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 32,
+    "project_relative_source": "runs/20261206T014642_compact_resource_pi4b_102_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "0ec6a41412740e60a0b6a21d7a4f232a3d503d710bf48931cf55f71b9f3de0f9"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 33,
+    "project_relative_source": "runs/20261206T015123_compact_resource_pi4b_102_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "3944eab93c79257511a9c0d72385ff8a635b1a24553b1c3daf457d80c22ee7ab"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 34,
+    "project_relative_source": "runs/20261206T015605_compact_resource_pi4b_102_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "bc222d277447fdc2b720214ebe80f1541254bde8b886b6231541b1a122ef84b3"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 35,
+    "project_relative_source": "runs/20261206T015813_compact_resource_pi4b_102_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "6252f3a03ad3ee2bc964df66ff0170256603d4189321d78cbe53683debdc5044"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 36,
+    "project_relative_source": "runs/20261206T020254_compact_resource_pi4b_102_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "90a97c4c5e46f676faf54fd20852aa6e356b9b005bf4a4c544317b8498e05626"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 37,
+    "project_relative_source": "runs/20261206T020735_compact_resource_pi4b_102_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "9477c7e110a0543c6ff109ea906540a677eca3b6a3832da747496a66fe1da598"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 38,
+    "project_relative_source": "runs/20261206T020944_compact_resource_pi4b_102_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "eb8334ae3db13a930cbf744fec6bf96b445768e8f1beda8e57981a6a3537a9b2"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 39,
+    "project_relative_source": "runs/20261206T021425_compact_resource_pi4b_102_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "3b732c20cd57c8fb564238987f22035d32f1b5a93119882265d54393ccee6220"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 40,
+    "project_relative_source": "runs/20261206T021907_compact_resource_pi4b_102_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "06b89f68b7db07cc8ec084074767839e8750eddab6632ddae3663601df527e4e"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 42,
+    "project_relative_source": "runs/20261206T022345_compact_resource_pi4b_102_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "757d28a329982f9afa7de973deb80ecbc2440736657949b01698eda09aafca22"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 43,
+    "project_relative_source": "runs/20261206T022827_compact_resource_pi4b_103_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "1f35fc4f5d1eb9fb600b3942f73951e521ee93889e7fb8e1ea6d9e2f5367a0cd"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 44,
+    "project_relative_source": "runs/20261206T023035_compact_resource_pi4b_103_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "ee6fcf8ed2b8dcdbc40b271fa93c4c9647f8286d14cda0eaf9b4e68d0649b02b"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 45,
+    "project_relative_source": "runs/20261206T023517_compact_resource_pi4b_103_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "ed4eee8eeaa8f095c3b3f8b23a320759d4066d44fa02c3942cfa6f731db0cc7f"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 46,
+    "project_relative_source": "runs/20261206T023959_compact_resource_pi4b_103_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "01b4ef063a0b1c297342864ddc8d73d59191a4c00d57666b4c3f8cac36b1a2c4"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 47,
+    "project_relative_source": "runs/20261206T024206_compact_resource_pi4b_103_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "8f51d791d9d521e851abec00dc204bd9afb03ebdace37ae2fd2f24be7bcafece"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 48,
+    "project_relative_source": "runs/20261206T024647_compact_resource_pi4b_103_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "533e16c9a03048085a6c8c59194c9ae96fba4636ed0e2068fac498ff04a9dd28"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 49,
+    "project_relative_source": "runs/20261206T025129_compact_resource_pi4b_103_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "2347314fe033562240d18c22016ad0fb13f3e56b0a5da4d920126c01f7d774ab"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 50,
+    "project_relative_source": "runs/20261206T025336_compact_resource_pi4b_103_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "b1f8e26ecddead420e7fbf3dc1c3b3740815959ee2ce0b739f178fbef0a667df"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 51,
+    "project_relative_source": "runs/20261206T025817_compact_resource_pi4b_103_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "7069927ff046fc0fc7a7725b1990119ceaabb88b8c83cad031879eab1613a6c6"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 52,
+    "project_relative_source": "runs/20261206T030259_compact_resource_pi4b_103_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "e0c8c557242d3fb8426adf95ef089c0b85c14ca43664723f82ce5d2e2f7b60dd"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 54,
+    "project_relative_source": "runs/20261206T030850_compact_resource_pi4b_103_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "e1e37cc1b1a620e376596eab9be711a60a0353155ef106fabef5f47a4f26de9e"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 55,
+    "project_relative_source": "runs/20261206T031332_compact_resource_pi4b_103_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "d25eaf499b4d4dc4de71ebdb9fe10a7926e0f1d451fdf878d580715446080742"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 56,
+    "project_relative_source": "runs/20261206T031540_compact_resource_pi4b_103_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "26f7bd7424dcc222363aef86e0b269741a6b8f66c708856a5e9736ea26944627"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 57,
+    "project_relative_source": "runs/20261206T032021_compact_resource_pi4b_103_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "d44b2be0012785b9131a5fe661f5479151b75500ef94467ee2a8599a3a19f2bd"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 58,
+    "project_relative_source": "runs/20261206T032502_compact_resource_pi4b_103_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "c5b5dbabf05ae46e4953f57fbd6028260bff245c5c64728cfc9ccde522c6cde8"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 59,
+    "project_relative_source": "runs/20261206T032710_compact_resource_pi4b_103_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "5b49e9e543d1677997aac5e01dcf2c4821acf22565393bc894007f267841b6f2"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 60,
+    "project_relative_source": "runs/20261206T033152_compact_resource_pi4b_103_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "879338ecd0c93a505f88d3fff6c99379238ecbdac3177b67dfc328c64e31f0fb"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 61,
+    "project_relative_source": "runs/20261206T033633_compact_resource_pi4b_103_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "2c1c8e21bf1be7d7096dde7ed2d1cd4400253e139c7e99a7b405cc94a58ed3a0"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 62,
+    "project_relative_source": "runs/20261206T033842_compact_resource_pi4b_103_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "e1619f30e6a6a4afb36e0973961fa33c02ac66dde19db5a2c884b24f09561def"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 63,
+    "project_relative_source": "runs/20261206T034324_compact_resource_pi4b_103_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "5b26c33545bac149645707ef817eb785cd80ec28b6a4a3b4b10eb793d0d58f01"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 64,
+    "project_relative_source": "runs/20261206T034805_compact_resource_pi4b_104_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "8ba93c00a8bd13ffa675009bc6e364e4850e377ac613349e729b083a25b3fa8b"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 65,
+    "project_relative_source": "runs/20261206T035013_compact_resource_pi4b_104_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "b1eda07e919d5b3a6d1f31f1a0ca328ed97c386737800f408ab8e897522b9117"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 66,
+    "project_relative_source": "runs/20261206T035455_compact_resource_pi4b_104_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "5db1f101705f21cbae33eacda963704763b3a7aefe53f37e69bd90cad3dd3bbc"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 67,
+    "project_relative_source": "runs/20261206T035936_compact_resource_pi4b_104_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "8bd12aefbd5c559d0403b38e77ba7365ceaa44eb6e198ad2b9fbc18a4c37265b"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 68,
+    "project_relative_source": "runs/20261206T040144_compact_resource_pi4b_104_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "dfd86986f6ab8c10cc732e6ce745333f1e4ff78b48a87024bed63c38a5222cab"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 69,
+    "project_relative_source": "runs/20261206T040626_compact_resource_pi4b_104_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "684fc61581da3de141e1d94867073f21fcf9c3f3120f95b9f274553dea0453c5"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 70,
+    "project_relative_source": "runs/20261206T041107_compact_resource_pi4b_104_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "e7a766299f284d288310b26ba860f22895bb51b52becfea39cfb01f423bf170f"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 71,
+    "project_relative_source": "runs/20261206T041315_compact_resource_pi4b_104_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "af953decd25bf3fbaae840b00847ac7da1a11bc0129a5171f33093bab63c83fc"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 72,
+    "project_relative_source": "runs/20261206T041756_compact_resource_pi4b_104_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "f526f04d3fffc2476be823d5aa26558277a44409f77f6049553601238dc7ad46"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 73,
+    "project_relative_source": "runs/20261206T042237_compact_resource_pi4b_104_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "896205da8117a87cf736d03ba9adfa0f3c55edc10b920ffed64e2c13353346f7"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 74,
+    "project_relative_source": "runs/20261206T042445_compact_resource_pi4b_104_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "75c5d47f68be95263bb1d39a820e0a18cd488e62e0b4e8eeb6aee1e041c885e1"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 75,
+    "project_relative_source": "runs/20261206T042926_compact_resource_pi4b_104_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "ce33ca62170404ec19e1bef7d9f972ff01e848c6fc159a506afca3ed01545e49"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 76,
+    "project_relative_source": "runs/20261206T043408_compact_resource_pi4b_104_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "4ad0244536c1d01a3e34e44c024f8f59812c6938e31e2253c62f436c38f141a5"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 77,
+    "project_relative_source": "runs/20261206T043616_compact_resource_pi4b_104_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "b52a1128a7e7912607c20aa59b3cabf5c75419ae9de7776e41b93893872427c3"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 78,
+    "project_relative_source": "runs/20261206T044057_compact_resource_pi4b_104_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "6e56f5186e5a98aacd6ec5b0c32354841bec3702422637b7da108665c222993f"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 79,
+    "project_relative_source": "runs/20261206T044539_compact_resource_pi4b_104_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "4d4fc83549d423ab5e7877c38e2f7c7dadf9ca2b97739af85445da76a83bf05a"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 80,
+    "project_relative_source": "runs/20261206T044746_compact_resource_pi4b_104_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "411b9b1919f7f17004fbbe20c2867cc3f5f0b479c598f169437d6406b52c6570"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 81,
+    "project_relative_source": "runs/20261206T045227_compact_resource_pi4b_104_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "c163547fbd7ec3ae9344b933f107ac02f8aceba7f3727f7265a9cc66089bdb97"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 82,
+    "project_relative_source": "runs/20261206T045709_compact_resource_pi4b_104_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "6c35f4fce121a8d158834279c08ea47fd9a08862473a6f2423a952e5cc39c684"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 83,
+    "project_relative_source": "runs/20261206T045916_compact_resource_pi4b_104_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "bae6abb25e6e3d02011f211894bb0af3be93fe872a46b053d3a59037dfb6ee37"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 85,
+    "project_relative_source": "runs/20261206T091012_compact_resource_pi4b_105_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "bf468b32300b44417a3fbe9801d03480052ec4457d1125f1f0fd663f826601c6"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 86,
+    "project_relative_source": "runs/20261206T091220_compact_resource_pi4b_105_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "574b3e3ec211e389c95beb3e7566795f53c9abc3f5fd988b3c56d8574976667a"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 87,
+    "project_relative_source": "runs/20261206T091701_compact_resource_pi4b_105_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "8a1b3fe1a13abebbac262bb36d5e6dcd63d22632cf82feeab279060e6b422abd"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 88,
+    "project_relative_source": "runs/20261206T092142_compact_resource_pi4b_105_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "6d5e4b762562b3c75c23d59028a3a6eed3ac06db81669c80a4f22035f02557a3"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 89,
+    "project_relative_source": "runs/20261206T092350_compact_resource_pi4b_105_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "4782ccfc2b5bf158544244d6213f12bc1305d681662272a48b4c2d495919301c"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 90,
+    "project_relative_source": "runs/20261206T092831_compact_resource_pi4b_105_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "4211a0aaccc606b372b68d9813919e952f05081181df35e4dc6d4e947cc0ace6"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 91,
+    "project_relative_source": "runs/20261206T093313_compact_resource_pi4b_105_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "7582b2b1047f1f990d0a71b26f9ecbd4117ecd2afc3a7ac4861fd6dc22070996"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 92,
+    "project_relative_source": "runs/20261206T093521_compact_resource_pi4b_105_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "f508ff2e2d1198598a532de0aa98123288e2e19337882cff51e0ed4dc5ceab43"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 93,
+    "project_relative_source": "runs/20261206T094002_compact_resource_pi4b_105_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "ab1b632ae7357560c857cced4c36fe60f8f74a097406f78de92580e457842ec9"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 94,
+    "project_relative_source": "runs/20261206T094444_compact_resource_pi4b_105_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "6be12b60a70fab226cbda02cc87aa16c63eb2a8af30b5a16ccce63a153968b09"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 95,
+    "project_relative_source": "runs/20261206T094652_compact_resource_pi4b_105_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "b8500fbdf0a8656559874ef4e9ab18ab006cb9cf965e07936766c4638c08573d"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 96,
+    "project_relative_source": "runs/20261206T095133_compact_resource_pi4b_105_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "1f4daf46638c17c8708cc845ad7a8f460666425ab10a3daa9fa0d462ffa61ce9"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 97,
+    "project_relative_source": "runs/20261206T095614_compact_resource_pi4b_105_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "449cca8cf6a7bd0bd55ca540c72fc85d05ae8f5b9da77516e4f2c6771678d20e"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 98,
+    "project_relative_source": "runs/20261206T095822_compact_resource_pi4b_105_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "ddb809d9d4b2eff1d9dbde8a5f91f7c6df93de4a74283eb4a05a8ad7061540b2"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 99,
+    "project_relative_source": "runs/20261206T100304_compact_resource_pi4b_105_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "83a26f5895a170ac166b0a750a5bc25fd239812e534ce76c840c14db4e0ba3ad"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 100,
+    "project_relative_source": "runs/20261206T100745_compact_resource_pi4b_105_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "891d9a4a0210de22d5e97b4b02a19ff7d6205f750c59eadacbd4c31e641e8284"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 101,
+    "project_relative_source": "runs/20261206T100953_compact_resource_pi4b_105_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "530d1a991fdc2ae4ff5445de879d2dc6c6bb0865fc919815a7146e1efff86775"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 102,
+    "project_relative_source": "runs/20261206T101434_compact_resource_pi4b_105_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "79a6a43ecd3828b57a0c56ebb42008abeec326bcf7efb58899d2d6b7d4cc4075"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 103,
+    "project_relative_source": "runs/20261206T101915_compact_resource_pi4b_105_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "23ae439944f5ee5e8b4c5c4ce29c0dd4e19c854c89cf380a32768aa988766a8c"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 104,
+    "project_relative_source": "runs/20261206T102123_compact_resource_pi4b_105_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "aa59797d19b12df55d85b8a9141c6b032e79c9210e2fb2f722f279a23b484e87"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 105,
+    "project_relative_source": "runs/20261206T102604_compact_resource_pi4b_105_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "bf8511bab5d3d6b276189c7d710f2665fbb5c918336e7e45b7604391bdda39a5"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 106,
+    "project_relative_source": "runs/20261206T103045_compact_resource_pi4b_106_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "9281cfc1a4ef96445f7b7f7698c2b3b170fe3990b30d3264655700597f5d73f3"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 107,
+    "project_relative_source": "runs/20261206T103252_compact_resource_pi4b_106_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "86ac864f3703f964600f4fab64f924212b2b73dc2fa31a0a6ba40107e2629992"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 108,
+    "project_relative_source": "runs/20261206T103733_compact_resource_pi4b_106_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "f6cfece57127f0433d3da92d64668a35c4f1ddd34f68a03cdfca6f0bb6bde7a3"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 109,
+    "project_relative_source": "runs/20261206T104215_compact_resource_pi4b_106_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "f3329ac3f4133ccc735174cd4f9885df11fbc94dcd20322cc364cf74d1cbfc29"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 110,
+    "project_relative_source": "runs/20261206T104422_compact_resource_pi4b_106_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "2c90ecbbb83ed030d4e06e2f5b59b74b6648cd79d25516c49a13cebaadf2c68f"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 111,
+    "project_relative_source": "runs/20261206T104903_compact_resource_pi4b_106_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "4865f118fc60d5014b3eda5f2acde0ff5ebe63068f6cbbf119af0534a8291e18"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 112,
+    "project_relative_source": "runs/20261206T105344_compact_resource_pi4b_106_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "fe26ef92cfcd6113033e3ad5adbaa42bb7f71178ec7af2885016ba3fa7a062f0"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 113,
+    "project_relative_source": "runs/20261206T105552_compact_resource_pi4b_106_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "b40a6bfdd45ac4648a5ca736f5ec1e930b7263e9520b7ef9c7f8cee3c0c3d1ac"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 114,
+    "project_relative_source": "runs/20261206T110033_compact_resource_pi4b_106_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "bbc7d32cc65ebc2f0352db42870651bb94041499815266680f11f7e4e08b7ea7"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 115,
+    "project_relative_source": "runs/20261206T110516_compact_resource_pi4b_106_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "61eca374464b216139fe424fbd2c89aff115f372bc0c416801949c5ef6aa3c41"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 116,
+    "project_relative_source": "runs/20261206T110723_compact_resource_pi4b_106_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "9d426901cc13afe95f180c8e6600139358f91c45dae790556fd430ac06636e16"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 117,
+    "project_relative_source": "runs/20261206T111205_compact_resource_pi4b_106_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "cc83c5069daf7fe112a237d4437ba658ce31a1de0b968078ecd33db9e6130da8"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 118,
+    "project_relative_source": "runs/20261206T111646_compact_resource_pi4b_106_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "09cc17026fa9c107e775088dbcc552f5574cd4238110af4a2a7626bc1386ec18"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 119,
+    "project_relative_source": "runs/20261206T111854_compact_resource_pi4b_106_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "67c12b0f315c921e3deee5e263741a38943ff70c156740760d6535edf4983846"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 120,
+    "project_relative_source": "runs/20261206T112336_compact_resource_pi4b_106_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "c71eec1a55e195a9bcd3d0becfa3a0ff0e3b4027ab1f19149de6741cfdf2d8fb"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 121,
+    "project_relative_source": "runs/20261206T112817_compact_resource_pi4b_106_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "da1ac3bb05d348e7b533c9305c893bd2e76cf9ac9a8ee5329e28d261533e922a"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 122,
+    "project_relative_source": "runs/20261206T113025_compact_resource_pi4b_106_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "4c4a382bc961ec3cc923e908a73eb26b9612b7696ba1da897edbebdd20395257"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 123,
+    "project_relative_source": "runs/20261206T113508_compact_resource_pi4b_106_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "bf55de0d76ccb7945074e1ffb52e62e91559d0543a285af52ccce76e3d706613"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 124,
+    "project_relative_source": "runs/20261206T113949_compact_resource_pi4b_106_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "c9bbf803cfcf7a650d972394bac33ba132c9a786975fc72f77c5f06d8ba4a09a"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 125,
+    "project_relative_source": "runs/20261206T114157_compact_resource_pi4b_106_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "a09f86dc1a940d30e6e41d40876a18ac34891d1eecac5c8a38ce3bac7abc8f42"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 126,
+    "project_relative_source": "runs/20261206T114638_compact_resource_pi4b_106_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "18599ce7a0991a0891dea4118657969282edd1187a75000fad07ac84b3089d28"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 127,
+    "project_relative_source": "runs/20261206T115120_compact_resource_pi4b_107_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "e428b32502cb17546c815a042174ebb4048ccae947ff907b7a69cfa1cd6d9240"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 128,
+    "project_relative_source": "runs/20261206T115328_compact_resource_pi4b_107_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "f1dc4c0a7a41073454ab0798a2257f42b1a46a45a53ffae2d977de7470c32b06"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 129,
+    "project_relative_source": "runs/20261206T115809_compact_resource_pi4b_107_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "7c5f439215ea40bfdf3e277649d1917c508514022d5d39742de0f8fc16ae7ba3"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 130,
+    "project_relative_source": "runs/20261206T120251_compact_resource_pi4b_107_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "4fc0a810434c485411e774149448941db2a36c634e28e132d230323a78e6d47c"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 131,
+    "project_relative_source": "runs/20261206T120458_compact_resource_pi4b_107_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "522e19fa6d2fc7ad2a6daf255530ff9b62477c4575ec98ad54f3efe277cd60f8"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 132,
+    "project_relative_source": "runs/20261206T120940_compact_resource_pi4b_107_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "18f6ec73e48adc6e2d05cd3f3f15286316a301f86dc7b6f958782a810715772b"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 133,
+    "project_relative_source": "runs/20261206T121421_compact_resource_pi4b_107_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "d77bbb18d5e1675b5160df36e526e7d7beb05526afe83e1da5d87cd4cec2147c"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 135,
+    "project_relative_source": "runs/20261206T121839_compact_resource_pi4b_107_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "b27c687e1d499ea95323ce2369839779aad926838c1e2742588bb778b32cc9d8"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 136,
+    "project_relative_source": "runs/20261206T122320_compact_resource_pi4b_107_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "c7ebc443a4ec1488c7828b11f8fc74847ae23e50977e5042d1217143c9d71c22"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 137,
+    "project_relative_source": "runs/20261206T122528_compact_resource_pi4b_107_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "10e53b4eed19268480eacdfae331ec37b7cba64ecbb53b83ce8dbc3f491c1b3c"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 138,
+    "project_relative_source": "runs/20261206T123010_compact_resource_pi4b_107_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "8c4d1343bc2fde065e1fa2c04518d566da19e95f6234034b1dc56430c63cbb03"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 139,
+    "project_relative_source": "runs/20261206T123451_compact_resource_pi4b_107_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "aa2ec0068ab06538d710089421bec46a6c199e64426dceeb31a6b108e22f0636"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 140,
+    "project_relative_source": "runs/20261206T123659_compact_resource_pi4b_107_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "f989f8cd4693d65cb58d31b7797cd7231138811f3c63d0b46c0635974b94ea38"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 141,
+    "project_relative_source": "runs/20261206T124140_compact_resource_pi4b_107_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "da35a50bddbf088876d6caf2bc8b38f164b32ece344ecd91e37d5bc8ea7b6fa4"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 142,
+    "project_relative_source": "runs/20261206T124622_compact_resource_pi4b_107_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "b404102e924c555de810bffbb39fef31cd792a672c2644c3d3eaf20d14fbe74f"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 143,
+    "project_relative_source": "runs/20261206T124830_compact_resource_pi4b_107_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "c9be2c57cfaf463401322dcc7562670fd18ec18932e1313d8760f7b382cb41db"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 144,
+    "project_relative_source": "runs/20261206T125311_compact_resource_pi4b_107_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "27683d97c52e0c96f9f38ba8cce718e582b70a8e29dc829e43566b65c77dab04"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 145,
+    "project_relative_source": "runs/20261206T125753_compact_resource_pi4b_107_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "91fb845a40a566ebe932d45264d5df3bea86416b23f8b51d03b3ea4639dfd071"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 146,
+    "project_relative_source": "runs/20261206T130001_compact_resource_pi4b_107_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "8648a0b90b3e619e5a58349f99cda609eb6cb3147cfd7a372d3fb3937987d8d9"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 147,
+    "project_relative_source": "runs/20261206T130444_compact_resource_pi4b_107_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "1ff9f5c261764ab01ea80ced51b8982c03c8a715caee914e7de9fa93198a0e08"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 148,
+    "project_relative_source": "runs/20261206T130926_compact_resource_pi4b_108_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "f0af1ce70f64bd310509b578d9af40faacf81460e9191cca32577fb93a9008ba"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 149,
+    "project_relative_source": "runs/20261206T131134_compact_resource_pi4b_108_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "5a38a4497ef13408b53d6e49fe473a32d19c1bb549b469775a56d18acad7d725"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 150,
+    "project_relative_source": "runs/20261206T131615_compact_resource_pi4b_108_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "fa3bcf10cb9db61445216784b9547ea97d82c663ca3bb190fa247e639b2b9ce9"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 151,
+    "project_relative_source": "runs/20261206T132057_compact_resource_pi4b_108_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "42b01b4d2f86dc3cb60199b51ed62e2778e6ff9dd57b1cf03f79add1bdef1175"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 152,
+    "project_relative_source": "runs/20261206T132304_compact_resource_pi4b_108_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "9ef2748e6819bfdfcc38f66601b76a90b2aaae75c932f6c19af81d344418946f"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 153,
+    "project_relative_source": "runs/20261206T132746_compact_resource_pi4b_108_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "16eb35a561e35c9968dacf974d316e9475e0014a443ec3d236f29a4e3419995c"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 154,
+    "project_relative_source": "runs/20261206T133227_compact_resource_pi4b_108_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "a49d795c0cddbc5010b8493579ce072af6109066c4dbb78747614997237c67dd"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 155,
+    "project_relative_source": "runs/20261206T133434_compact_resource_pi4b_108_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "85f4d00163c4293a42928cb7852e07271881d1f65b5ef348c4f73936516d421a"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 156,
+    "project_relative_source": "runs/20261206T133916_compact_resource_pi4b_108_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "a4f8a3e5b0827e12287033586cc450088175ab8fea4485b8dd5674bab0eec851"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 157,
+    "project_relative_source": "runs/20261206T134357_compact_resource_pi4b_108_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "aa4a6ab7abae9669011f48f269bafb2ca2c9d624c62c3df30a6d441ded8a8478"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 158,
+    "project_relative_source": "runs/20261206T134605_compact_resource_pi4b_108_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "84e52e84267f70afd709a90411ce0e3724e3f10c971be40754ad66f0d1e2ebfe"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 159,
+    "project_relative_source": "runs/20261206T135046_compact_resource_pi4b_108_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "1a746d69caa17c91841e1acb083f53e57c553a2ce57fd2c1f4ffc12ec71faa32"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 160,
+    "project_relative_source": "runs/20261206T135527_compact_resource_pi4b_108_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "daf9b91133fc1e4f758d9d4fe3272c9fb17e58f90385c38414add59f55196901"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 161,
+    "project_relative_source": "runs/20261206T135736_compact_resource_pi4b_108_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "b0b4e0dfab2b3d8695f8e55e0828f1673101aea801a2f17eba22f9a41ea09e9a"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 162,
+    "project_relative_source": "runs/20261206T140217_compact_resource_pi4b_108_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "c57d2f0c59b8176558718a4c1d17e3adaf0a9a85d0c74a7a99d1f03d08968f50"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 163,
+    "project_relative_source": "runs/20261206T140658_compact_resource_pi4b_108_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "37fe8d77c89e7e6719c3a0afeed05db24742e3ce162a36b44cf19a350db5062a"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 164,
+    "project_relative_source": "runs/20261206T140906_compact_resource_pi4b_108_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "2e721b4eea0207584b76727c32817d6364771c38cf068279bf22804adf9f5c9c"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 165,
+    "project_relative_source": "runs/20261206T141347_compact_resource_pi4b_108_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "b66d0da270ca3fa6985efbe7c9ecbc7eeef9dc7b8878e8c1f1b12ba9ae64ca29"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 166,
+    "project_relative_source": "runs/20261206T141828_compact_resource_pi4b_108_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "708f6f423f72295ae188397bc75cecdcc8e0098bbd7c19d5d56e170707d06620"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 167,
+    "project_relative_source": "runs/20261206T142036_compact_resource_pi4b_108_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "48a21bfca21e0f0c097a0fab36f0ce622e030330dee5f85a7ab3ebc1a5762ac8"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 168,
+    "project_relative_source": "runs/20261206T142517_compact_resource_pi4b_108_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "10c3fce2001b8d9b19616f0649cea3b32e0b3660c0ecdfea14b951f466eb07e9"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 169,
+    "project_relative_source": "runs/20261206T142959_compact_resource_pi4b_109_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "a7d8145a946e0eb5ac50d0be1955d093a42419d20cbbbd49ecb58a1e670a124b"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 170,
+    "project_relative_source": "runs/20261206T143207_compact_resource_pi4b_109_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "61dc2b6f8e55480d2f82cfc512d9ef6ced4da40a1f6fb46266b3a9905426c646"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 171,
+    "project_relative_source": "runs/20261206T143648_compact_resource_pi4b_109_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "3a0b675f6be0f2c7e3574afb16f7dd2db41596b105cca09cad653064cdb91ee2"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 172,
+    "project_relative_source": "runs/20261206T144129_compact_resource_pi4b_109_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "2d768ce9fdf26688d22a9fd0aebbaa3dc32cbc383713c680ca8f1caad74e543a"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 173,
+    "project_relative_source": "runs/20261206T144337_compact_resource_pi4b_109_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "ecbcb6abdb6b0b3c06bb77ad256f9fb5fe5758dd9cea4aa6e75a6244ed1b12ee"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 174,
+    "project_relative_source": "runs/20261206T144819_compact_resource_pi4b_109_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "4890134fda18fec7e8dbcc8c7de900cd0801a8cfafa2c084335d43c29f8784de"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 175,
+    "project_relative_source": "runs/20261206T145300_compact_resource_pi4b_109_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "6626eff45386254bb6639de7d15b9f51fd0879e3befcfedf05db3e8a50391049"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 176,
+    "project_relative_source": "runs/20261206T145508_compact_resource_pi4b_109_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "6d17b8c191a9d039a858b094bd89ff40fd1953b8bd07497d1cb3c2ca71ec63e0"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 177,
+    "project_relative_source": "runs/20261206T145949_compact_resource_pi4b_109_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "cd6d0c669f4161de717893f3aead97bd3041848b9886836ef5d97c5b905139ab"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 178,
+    "project_relative_source": "runs/20261206T150430_compact_resource_pi4b_109_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "668b102100a77dc0a23c9d67cbb564b6dcf0f20eb25bc2cfb1405505331ee1bb"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 179,
+    "project_relative_source": "runs/20261206T150638_compact_resource_pi4b_109_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "b18c7e31a6a607e815de56038234f1280bb00e3dc84ed842ca978adfbcc4ff14"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 180,
+    "project_relative_source": "runs/20261206T151119_compact_resource_pi4b_109_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "0e25499de67771e539af3b6c8c4c5980b4159fe3b70c3d276a69715eee1fe84c"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 181,
+    "project_relative_source": "runs/20261206T151601_compact_resource_pi4b_109_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "c2a7cf831a4efd3fbed2c01ca6b6fbcc517eecc11fc10646cda212820cc77be7"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 182,
+    "project_relative_source": "runs/20261206T151809_compact_resource_pi4b_109_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "53dacacd57ddd2afb68989e9f63424d8e8366d826dfa75a3a6ef9a468f297f39"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 183,
+    "project_relative_source": "runs/20261206T152250_compact_resource_pi4b_109_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "145303d495ad613c262412463d0a0e4e564c7e956cfa0033cd609137c2d2105e"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 184,
+    "project_relative_source": "runs/20261206T152732_compact_resource_pi4b_109_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "829e77df071305dc16b0368063d7994945b868afecf94e08d8ab5ab6af0c4b84"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 185,
+    "project_relative_source": "runs/20261206T152940_compact_resource_pi4b_109_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "600bc2f6c2d5bce056fe1a7cdd92e636edcded9f70a4a80fab267cecb7a7df62"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 186,
+    "project_relative_source": "runs/20261206T153421_compact_resource_pi4b_109_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "28b8961b0e01bba3b7cd655eb7708eb6a29bb53a92c426555b6969c71e8e2e89"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 187,
+    "project_relative_source": "runs/20261206T153902_compact_resource_pi4b_109_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "22d46a3e33246135f265fe3feb3c1d61792ffd669d5c34196d264b5ee072c324"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 188,
+    "project_relative_source": "runs/20261206T154110_compact_resource_pi4b_109_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "4e6a8ba15e06035fbecb1b28cc77a3971565399e7ee974222669370861733e1a"
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 189,
+    "project_relative_source": "runs/20261206T154551_compact_resource_pi4b_109_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "821110af07e103e48d7022aef60aadebb9209218fdf8fa6c43d2bd22121c5d8d"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 1,
+    "project_relative_source": "runs/20261206T183259_compact_resource_pi4b8g_101_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "078cd71f5b008b82ee3bc7416b5970437e0d37206363a044d1b478a60956ae80"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 2,
+    "project_relative_source": "runs/20261206T183513_compact_resource_pi4b8g_101_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "58987ab135094bb3e10475fb648c7f66f465d2871cd6e90b6365fafaac6ba440"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 3,
+    "project_relative_source": "runs/20261206T183954_compact_resource_pi4b8g_101_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "0b377191b9168199e4d6df984c45d2162c10d827185524741f2c4ead368a267e"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 4,
+    "project_relative_source": "runs/20261206T184436_compact_resource_pi4b8g_101_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "8242cbfea32f7d3060a84a53e4d1daffe33e5c856f295bedef5dd665a9375ba5"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 5,
+    "project_relative_source": "runs/20261206T184643_compact_resource_pi4b8g_101_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "554bff2b72388cef8dd865d672481e4562879f9f831464fb85d43f59b3803890"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 6,
+    "project_relative_source": "runs/20261206T185125_compact_resource_pi4b8g_101_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "afe97c642bdd8ba4f6872c4ca87f79b281b4683f7b7331c8463ffea057e46c47"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 7,
+    "project_relative_source": "runs/20261206T185606_compact_resource_pi4b8g_101_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "fe1df063b96207a6d76f42e743d9410aeb15cac9616906114c130bc8c6184fcb"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 8,
+    "project_relative_source": "runs/20261206T185814_compact_resource_pi4b8g_101_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "bcfdffc4132546c599602e8c1fad93d0e15fe45f1429ee917206abd48b134f31"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 9,
+    "project_relative_source": "runs/20261206T190255_compact_resource_pi4b8g_101_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "5b0988c258621e84eb9b53e29d5f94f7becf669d7e0796e69929d023c18744b5"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 10,
+    "project_relative_source": "runs/20261206T190737_compact_resource_pi4b8g_101_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "5f3326e103c4c96a123941d1ceb382e6aefbeb70b2939321ea155fffea0fae98"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 11,
+    "project_relative_source": "runs/20261206T190944_compact_resource_pi4b8g_101_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "de2c9ce24c7fd0226eefdd794e511004d531a11bfdb21f014c24a487d0cc059d"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 12,
+    "project_relative_source": "runs/20261206T191426_compact_resource_pi4b8g_101_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "43c1a43a9eac56e71db4f3d792d31251bbfb619f5bde0e79f09a83e12648f826"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 13,
+    "project_relative_source": "runs/20261206T191908_compact_resource_pi4b8g_101_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "f620184983f4709377c15da1f7cfbaac80960112f4138032cf3427879e92c17f"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 14,
+    "project_relative_source": "runs/20261206T192115_compact_resource_pi4b8g_101_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "58037f9520fad3bb64a2846d22dcf1c5a63a802adcd5324c33233115bcb6d11b"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 15,
+    "project_relative_source": "runs/20261206T192557_compact_resource_pi4b8g_101_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "7019cfd18b92545b2efec7304ca5d6fb2d2808a650f674a53af7fcfcf5a08df3"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 16,
+    "project_relative_source": "runs/20261206T193038_compact_resource_pi4b8g_101_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "321fed765cb6ad8e0e7cb47cddf48362f63b0a1d37df54f66de6bb07d0655aea"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 17,
+    "project_relative_source": "runs/20261206T193246_compact_resource_pi4b8g_101_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "21ac9510e05ddeb2bdd7a8e1c1e8641458b352529f4d096f2bd26a365750d390"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 18,
+    "project_relative_source": "runs/20261206T193727_compact_resource_pi4b8g_101_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "15fcfcb1ee97f88c34b2630a3f9067882f873d5ade7b05b9ddfbbc7952305c44"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 19,
+    "project_relative_source": "runs/20261206T194211_compact_resource_pi4b8g_101_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "672f4a0884605de9805c03060911ab5f392284e59aac613d9d49db1eda6f1575"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 20,
+    "project_relative_source": "runs/20261206T194419_compact_resource_pi4b8g_101_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "94009f346911ee1a5634bb435f810269a965e5941ace8d91e2d63dbe3ac938fa"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 21,
+    "project_relative_source": "runs/20261206T194900_compact_resource_pi4b8g_101_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "c4f818310965c8f570531f82745fe7eae2c9bbfef769185c9a4b58aa17306886"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 22,
+    "project_relative_source": "runs/20261206T195342_compact_resource_pi4b8g_102_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "d20aeaadc949179ba4c640a2a8877e0dfa2009e127cc37aa804a8ced6e83d344"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 23,
+    "project_relative_source": "runs/20261206T195550_compact_resource_pi4b8g_102_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "391d2c78981b5d50271f458e71bf3385bcb25b92e6a6cf269603718ba5824ae4"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 24,
+    "project_relative_source": "runs/20261206T200031_compact_resource_pi4b8g_102_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "bba01062244c4ec603efd95d4f0f89ac60f7fcd78fe85473fdab29e84f8a4d18"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 25,
+    "project_relative_source": "runs/20261206T200512_compact_resource_pi4b8g_102_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "cca335e14caf9334f2c0cac0e1b3eb1c8d6fe018e0d7ac8c97e37d29a1cb2794"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 26,
+    "project_relative_source": "runs/20261206T200720_compact_resource_pi4b8g_102_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "28b0f181a2f3e9d1013d4d69d57f41368e2aefa18280e07ff81dae4961b4c70a"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 27,
+    "project_relative_source": "runs/20261206T201202_compact_resource_pi4b8g_102_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "a3226f6ba3d9972dfb0d5e057a708d0a8c9bc1a4c5bb8162f5f35e9a73071f97"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 28,
+    "project_relative_source": "runs/20261206T201643_compact_resource_pi4b8g_102_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "0002431622ee75730366dd74f5188f3d594113b5f2af0421e4f5a642a2fc4efd"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 29,
+    "project_relative_source": "runs/20261206T201851_compact_resource_pi4b8g_102_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "c3cc947a44702e13d7b69cb22250b7c261b0563c93113d22945dc34ec17170a7"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 30,
+    "project_relative_source": "runs/20261206T202332_compact_resource_pi4b8g_102_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "199d2328e3c74ad7d9bebc16cce7229c0c17d191ec6e853dd364f7580a875523"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 31,
+    "project_relative_source": "runs/20261206T202813_compact_resource_pi4b8g_102_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "fface31d3bd34d9dfc80ad3e57a1f719ea253f91522c7b3af2e19efc8c04237a"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 32,
+    "project_relative_source": "runs/20261206T203021_compact_resource_pi4b8g_102_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "6d0e7721e8026d7f245a09ea10cef899a46e1dfeb45ef43d3156f6c660eda85c"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 33,
+    "project_relative_source": "runs/20261206T203503_compact_resource_pi4b8g_102_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "356638be4fd5656e2a04f142da63fb3d3a6f344616b7d667fa4723b82560a307"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 34,
+    "project_relative_source": "runs/20261206T203945_compact_resource_pi4b8g_102_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "cde89ec715e14c4caab5dc85823d282e15eaf0ac6842abc692b3d09bae3ed99b"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 35,
+    "project_relative_source": "runs/20261206T204153_compact_resource_pi4b8g_102_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "d4e91badb2291151cb422de6b5855bca8021bc6a2b662f609f09324e1f74d989"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 36,
+    "project_relative_source": "runs/20261206T204636_compact_resource_pi4b8g_102_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "9b680c2a457376ed971de87dd71e1b991e52ee5ded458179efdb287187836269"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 37,
+    "project_relative_source": "runs/20261206T205117_compact_resource_pi4b8g_102_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "76ca9b675f15724c39b806768c22b989f0585d0559b36cf062c30c9fdfe0c517"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 38,
+    "project_relative_source": "runs/20261206T205329_compact_resource_pi4b8g_102_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "62d0380e49267b34d9ea74ca20d55131b862692d24f992a58740c53fd2f8a0be"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 39,
+    "project_relative_source": "runs/20261206T205810_compact_resource_pi4b8g_102_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "d544f21101268f0721fd0ffaa89bc2a8ba3cb850b8380140b3c373dd04015432"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 40,
+    "project_relative_source": "runs/20261206T210253_compact_resource_pi4b8g_102_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "e0e80fec54ff194ede0fcb0243b47aa56b06f3c73eaa6872a5b6b6416ffc6768"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 41,
+    "project_relative_source": "runs/20261206T210501_compact_resource_pi4b8g_102_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "5f6d58a2d3971c035a1ab1232d9312727731c91b6ade3ccf2f2c25b698a28c0c"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 42,
+    "project_relative_source": "runs/20261206T210942_compact_resource_pi4b8g_102_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "b976a30e2d35c2450567376b2c3ae10c20991c4b88c60f802ba2c968f5f9ef50"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 43,
+    "project_relative_source": "runs/20261206T211423_compact_resource_pi4b8g_103_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "cee307e23a60f39392eb44ddb22e7f19e4e62eafd8707803ac26d9106a5e9415"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 44,
+    "project_relative_source": "runs/20261206T211631_compact_resource_pi4b8g_103_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "29a124c0acbb0451518f2504512c062a489097dde57780dab54abe8a7293cfba"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 45,
+    "project_relative_source": "runs/20261206T212113_compact_resource_pi4b8g_103_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "58be8596c187ecbdbde91cccaaed3f48a8080bcc300e6399d3f9dd6370d34e77"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 46,
+    "project_relative_source": "runs/20261206T212557_compact_resource_pi4b8g_103_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "b837e87b50d348835dd5310559135524c0f7f5e715fc80b2d85fd040ad1c3e9c"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 47,
+    "project_relative_source": "runs/20261206T212805_compact_resource_pi4b8g_103_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "c681256227cc132640649c4cf909c2b6c21183e67b78ed43a26725f94ee542c5"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 48,
+    "project_relative_source": "runs/20261206T213246_compact_resource_pi4b8g_103_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "fd1655dbae459fec470054e375c5ead2fbeedccc4ae8f78b48518c089086d979"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 49,
+    "project_relative_source": "runs/20261206T213728_compact_resource_pi4b8g_103_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "e577a6575803782099a217605035615737032dd89d0846a86efc2bb1a84ec4a2"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 50,
+    "project_relative_source": "runs/20261206T213935_compact_resource_pi4b8g_103_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "6d1abaf876d301452bd87d06cfeadc5d90b7354c3633de73f692d8a4b6dd8b5c"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 51,
+    "project_relative_source": "runs/20261206T214416_compact_resource_pi4b8g_103_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "38c9f6f810d3b40772411d28a23a0f587009a89c96fb79169e9e663ce8387946"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 52,
+    "project_relative_source": "runs/20261206T214858_compact_resource_pi4b8g_103_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "a149f56570836a174804c10c19af8bfaaf25c9fc2faf85eac15084e32b0ccc7e"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 53,
+    "project_relative_source": "runs/20261206T215108_compact_resource_pi4b8g_103_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "5c59f89fd0b8187259aaeb21edd206d8bb5bfe1b8f2d51014d7fe025286e79b0"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 54,
+    "project_relative_source": "runs/20261206T215549_compact_resource_pi4b8g_103_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "a70c815f309212a369e16d9662a291f88bb76013cf819d6f2076ca350bc8b76a"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 55,
+    "project_relative_source": "runs/20261206T220030_compact_resource_pi4b8g_103_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "b0203b9ec4924fa37509fcd1fc14cf95d45d495a61285e3f4c8946d816525817"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 56,
+    "project_relative_source": "runs/20261206T220237_compact_resource_pi4b8g_103_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "f556a40516f0f22d12b270b555196df359b0ddf6f97a0ff62f98b6fc4c2558bd"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 57,
+    "project_relative_source": "runs/20261206T220719_compact_resource_pi4b8g_103_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "82acef1887884b3f96bbc78757183c614a634c35e435997638769376fceab777"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 58,
+    "project_relative_source": "runs/20261206T221203_compact_resource_pi4b8g_103_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "c8d58a9eceea06e9f0315de7846247fab4d59881d4df9fbf44dbd409bc81ef8c"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 59,
+    "project_relative_source": "runs/20261206T221413_compact_resource_pi4b8g_103_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "28533a3616f36cd81ba75156608e8948d5e90b342fee384e9ca94d03ac7a5147"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 60,
+    "project_relative_source": "runs/20261206T221856_compact_resource_pi4b8g_103_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "8e31c124363e0237148a76e5452aa382d199f0554b61661484b08c22bfd9a10e"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 61,
+    "project_relative_source": "runs/20261206T222338_compact_resource_pi4b8g_103_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "f280c3dcf84f61d5a40cbafe391a6302c069055d26d99049533141f78a1e459e"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 62,
+    "project_relative_source": "runs/20261206T222546_compact_resource_pi4b8g_103_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "477a8746788cfefea32a3eef7d22a954d77a9c4d23e2bac1025a57e45a28c383"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 63,
+    "project_relative_source": "runs/20261206T223027_compact_resource_pi4b8g_103_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "8a5bdf6b8d64c67adc0688d8dc84b8e662a60e1786afeca0e4e900996c751609"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 64,
+    "project_relative_source": "runs/20261206T223509_compact_resource_pi4b8g_104_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "5e9771c65f20818aa91b43278580198decd098727bbf62d9884bb4d142038085"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 65,
+    "project_relative_source": "runs/20261206T223717_compact_resource_pi4b8g_104_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "303d4bfb23f0a9b8f049a8149106666a884380b09a249e1405ce5a42fb06e28b"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 66,
+    "project_relative_source": "runs/20261206T224158_compact_resource_pi4b8g_104_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "9c25ed34b6f016995e7e8ffc93ef05f807abb5775d01b4439f70cbc888f21f90"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 67,
+    "project_relative_source": "runs/20261206T224639_compact_resource_pi4b8g_104_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "e634c561e832d647b9b1f6ae1ce774ff6ed3b8e1059b8d68c1f6b83eed6431b9"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 68,
+    "project_relative_source": "runs/20261206T224847_compact_resource_pi4b8g_104_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "8a261a6e8bf9b864149bf7a1f041b218508b1b395f7dbc38016c6472eb4acf5f"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 69,
+    "project_relative_source": "runs/20261206T225328_compact_resource_pi4b8g_104_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "3667675f4380ce37c2ddc3214de5a06336398fce0280cdfcdc55a74e0c212a7e"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 70,
+    "project_relative_source": "runs/20261206T225810_compact_resource_pi4b8g_104_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "7af43d4b81ab0036f545115838fa853f7a157d40fe4eb0d3ef76764e7f12bfd1"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 71,
+    "project_relative_source": "runs/20261206T230018_compact_resource_pi4b8g_104_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "7f38d3967231ef228db740de2041d84198c23db35331c572ddf43e9d139cb132"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 72,
+    "project_relative_source": "runs/20261206T230500_compact_resource_pi4b8g_104_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "042b1b67a3117a0b329fa7543177e500ae3f053c026ed75d0ac7a5f7124440ab"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 73,
+    "project_relative_source": "runs/20261206T230941_compact_resource_pi4b8g_104_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "68490b78f018b375dcf6c04ca6ff91c4715d4e623cb30d8acd40e43491157d54"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 74,
+    "project_relative_source": "runs/20261206T231150_compact_resource_pi4b8g_104_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "22ceaccf5b2384645812ee9bd7715a2c22b352e809ddbd4f6543e1df46fab835"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 75,
+    "project_relative_source": "runs/20261206T231631_compact_resource_pi4b8g_104_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "2c2a2992abd8e0f56bb37c0fbe371bb66e6d6578f9bd00328d9402d839db3832"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 76,
+    "project_relative_source": "runs/20261206T232113_compact_resource_pi4b8g_104_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "78b6a2cce81756fa065b0840afdb96c57953193d2221ea9d749b3f838b796ba8"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 77,
+    "project_relative_source": "runs/20261206T232320_compact_resource_pi4b8g_104_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "b1004c158d0aefbc621618de4126ca5b943b2ca8ce573ec0ed9941e52429e7ba"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 78,
+    "project_relative_source": "runs/20261206T232802_compact_resource_pi4b8g_104_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "67c61eff7c6e4e9ffc78ed57632367e993f264b9e8b6372777758424e1219961"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 79,
+    "project_relative_source": "runs/20261206T233244_compact_resource_pi4b8g_104_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "ee0d90344b4fa67f9f2a70f2bbcf9445d34cd73d2f660c7fed4b895d6d000384"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 80,
+    "project_relative_source": "runs/20261206T233452_compact_resource_pi4b8g_104_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "3b6fc136bd55014907661abe360417f56d53dec7ae8b3e06e1a5a4861009d191"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 81,
+    "project_relative_source": "runs/20261206T233933_compact_resource_pi4b8g_104_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "3a889b6c74350febeefe8413d4e2f7e7fcac8ec5180b90f2bdf77e909940ed81"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 82,
+    "project_relative_source": "runs/20261206T234415_compact_resource_pi4b8g_104_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "2b74ab83b6b71365d179adc171e5a62f363e0274da1cb4aa3d32aff96ccf8486"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 83,
+    "project_relative_source": "runs/20261206T234623_compact_resource_pi4b8g_104_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "bb8a129ad98b8f54a47fe97dd074fb1cf092b3f2a344b07cd7c1694168e42d69"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 84,
+    "project_relative_source": "runs/20261206T235105_compact_resource_pi4b8g_104_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "8d4d917406e08bba2d52f8ed8e6323226946e3b12fd7252fedd76abd45bc84b6"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 85,
+    "project_relative_source": "runs/20261206T235547_compact_resource_pi4b8g_105_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "8b7859696f277abaf5bed3a3d137af880e84088f9f509e9470057b4f810453bd"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 86,
+    "project_relative_source": "runs/20261206T235755_compact_resource_pi4b8g_105_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "c41ca0c679a672c546b7ba3703b79c24cca880e71d541adab62bf69d89831479"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 87,
+    "project_relative_source": "runs/20261207T000236_compact_resource_pi4b8g_105_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "3956f97c31ff76057bfbc6efceb06b9feffe145b5e0480e0e12132bdad4867cb"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 88,
+    "project_relative_source": "runs/20261207T000718_compact_resource_pi4b8g_105_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "fec3048a6d3ec8304dd8e1c209671f38844f47aefe97b3d9e9b182f9460b4c7f"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 89,
+    "project_relative_source": "runs/20261207T000926_compact_resource_pi4b8g_105_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "53971e5ac1260246f1e1067013690e63651ddc4fd8de737f3ce1cede16114ea2"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 90,
+    "project_relative_source": "runs/20261207T001407_compact_resource_pi4b8g_105_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "aa1342811b48ad9afe6fcd9d4dbb525ebab0029bae285dd8ae126f9859648dbf"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 91,
+    "project_relative_source": "runs/20261207T001849_compact_resource_pi4b8g_105_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "ddc230009143d2e3bf83edb1df52ce93472aae2977fa00c32ab112870e267118"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 92,
+    "project_relative_source": "runs/20261207T002057_compact_resource_pi4b8g_105_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "024417c75f09ced259de5b9e80b952583737557fb9882f8cbc75a4230d711bc9"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 93,
+    "project_relative_source": "runs/20261207T002538_compact_resource_pi4b8g_105_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "08506eafa59ef7dc0469b1d1afdc11bf2c3a8389e41b5d51e0e3c5972cb0acc9"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 94,
+    "project_relative_source": "runs/20261207T003021_compact_resource_pi4b8g_105_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "14f3e6aad019f425ad7c510f57fae0599fc9ca03822425c7c1612c4e7ec85481"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 95,
+    "project_relative_source": "runs/20261207T003228_compact_resource_pi4b8g_105_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "d26e07b629f91ded8a318c9a281fe9814a20a308f7a6995595b0cda039a1f455"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 96,
+    "project_relative_source": "runs/20261207T003710_compact_resource_pi4b8g_105_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "df17611f3079a54a79af60231e1594a14917edb309558f456dbbcd004006cc90"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 97,
+    "project_relative_source": "runs/20261207T004151_compact_resource_pi4b8g_105_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "dd81c661e1d179295d66d0e4f2a89244c39e87b73ae7571b0ea4eeec5e9a7b31"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 98,
+    "project_relative_source": "runs/20261207T004359_compact_resource_pi4b8g_105_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "ec68c0a0f9791941574a1543f8b011c1ea44bb554af7e57ad2f87f7ccae358d4"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 99,
+    "project_relative_source": "runs/20261207T004840_compact_resource_pi4b8g_105_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "6420af9fb8b3bd0848a4e68e7581c8deb3cc00030961814c03372c56554834b2"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 100,
+    "project_relative_source": "runs/20261207T005321_compact_resource_pi4b8g_105_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "2d7a065794af2d9b1c4e8007a1e688076bdc377b95f15d308253ca0158573c1e"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 101,
+    "project_relative_source": "runs/20261207T005529_compact_resource_pi4b8g_105_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "56dee263f471f0e1eec3de0d84bf71c66d822dced42c9f1cb36ccd37b8528710"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 102,
+    "project_relative_source": "runs/20261207T010011_compact_resource_pi4b8g_105_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "8ed62b596f2d434c0c628f10ef971a19c00b7b5b3eaee2ee6854a0f85dc53c3a"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 103,
+    "project_relative_source": "runs/20261207T010452_compact_resource_pi4b8g_105_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "3a9b8b79ad12d37934156e3d4bc35046a69462c77cfd8af4f9778255658c121b"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 104,
+    "project_relative_source": "runs/20261207T010700_compact_resource_pi4b8g_105_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "a049df0bb6d5df706dfda5d78575621a34a0f855e966e0292852d35a2c380605"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 105,
+    "project_relative_source": "runs/20261207T011141_compact_resource_pi4b8g_105_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "a2dff68514fe4d14b04e3cea932c9ad273825bce1ab30e6999c904ec1f4d6945"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 106,
+    "project_relative_source": "runs/20261207T011623_compact_resource_pi4b8g_106_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "3f4f575a54cb18cdfc5b2c84b17860650d4cdcd0d49a0f98a75332b88a50dc48"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 108,
+    "project_relative_source": "runs/20261207T012132_compact_resource_pi4b8g_106_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "c149cf0862d4040bc0a70a0bf008c5b64a8f50dcb75b30e63ab1f2bc5a8bbfd1"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 109,
+    "project_relative_source": "runs/20261207T012614_compact_resource_pi4b8g_106_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "c51b308dc57aff07874be9d26711f2bf19483616b1860fc65eadc35ee93e8229"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 110,
+    "project_relative_source": "runs/20261207T012821_compact_resource_pi4b8g_106_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "69fcca7ac3781829711d74ff4103f7febb14c565f6af4c0ffdbf204e17027f94"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 111,
+    "project_relative_source": "runs/20261207T013302_compact_resource_pi4b8g_106_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "446f087cecda6fe45eb3952ed574bdf27a6bd654f49a87afb5f2dd8ec327011b"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 112,
+    "project_relative_source": "runs/20261207T013743_compact_resource_pi4b8g_106_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "092fa6d4820e70bc2e6f58dfe3444b5f92b542d840d324d7156838ab43588899"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 113,
+    "project_relative_source": "runs/20261207T013952_compact_resource_pi4b8g_106_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "04bb7f6e813cf28e24a369f68e369a6fac51b979e245dfa8cb52e744cc0a10c8"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 114,
+    "project_relative_source": "runs/20261207T014433_compact_resource_pi4b8g_106_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "eaa9b6705cfdc121af903c80cd72504c2b57affeedf6a435b24a67b791b6ef35"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 115,
+    "project_relative_source": "runs/20261207T014914_compact_resource_pi4b8g_106_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "72205a7eed9ccfc6aeb607e50dd80b30c7411fd6da880f6ce061e3869299565a"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 116,
+    "project_relative_source": "runs/20261207T015122_compact_resource_pi4b8g_106_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "b512ddedc677378f61caa34c045f266080f54959dc83de3d08a78a0377a81602"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 117,
+    "project_relative_source": "runs/20261207T015604_compact_resource_pi4b8g_106_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "a0694c55d1eb0c5f722a8156c0236a68aeda13ccfe71547235baee4816d53973"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 118,
+    "project_relative_source": "runs/20261207T020045_compact_resource_pi4b8g_106_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "3b6fe09b8d2caafa9abcdebe46812d813ed33e84c596a42848cddebcb35a544e"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 119,
+    "project_relative_source": "runs/20261207T020253_compact_resource_pi4b8g_106_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "418649a5ebe056a70207b606e22a4c2e2029f9dafc1bf96ac96e9ce848c70056"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 120,
+    "project_relative_source": "runs/20261207T020734_compact_resource_pi4b8g_106_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "888268cac7b0bf74b30cbb1541cdcdfd6fbaea1bbc2091e1de5063564380a5ee"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 121,
+    "project_relative_source": "runs/20261207T021216_compact_resource_pi4b8g_106_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "b430c1505641dc763233a038774cfb231aeb9c55b73d9b05642265e20213964f"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 122,
+    "project_relative_source": "runs/20261207T021423_compact_resource_pi4b8g_106_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "e368d560ba9075427cbcfef2beddf39b70d71d7fa2cc5c11fb0448ee75afb6b1"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 123,
+    "project_relative_source": "runs/20261207T021904_compact_resource_pi4b8g_106_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "f1e34bf2a0891f64bbe6c7c6edd86c44b0efa087ce65ad0903e0aa58cfb7b649"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 124,
+    "project_relative_source": "runs/20261207T022346_compact_resource_pi4b8g_106_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "1ef059b6dd35d50a99b4e919f424d7a25596bc4c54ab479e322c77ec874b6f4b"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 125,
+    "project_relative_source": "runs/20261207T022554_compact_resource_pi4b8g_106_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "00adf5cfb7b075db1ff946e8f365e507e31b0637222cb2826a310420c500eb1b"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 126,
+    "project_relative_source": "runs/20261207T023035_compact_resource_pi4b8g_106_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "5c6874c0328d91c970472a1fd0efd4dbcfd342dfa75c196a1311ca0ab3d623c6"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 127,
+    "project_relative_source": "runs/20261207T023516_compact_resource_pi4b8g_107_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "48126614e5370f7907ed418bdcba6c012c70d97c7ece4d7c92603f0dcbd203b6"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 128,
+    "project_relative_source": "runs/20261207T023725_compact_resource_pi4b8g_107_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "0d46e09d9f42765b40fb0d14135f51b226363d0eed061c0af4f5d845acb8b1b2"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 129,
+    "project_relative_source": "runs/20261207T024206_compact_resource_pi4b8g_107_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "10873c737a55edc3933d9f231c44dd877ba8bace67ea5a980441f3d2d44a1d46"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 130,
+    "project_relative_source": "runs/20261207T024648_compact_resource_pi4b8g_107_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "1debf2f38170320c38bfefdf8b15d6c458cc06a77af04d43009b1567d5f3e696"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 131,
+    "project_relative_source": "runs/20261207T024856_compact_resource_pi4b8g_107_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "412e8be5de349031fe52b1596b1d685facb1cfe8599dd835c361ed3da09c3221"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 132,
+    "project_relative_source": "runs/20261207T025338_compact_resource_pi4b8g_107_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "19e97d3d3741a61b6f9ae09ac37c3a66d9b1487b637ea30a2f56af97048dd926"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 133,
+    "project_relative_source": "runs/20261207T025819_compact_resource_pi4b8g_107_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "a875931641e06f1a8c8456f254bc3919a52fb7347e559b0cef7780c0ffb3b9e0"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 134,
+    "project_relative_source": "runs/20261207T030027_compact_resource_pi4b8g_107_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "82ff393dbd68511ed4e52092563dfe3afe6cddafb7d400a1b7886955191dfe00"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 135,
+    "project_relative_source": "runs/20261207T030508_compact_resource_pi4b8g_107_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "d48e373313c8b03276df9795d6ba74889e8be361394fd903bd8d032b8cceea20"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 136,
+    "project_relative_source": "runs/20261207T030950_compact_resource_pi4b8g_107_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "2298396852d17d5503d364d34a59645778b7f3d784486db1b3b423cb4e8c6f21"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 137,
+    "project_relative_source": "runs/20261207T031157_compact_resource_pi4b8g_107_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "dacebf1c75f88d7dc9633209fd356a164dc6928d27d625b2663fdc7e4f7bae67"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 138,
+    "project_relative_source": "runs/20261207T031639_compact_resource_pi4b8g_107_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "120327fb392bb9f8e5b92b3f739bdc2b764c07b1fc946f4d25811bf169ba6153"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 139,
+    "project_relative_source": "runs/20261207T032120_compact_resource_pi4b8g_107_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "3e454f0fe3c03fbc365c3df4ea0dff18f7001d196ac496344f1842f80e4ab1c9"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 140,
+    "project_relative_source": "runs/20261207T032328_compact_resource_pi4b8g_107_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "db6e3178ffba50d3eee83a1edc424fcbf40388b97c4654e09920df05438851c8"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 141,
+    "project_relative_source": "runs/20261207T032810_compact_resource_pi4b8g_107_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "5e4bdbad8e706f0b62e84b36ae38bc35478d90514ee6a10e68ae8800db3a1d03"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 142,
+    "project_relative_source": "runs/20261207T033252_compact_resource_pi4b8g_107_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "875a5b7e0080a6660a041c1c7422aa4a459b723f1681b333563f062d42dab3d7"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 143,
+    "project_relative_source": "runs/20261207T033501_compact_resource_pi4b8g_107_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "bcb707163b200052926c62b1b9f6937ca0da618e5693f1e0765c384b715040f4"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 144,
+    "project_relative_source": "runs/20261207T033943_compact_resource_pi4b8g_107_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "ed0de516eb1e59342bc7b1977781cf2462cfd5258aedd8e98dcdd3b3acf3e2a6"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 145,
+    "project_relative_source": "runs/20261207T034424_compact_resource_pi4b8g_107_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "35e51e29dea766d85b52fa539804f9595cb04d966483550b7f234fb7737d4018"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 146,
+    "project_relative_source": "runs/20261207T034632_compact_resource_pi4b8g_107_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "3c7e11caee1032cb89b17775a68de9bd97dd726baacba56213da3af05d0a6bb4"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 147,
+    "project_relative_source": "runs/20261207T035114_compact_resource_pi4b8g_107_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "38d4a7e42d6c644d61b8b5fe35dadbe497a5daf0d8c7fcb493d7596a8d957ec3"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 148,
+    "project_relative_source": "runs/20261207T035555_compact_resource_pi4b8g_108_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "b1bb9f469a09b238cb1ad1f3ec39de9caa048cb3e586e738d80578f43ed38aad"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 149,
+    "project_relative_source": "runs/20261207T035803_compact_resource_pi4b8g_108_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "a2a246d7465177a7d989c7cff81cfc488ed827654b613fc67dfec963670856ec"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 150,
+    "project_relative_source": "runs/20261207T040246_compact_resource_pi4b8g_108_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "7f33e6944b26b575bc5d252efdf735d3719c185ed291eeea2b965969a401f620"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 151,
+    "project_relative_source": "runs/20261207T040728_compact_resource_pi4b8g_108_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "d8c4fd694f85f342543c0301373f1dfb9ce959ff5896c87c5a7003de632359c1"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 152,
+    "project_relative_source": "runs/20261207T040935_compact_resource_pi4b8g_108_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "6d18f223ba06b2ae0341bdcf0e66c5433aa2ae780f25a26a2e1740c9de8d1108"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 153,
+    "project_relative_source": "runs/20261207T041416_compact_resource_pi4b8g_108_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "4483e275b1149118a1824ce35594e86de5c083c1c30c059deb40123403fe2edd"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 154,
+    "project_relative_source": "runs/20261207T041858_compact_resource_pi4b8g_108_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "ca766739694c0be68b2b6ef4149e86de0eb29b9406a259673c1b7ffc95070242"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 155,
+    "project_relative_source": "runs/20261207T042106_compact_resource_pi4b8g_108_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "e439f532f78996128933054095007c836d0f3a2d4c13c14e10f98f4b69e3c7a6"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 156,
+    "project_relative_source": "runs/20261207T042547_compact_resource_pi4b8g_108_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "5750167bf2aaf0cdbc2c231063e36f18c2b8425bc2e5be724b22719a01ce284c"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 157,
+    "project_relative_source": "runs/20261207T043029_compact_resource_pi4b8g_108_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "7f4bbb3305e092d54d2ca258df1ec3bef7179424d9dadefcc190e7d45a1e5bfc"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 158,
+    "project_relative_source": "runs/20261207T043237_compact_resource_pi4b8g_108_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "6fd34059da4c7df97f18961feddc3aab87f0155fb593cf95723e855869954142"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 159,
+    "project_relative_source": "runs/20261207T043719_compact_resource_pi4b8g_108_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "831dfc0b239b8bd22c61c543015ce99f2321c04c70106e25434c2dd5875eddae"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 160,
+    "project_relative_source": "runs/20261207T044200_compact_resource_pi4b8g_108_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "5d588420218dab28d7b256daaafe8365b773419074329eb7a49437a0d133bd05"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 161,
+    "project_relative_source": "runs/20261207T044408_compact_resource_pi4b8g_108_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "88066d586e1be0576d8985823a1af704f234e9c399e84d6920e7b85bc00ca7a3"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 162,
+    "project_relative_source": "runs/20261207T044850_compact_resource_pi4b8g_108_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "b7aa3dcd4ebff22d55a34b1f8ede22ceaa89bdae17eda693bc6669a2690caea7"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 163,
+    "project_relative_source": "runs/20261207T045333_compact_resource_pi4b8g_108_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "fcda08f96f07b8d781d486be3e69c0234b87d298c6ec5f002aba7f15919353db"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 164,
+    "project_relative_source": "runs/20261207T045541_compact_resource_pi4b8g_108_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "8f0326a8a1c3afeda94cf740655df7d2715bfaa0ac1cce80870f89d181ed2fec"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 165,
+    "project_relative_source": "runs/20261207T050023_compact_resource_pi4b8g_108_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "39be2160bb406ddadd50e65ce54f92fb351e7479c91732ed25b6fdaadde4a6f0"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 166,
+    "project_relative_source": "runs/20261207T050505_compact_resource_pi4b8g_108_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "331721f0954b8a1031e1de38582ec1966de24aab0363ff66e89eec5849c43b05"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 167,
+    "project_relative_source": "runs/20261207T050713_compact_resource_pi4b8g_108_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "41bdcd32916bf11f546cc883b0f066d123b34a5774fb37159f50d04ae86ef54f"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 168,
+    "project_relative_source": "runs/20261207T051154_compact_resource_pi4b8g_108_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "e5a11b045d2090db37ad1aca570999ed2e2e17a4f2846077706fc8bed98988b5"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 169,
+    "project_relative_source": "runs/20261207T051636_compact_resource_pi4b8g_109_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "c21705a0f3550a79562e80b3031ac0e0c04f055465f52e5336e6ac7ad84a9e94"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 170,
+    "project_relative_source": "runs/20261207T051844_compact_resource_pi4b8g_109_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "4574b2850b3ecde579fae452bdf5a2f4d680435111c26501277b42fbcd38ba9d"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 171,
+    "project_relative_source": "runs/20261207T052325_compact_resource_pi4b8g_109_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "d3c2bb22da343bc3710cada61274b75f4a3e5952a5dce22ad7c9b88e2931b808"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 172,
+    "project_relative_source": "runs/20261207T052807_compact_resource_pi4b8g_109_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "425eac9c92ea6ebd64a82a48f4ad2ba4bcb974c7793c7d127bcd7265f5fd04d8"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 173,
+    "project_relative_source": "runs/20261207T053015_compact_resource_pi4b8g_109_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "b37253defbbb3ffd57d7f4362b79f4572e107f721f9c8f1b2102dddd7f904582"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 174,
+    "project_relative_source": "runs/20261207T053456_compact_resource_pi4b8g_109_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "6c4121d9c3976b76a5ff14ff19bc2c26a61c1fe084bcf2e51b2b9bb4bc618d13"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 175,
+    "project_relative_source": "runs/20261207T053937_compact_resource_pi4b8g_109_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "310c3c670909262a373fd45f3c4fe4b76708fb234117dff2d530933a20911794"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 176,
+    "project_relative_source": "runs/20261207T054145_compact_resource_pi4b8g_109_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "7aeb53302639855707246a91b3e32529746703605ff02f7777db5d91822f5f92"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 177,
+    "project_relative_source": "runs/20261207T054626_compact_resource_pi4b8g_109_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "9162e32d8288e8254c9807b7b00cd425c05f096ac04b6af0c5cfda233841f248"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 178,
+    "project_relative_source": "runs/20261207T055108_compact_resource_pi4b8g_109_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "ecee2b29ed59cb1b4ff4a9883be648693ba8807336d56fad39314bba1bf345f1"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 179,
+    "project_relative_source": "runs/20261207T055316_compact_resource_pi4b8g_109_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "45bbb4e4c41e3a176d4e8aedaf00eeef8985e5aec3c3a8a18210e30fe3ede897"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 180,
+    "project_relative_source": "runs/20261207T055757_compact_resource_pi4b8g_109_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "55922a671d8ed11e22da383717948f91d38f950b85fba35a05852423d2ff10a1"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 181,
+    "project_relative_source": "runs/20261207T060238_compact_resource_pi4b8g_109_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "c9f0b18744babd4d40515ec2c50cb0ad7334689747fb8575b2b6ac4dda61ee32"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 182,
+    "project_relative_source": "runs/20261207T060447_compact_resource_pi4b8g_109_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "3e94bd0b05057101f05faf69f13ad4eaea141f897f197ddceadd429490b25236"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 183,
+    "project_relative_source": "runs/20261207T060929_compact_resource_pi4b8g_109_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "e3d044ef9c4c50c094cf77da8bdf0bc27615cdf44cccfc2ffa583b92a28a880a"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 185,
+    "project_relative_source": "runs/20261207T061540_compact_resource_pi4b8g_109_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "5856c2a16a3343e7f549c9b5557f95a0358d18e0f13c5e979c4cf5da02d0c39e"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 186,
+    "project_relative_source": "runs/20261207T062022_compact_resource_pi4b8g_109_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "5632989d2c6274e6f49e51475b801a134b8324f81613c2eda28e4ee573e26b4f"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 187,
+    "project_relative_source": "runs/20261207T062503_compact_resource_pi4b8g_109_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "6e9e35a0f9bda6440eaee1c6ac19d07c355479931b6bb4fc10f456c9eae4a8c3"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 188,
+    "project_relative_source": "runs/20261207T062711_compact_resource_pi4b8g_109_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "36f3016699e041a0a35f16a1a50289ec59198d95b87ff4f06874abae3a1d2d37"
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 189,
+    "project_relative_source": "runs/20261207T063152_compact_resource_pi4b8g_109_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "1e6f02a1e233f7ef1405bb18980d6c78cde1baee50f24920b63a3afc01a0b6fb"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 1,
+    "project_relative_source": "runs/20261204T171805_compact_resource_pi5_101_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "d90c6804ffd590497d7c14ff9a745b407d6bd616ea7a08945620b520407f4a2d"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 2,
+    "project_relative_source": "runs/20261204T172012_compact_resource_pi5_101_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "c7f39a1621ae41ed65efa8639a8d203be9d08e7ce33cfe0c86ea91531794dc6e"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 3,
+    "project_relative_source": "runs/20261204T172451_compact_resource_pi5_101_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "3daa307c76eb330211e51bbd52a3e48519a440e0e5b0d429fa50e7d0c8aaf657"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 4,
+    "project_relative_source": "runs/20261204T172931_compact_resource_pi5_101_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "5b56b8af80c61db282a009bdf7229e59e35581e503ca591049c254b694aa545b"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 5,
+    "project_relative_source": "runs/20261204T173138_compact_resource_pi5_101_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "59ff2e0e06272789f2a58ebc047965653d3f40a27e10d6be4e5620effdd48326"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 6,
+    "project_relative_source": "runs/20261204T173617_compact_resource_pi5_101_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "394dbc5a794de3acf61d704780d5f853228f07baabe6c97f4092b96a4dbf89cf"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 7,
+    "project_relative_source": "runs/20261204T174057_compact_resource_pi5_101_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "a8384e19e18d99bfffc5ba312bfd9fb874fe7529f81ad32855bbef74e6847b78"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 8,
+    "project_relative_source": "runs/20261204T174305_compact_resource_pi5_101_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "072c419dbcb45ee90d383c837eab83032502fb6d2a27773f83f9cf3127caf341"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 9,
+    "project_relative_source": "runs/20261204T174751_compact_resource_pi5_101_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "6e659db93676b862c1a9134e34e8f6277c2aaa6ad919a9a1a8fe0606330ceb30"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 10,
+    "project_relative_source": "runs/20261204T175231_compact_resource_pi5_101_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "d501171fc178e5306d082ce5a72f6bfe0086f16820eae72a631230d40b8c960b"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 11,
+    "project_relative_source": "runs/20261204T175437_compact_resource_pi5_101_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "59e112d777c4d1c59e9163ba0c0804e051eba5fa29c559a7c69dec0a0c061d25"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 12,
+    "project_relative_source": "runs/20261204T175917_compact_resource_pi5_101_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "abdc3128638328cd7c8836a13246e91128b1c62d21aee4c34bb1587fdea75bb9"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 13,
+    "project_relative_source": "runs/20261204T180357_compact_resource_pi5_101_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "1b34b93015d133c12605971c799246b51385e0391cf8be8b2b7e5d475efbd3f1"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 14,
+    "project_relative_source": "runs/20261204T180603_compact_resource_pi5_101_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "2ee5e312687ab738c0f62e7141febdabd9af5e138a13953502cc3574661f33b6"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 15,
+    "project_relative_source": "runs/20261204T181043_compact_resource_pi5_101_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "4b09df1023b2d82ed94111e17f97d00dba702f5485de34cf7ba17c5e383d5046"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 16,
+    "project_relative_source": "runs/20261204T181523_compact_resource_pi5_101_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "5dcafa54fd70c83a12d565e63f5f48afc4527a446bac41c39dbf7146be4745ab"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 17,
+    "project_relative_source": "runs/20261204T181730_compact_resource_pi5_101_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "c6e16be1172a46e307ec996d494eb7192f2619e976cb949e3206d19ba692d198"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 18,
+    "project_relative_source": "runs/20261204T182209_compact_resource_pi5_101_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "cfe957c9e8725c8fc5adb73d5b7e02c7c427c641c577e61f3d79c373c2fa390b"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 19,
+    "project_relative_source": "runs/20261204T182649_compact_resource_pi5_101_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "f3e56888c0d1cf461b5504b2104fc55523367eab8f2bde8c0ec97cdc14ec25a2"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 20,
+    "project_relative_source": "runs/20261204T182855_compact_resource_pi5_101_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "b62b5c557cc1a5bc577c9f340d7eaa30772a41264e9c4d2850e27e9f073a3ecd"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 21,
+    "project_relative_source": "runs/20261204T183335_compact_resource_pi5_101_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "6ec493e6ec1667349754facfdf952f36ca7f6e90adc87f257bc9b3b58cd53aa5"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 22,
+    "project_relative_source": "runs/20261204T183815_compact_resource_pi5_102_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "b308b823b0a16d3b7800ff2e63cc89a756f4977f392f55e833334100849906cc"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 23,
+    "project_relative_source": "runs/20261204T184021_compact_resource_pi5_102_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "2eaa4fe07a12af4932af2e5ccd39167b2aa0efb064dbe7cc6298a81f0b99cf53"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 24,
+    "project_relative_source": "runs/20261204T184501_compact_resource_pi5_102_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "c6f88418ddb5b3d1912cf68417cb52a23f28a96836a46ea039e1beaab6b7a9e3"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 25,
+    "project_relative_source": "runs/20261204T184940_compact_resource_pi5_102_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "c10c66af96114b30fa7c56ebd2e147201888786d8913a0c5a064c024ab8d5aff"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 26,
+    "project_relative_source": "runs/20261204T185148_compact_resource_pi5_102_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "1f152f5333a81079c3cabe9ee1f9be1c0c2ce0a97b587379cddb77e24643185e"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 27,
+    "project_relative_source": "runs/20261204T185629_compact_resource_pi5_102_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "2bd82fa8159161a5a5b643b9081fd531f950aed6e585554ccd6fa46756db0409"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 28,
+    "project_relative_source": "runs/20261204T190109_compact_resource_pi5_102_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "1764ab27838e3dd7bbb5134c46bb0a87076ccdf05700b30d9c79f707801263c0"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 30,
+    "project_relative_source": "runs/20261204T211320_compact_resource_pi5_102_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "930da186e15bcdbfecf3a3f0567f7d089cb874c86f8e6a7aa12bc8c4c4050c93"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 31,
+    "project_relative_source": "runs/20261204T211800_compact_resource_pi5_102_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "135753ace6e98181a4ab032d567873341aa336289e88e274d04ee588d42fc094"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 32,
+    "project_relative_source": "runs/20261204T212007_compact_resource_pi5_102_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "567ca9cd0f0e592c1831def7658d7296710cd0d774c6bae50536005816433e7c"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 33,
+    "project_relative_source": "runs/20261204T212449_compact_resource_pi5_102_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "81fa6a2354f76a6f7ccc423900f43ae78848ee9f457d7151f6f8d6d8fec4607a"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 34,
+    "project_relative_source": "runs/20261204T212930_compact_resource_pi5_102_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "236150e7426e09e63498a575034ad4c62d4585c24e92658988ecf68f68f7f6ad"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 35,
+    "project_relative_source": "runs/20261204T213137_compact_resource_pi5_102_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "5b4a9dd57a10e47477b31812ce20eff6f08f1538ff89cde13442bca3bfcc352b"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 36,
+    "project_relative_source": "runs/20261204T213617_compact_resource_pi5_102_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "889cd453194bf97e684f99c4dd42ce0c32c77fb9e7b403e73b23490df6b3075d"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 37,
+    "project_relative_source": "runs/20261204T214058_compact_resource_pi5_102_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "6a5da1c4f57f74933b1e8b709871e829255ab8f4caa4d3ad0b52fa75102a8fc7"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 38,
+    "project_relative_source": "runs/20261204T214304_compact_resource_pi5_102_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "fa75bed5532de45a087a805c3b4e7edf5a2f802a5c48d9419c0aed5a46c6b5b2"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 39,
+    "project_relative_source": "runs/20261204T214745_compact_resource_pi5_102_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "0de8fd0a666e0fa25741277b9d803730f5b220d4643ff171ec2312898605c0a9"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 40,
+    "project_relative_source": "runs/20261204T215224_compact_resource_pi5_102_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "5f40a1a4d14af189b4379910cd482ccdc3c7fa038294a8e1ad30983ff9a4693f"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 41,
+    "project_relative_source": "runs/20261204T215431_compact_resource_pi5_102_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "0df3c69b364932c89f6666034d4a3a0101bc40bbc4300959b6e24483ff88fd96"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 43,
+    "project_relative_source": "runs/20261204T220158_compact_resource_pi5_103_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "2002610df02a7748959ad74cd447ef275d3e50c32fe194df47c4904c0eefddf9"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 44,
+    "project_relative_source": "runs/20261204T220408_compact_resource_pi5_103_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "0fe3aa8ceaa5cb34d01662d5d0eb66e0cec80bfc555a66efb047b22e9c4d7f93"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 45,
+    "project_relative_source": "runs/20261204T220848_compact_resource_pi5_103_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "1205ab9630241e6108686bba3cd4da9a3efa48e3c52fde9fa026aa7aee4de3b8"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 46,
+    "project_relative_source": "runs/20261204T221330_compact_resource_pi5_103_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "fd2c570886d6023e6b5f440e81c84e074fc47193e5854833b631c629e0c25ae6"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 47,
+    "project_relative_source": "runs/20261204T221537_compact_resource_pi5_103_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "9589ef24a61d68dc424bc2ff6dbea501769b8bc63dc20833d2c341ac3f42cbcb"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 48,
+    "project_relative_source": "runs/20261204T222021_compact_resource_pi5_103_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "eae4b0744c9fc3ad3ab7688ed0c97e2c665a70e838cc15839dcfb8cf73d59213"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 49,
+    "project_relative_source": "runs/20261204T222501_compact_resource_pi5_103_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "7eb5c90770e169b20f61ee1aa02b8621762976125c4498f35d0f49557170fed9"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 50,
+    "project_relative_source": "runs/20261204T222709_compact_resource_pi5_103_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "896b7d78f4523cd68755f1c9ca775e69d27211141a45566def4028e6ca8f5c4d"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 51,
+    "project_relative_source": "runs/20261204T223150_compact_resource_pi5_103_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "e38434dcdf621ea6319cbd9f8322816a26deb4e6dc98a049187fc6fa0c8e7468"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 52,
+    "project_relative_source": "runs/20261204T223629_compact_resource_pi5_103_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "192081aacd945f4926ebba7fdbcc1fbecd27967cc2f4de9ea81f127f3671d77f"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 53,
+    "project_relative_source": "runs/20261204T223836_compact_resource_pi5_103_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "62559ab0cb6bcd1ab6f6f6ecb58fb26993e0cb284bfbe8d39d7cf817f4775301"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 54,
+    "project_relative_source": "runs/20261204T224315_compact_resource_pi5_103_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "215da103c77caa9c9cc0418f99eb592c503854d5f49f8529caa400ec6c4b70b8"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 55,
+    "project_relative_source": "runs/20261204T224755_compact_resource_pi5_103_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "dfd33915b08c884d947959dc546dc67c5fef578aa07e2ae39ee88839862e8051"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 56,
+    "project_relative_source": "runs/20261204T225002_compact_resource_pi5_103_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "c9ae187d42e0b7b40adb55af36ef1254b3ce1cfcb57e5a684326953ffd4da0c2"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 57,
+    "project_relative_source": "runs/20261204T225443_compact_resource_pi5_103_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "f21b177f2f756d63c700a4812d771aae6aca0504ba7cdef5c70657eb3eab5715"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 58,
+    "project_relative_source": "runs/20261204T225925_compact_resource_pi5_103_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "baecb23c9212d948e51c8614b280583227c12d6bc7daf7334278f4f8d2f00817"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 59,
+    "project_relative_source": "runs/20261204T230134_compact_resource_pi5_103_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "dce309febfedd4a0e77ac18d9ea8a4b5f8273c1d3b08cb7659d77bf6ace42055"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 60,
+    "project_relative_source": "runs/20261204T230615_compact_resource_pi5_103_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "adbb338345ea35d87d298fb6a7a2371cbf07a80486c79440e5105fc160b80cb2"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 61,
+    "project_relative_source": "runs/20261204T231058_compact_resource_pi5_103_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "c90a97a760dc234e719a40dbcb7b79b7172058f1de8cfda2fe88e1f452de9520"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 62,
+    "project_relative_source": "runs/20261204T231305_compact_resource_pi5_103_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "a91a66dd0002c80d9bb9f31933d5c7d86af15ae76f0fc9e9992018f38e9344cf"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 63,
+    "project_relative_source": "runs/20261204T231747_compact_resource_pi5_103_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "30e2487b95311c6de3f0d4e12c94b4ad4e617a3d586022fb73cd2a54b504fb43"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 64,
+    "project_relative_source": "runs/20261204T232229_compact_resource_pi5_104_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "2f6e42266bbce2b2b6cd83245c26e0990a4727c67eb9666d4e8502b6d9301775"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 65,
+    "project_relative_source": "runs/20261204T232436_compact_resource_pi5_104_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "a2b7e842ff8084c420dc100715e1f95c96c665ca3a11e647ba7ec3687569e3bd"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 66,
+    "project_relative_source": "runs/20261204T232918_compact_resource_pi5_104_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "f960b2ba6b56825181f826b8980c62d458ebbf89614abf0fedcab2f54e47afc1"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 67,
+    "project_relative_source": "runs/20261204T233400_compact_resource_pi5_104_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "3221258602e26aab9ace310292795323746eb9a6ef8a56750e764e689685fe55"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 68,
+    "project_relative_source": "runs/20261204T233608_compact_resource_pi5_104_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "74379603f745bb325b4b5a22ade6e9b6a02eaedf047eca8ee4d5b95398c64743"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 69,
+    "project_relative_source": "runs/20261204T234050_compact_resource_pi5_104_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "8fe89144b8c80ec658d2ecbaa4163669ea7c02bd90d106eb40a412e7d59e4181"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 70,
+    "project_relative_source": "runs/20261204T234531_compact_resource_pi5_104_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "c8d9fdd7bb38fba95468620b6c038a72d6d8021766ba29164fa83621942b88bf"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 71,
+    "project_relative_source": "runs/20261204T234739_compact_resource_pi5_104_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "76defbfa901b666fb211d2b44f5030c15c645097334029bc759dc6f09d8ab93f"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 72,
+    "project_relative_source": "runs/20261204T235221_compact_resource_pi5_104_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "b2940d97b8b8974fff81cc1a8d3c27071a2de2b46d2f27cb5d4ed3bc66072833"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 73,
+    "project_relative_source": "runs/20261204T235702_compact_resource_pi5_104_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "da67955adc3e31e64857577bade4b53644c91794c40fb8370b2fbb218a28730b"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 74,
+    "project_relative_source": "runs/20261204T235910_compact_resource_pi5_104_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "d585700744a15c146fce99345bdc5ecd08371dabd4aca884f64384cea0a3c921"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 75,
+    "project_relative_source": "runs/20261205T000351_compact_resource_pi5_104_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "4d47e922b62c19706bb27f231209719fda4e2ed621cd7a78a9aeccccf759c5d5"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 76,
+    "project_relative_source": "runs/20261205T000833_compact_resource_pi5_104_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "921d3dfa0e93ee3eb50380338c3e097a8b680439c1d511c9e79fcda883d8ea18"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 77,
+    "project_relative_source": "runs/20261205T001042_compact_resource_pi5_104_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "8d986ceac87369264fa898207bdf7e5156acf9d2d362c2c1298a0ec296d8967f"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 78,
+    "project_relative_source": "runs/20261205T001524_compact_resource_pi5_104_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "e19ea4ca7f4920623e0c1c9921c3329151eb1c646dcbaa05708c75868afa8104"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 79,
+    "project_relative_source": "runs/20261205T002006_compact_resource_pi5_104_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "6ffa775ed77cefc3030c5ccb2ce9e3299b8ebbb1a5e768f1c6c1993c7c3b855c"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 80,
+    "project_relative_source": "runs/20261205T002214_compact_resource_pi5_104_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "dc8226fe85b70832e782b638604a8e27e172babfafa7b675a665bad6d29b3b4a"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 81,
+    "project_relative_source": "runs/20261205T002655_compact_resource_pi5_104_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "cd39826e0634dd1dd9a294143710cca3e12d364fbdc602aa56a07493edbc04ad"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 82,
+    "project_relative_source": "runs/20261205T003137_compact_resource_pi5_104_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "e11a4484f0fc25d1d906ccde0c8d466cb96d22edf581ac1ef702e3da3dacda90"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 83,
+    "project_relative_source": "runs/20261205T003345_compact_resource_pi5_104_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "8f4006980af40a81186dbbc6634eb84d243778dc8ea0b05ab1502aa44db1a48c"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 84,
+    "project_relative_source": "runs/20261205T003826_compact_resource_pi5_104_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "250ba9d1cc2b584dc989577973aadbb8784e61e417078554487076cf75f2d582"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 85,
+    "project_relative_source": "runs/20261205T004308_compact_resource_pi5_105_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "6187579b720f519c65cfb8c6f2e27f65f995bead10db68ffcfe06ba6239b53cd"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 86,
+    "project_relative_source": "runs/20261205T004515_compact_resource_pi5_105_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "7d46cabe936149e9c526aeae1166ea11de61e98b00e1f2ba7449373eaabe9c8b"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 87,
+    "project_relative_source": "runs/20261205T004957_compact_resource_pi5_105_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "0b3d73edee4fbe0a991d3a4af7601a8f31fdd7a4336c98efb3cd0cdf0a415aee"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 88,
+    "project_relative_source": "runs/20261205T005438_compact_resource_pi5_105_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "937b3fcaab46092fdf1b66017aed2f02567a262448e3b92c4eda8f91de2e2477"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 89,
+    "project_relative_source": "runs/20261205T005646_compact_resource_pi5_105_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "c608313bae0c4bb4ef6fcf16d3cb738d036625be82ae036c1ce2e15c7687db4d"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 90,
+    "project_relative_source": "runs/20261205T010127_compact_resource_pi5_105_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "877a112c04badb15bafd5d3526867417b8c8ad32ca37823147227cf5c5d3e6d7"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 91,
+    "project_relative_source": "runs/20261205T010609_compact_resource_pi5_105_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "03dd950d9eaf04006096240f99f0669bf8894432e52f2d5074ea7131254ccdca"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 92,
+    "project_relative_source": "runs/20261205T010816_compact_resource_pi5_105_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "17ed27c80ae5d5220ed509eeeb1a6c106f52dea63a5402ce4233012ca6bed595"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 93,
+    "project_relative_source": "runs/20261205T011258_compact_resource_pi5_105_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "5f892c7a3ded4ddd7bbb7309ede45b3d160cabea9b87e9d9bf61a0a1d7a57cfe"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 94,
+    "project_relative_source": "runs/20261205T011739_compact_resource_pi5_105_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "808a191ecbe0bfb81d7d305bf8682324ee041972c9f25b3c9c4e83e6317ead3b"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 95,
+    "project_relative_source": "runs/20261205T011947_compact_resource_pi5_105_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "9bf9f22963b911392b63cd0c58d2649229e0040c8e68e851bfeca358e33ce52d"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 96,
+    "project_relative_source": "runs/20261205T012428_compact_resource_pi5_105_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "ce64c0cf0ae11775b74bc900d294480be450081610a9892cc45c47437ab0beb0"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 97,
+    "project_relative_source": "runs/20261205T012910_compact_resource_pi5_105_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "cfbba3c0366feb135e9d025e2d64fdb55994e697ef8136cbf78226d0f6acbb32"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 98,
+    "project_relative_source": "runs/20261205T013118_compact_resource_pi5_105_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "f3db88e3bbc458141e3e3ba85c12a070b81a3a893e8a41adcb896156048e10ab"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 99,
+    "project_relative_source": "runs/20261205T013559_compact_resource_pi5_105_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "55416f621f4cce3b9671c3c80207c5efca92e987ec3c9836218b603b3ecb67ab"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 101,
+    "project_relative_source": "runs/20261205T014216_compact_resource_pi5_105_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "90fee834b6dd18137e1f1a12cb29f307a73fa091f3362ff645326c8976acd339"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 102,
+    "project_relative_source": "runs/20261205T014658_compact_resource_pi5_105_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "940e493a9cb77c8fbb45e051deb8422e7a167d226fa38ae98ac4102b6be63e62"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 103,
+    "project_relative_source": "runs/20261205T015139_compact_resource_pi5_105_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "09e74ef4ded21d2d698d72f57a38aacfed791be3712ac10c67ad723a3f4b57a2"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 104,
+    "project_relative_source": "runs/20261205T015347_compact_resource_pi5_105_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "60bff655e27c9adf797afed462e274939ae716cdd8a6075111a4ecdad10b7700"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 105,
+    "project_relative_source": "runs/20261205T015828_compact_resource_pi5_105_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "8ef77e8c3502f04f9a1e9c1093a0ecd1c7736f71466426b812b0275ba186f40a"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 106,
+    "project_relative_source": "runs/20261205T020309_compact_resource_pi5_106_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "d310544a93a07bfa51a5860111e9a9b5fa1b3ecd4a3662acc4532e3449f9b8c2"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 107,
+    "project_relative_source": "runs/20261205T020517_compact_resource_pi5_106_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "d1de30386c52ae91220ea7e86a5eaf7a39b5b40bd052519ed31e66c71933fbe4"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 108,
+    "project_relative_source": "runs/20261205T020958_compact_resource_pi5_106_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "15fecd716480bc2af01cd9bbf22f892cf06560bf90399e1ad85d7a7ae47ca8da"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 109,
+    "project_relative_source": "runs/20261205T021439_compact_resource_pi5_106_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "133ce8c81e8a41f85c05a329288509fe71ccdbbf5ce0dddf31f640fa6c2f0f2a"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 110,
+    "project_relative_source": "runs/20261205T021647_compact_resource_pi5_106_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "e2eedd8191a3e9b78a36a072b7be7b6e2bb096193b91701e2ebb7d4627e9ba02"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 111,
+    "project_relative_source": "runs/20261205T022129_compact_resource_pi5_106_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "d8d6172da389f987f04935c4d6853018a6c705620963bc65751880f3dc2fb732"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 112,
+    "project_relative_source": "runs/20261205T022611_compact_resource_pi5_106_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "9afcd571324c4f422acdba6acccecc304245ab8548b8f2cb518a1544b22f92da"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 113,
+    "project_relative_source": "runs/20261205T022818_compact_resource_pi5_106_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "439ee31560697bb26b621f529a109e4e75205ac33cb35439c705e1e27b89521c"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 114,
+    "project_relative_source": "runs/20261205T023300_compact_resource_pi5_106_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "c4b9cc90ed3e5bd545f79ade878afec90c1e01e8e9dc9d7349cfb37ac33bca5a"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 115,
+    "project_relative_source": "runs/20261205T023741_compact_resource_pi5_106_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "5ad0293c1c634e05a5905d38c0e0a93d5281dd07c6c146217863247b3e594ff7"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 116,
+    "project_relative_source": "runs/20261205T023949_compact_resource_pi5_106_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "96b89fd92fe3c5a76220f8c063821c81514eb37514fec97022e98d0ae6f25c28"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 117,
+    "project_relative_source": "runs/20261205T024430_compact_resource_pi5_106_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "8d9521c258f76bcf46bfacc53af6031bda37d5b318c76373dc24e85261bf8977"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 118,
+    "project_relative_source": "runs/20261205T024911_compact_resource_pi5_106_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "98d727d7b6c9da5c775e5c59a244a9b20e766b8f0b9b2ae0cb2d15694aec31f4"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 119,
+    "project_relative_source": "runs/20261205T025119_compact_resource_pi5_106_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "3630f490c3ee6b9641a54b0ff83b2d7c52fd1786e0e99d51fcb5aec5fbaef0fd"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 120,
+    "project_relative_source": "runs/20261205T025600_compact_resource_pi5_106_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "73dcbb536f65cf9597f9e9a7a9a3faea5902f5117f1c3f3e337378a9f61861ff"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 121,
+    "project_relative_source": "runs/20261205T030042_compact_resource_pi5_106_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "4de4bd3f00d60cfdb9e710f002c4a57c8b8587c5b9dd866fbf00d77a9d5a34ae"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 122,
+    "project_relative_source": "runs/20261205T030250_compact_resource_pi5_106_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "b5025fe1848e1fa16b5b1b32a213f077e6ae54cbd549415a9fa2da69abc4af03"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 123,
+    "project_relative_source": "runs/20261205T030731_compact_resource_pi5_106_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "a642f7c042a9b37a600c0abef05da798f0d23228c1833f2de0cd084eedfaeac5"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 124,
+    "project_relative_source": "runs/20261205T031212_compact_resource_pi5_106_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "1d54da805b35d35e6ddc02cca4da4b2c3d66729a5816f92f6e8f28c97194c643"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 125,
+    "project_relative_source": "runs/20261205T031422_compact_resource_pi5_106_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "52812209a1ec28ec21c2c4314008fa46981b06ddad49b2363b6adf2f6225fbd3"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 126,
+    "project_relative_source": "runs/20261205T031903_compact_resource_pi5_106_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "132b342f43211ef6bc4d9135140bee6665af9fa233b215f643d7f5154a4e48fd"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 127,
+    "project_relative_source": "runs/20261205T032345_compact_resource_pi5_107_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "02a69b1932974c1f027c556cde984b60c4569c64e1755e95a77ebc1fe3e400de"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 128,
+    "project_relative_source": "runs/20261205T032553_compact_resource_pi5_107_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "7812143b4006f11266c65c8d7e1c3590dd0804178b3bb5fa070943a502bc9cf4"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 129,
+    "project_relative_source": "runs/20261205T033035_compact_resource_pi5_107_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "5794633962d9f1726dda75da88f58c45ef78edc35f5a6e23fa01e9044234def0"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 130,
+    "project_relative_source": "runs/20261205T033516_compact_resource_pi5_107_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "938cf91f7843530db39753f5e0151d0769ef7626f7f06872a6aec7a5b8df902b"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 131,
+    "project_relative_source": "runs/20261205T033724_compact_resource_pi5_107_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "54a798213ed1cb12941d51d174ca0cb2a5ce866791c5e177221030823872e4fa"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 132,
+    "project_relative_source": "runs/20261205T034205_compact_resource_pi5_107_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "d5482e8a80575dc9574b149268ed7e2309489a9b6f4ab359557af5ff0dfb5f8a"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 133,
+    "project_relative_source": "runs/20261205T034649_compact_resource_pi5_107_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "3388c78aba26a67902c8cddd5fff96dc7c4fbe6e719a80a35bb9fb1a57b2e8d2"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 134,
+    "project_relative_source": "runs/20261205T034857_compact_resource_pi5_107_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "ceb5bd955fbe3a998738dabb5d711f833685341cbe9b83bf34818cfcfe7ff2d2"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 135,
+    "project_relative_source": "runs/20261205T035338_compact_resource_pi5_107_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "b1ac4842a452283f6b0094a4c8fb0d9865374d61025605b13f6d5a0104cc3393"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 136,
+    "project_relative_source": "runs/20261205T035820_compact_resource_pi5_107_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "d7d5e1385e4d013e08d47dd8d6863253211925e8e2e0019644530b8b94fee3a5"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 137,
+    "project_relative_source": "runs/20261205T040027_compact_resource_pi5_107_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "6e8b37ae3d6b4b54643086d0537f7f820fe2f2ab4ba7348831745eba500c5002"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 138,
+    "project_relative_source": "runs/20261205T040508_compact_resource_pi5_107_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "f1172f4c8bbad24e30950acdd5644665559951a82bb45c29937b636288c3499c"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 139,
+    "project_relative_source": "runs/20261205T040950_compact_resource_pi5_107_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "1661e30cf30a1edb79a3674b79fb40e08967c29233042c07c1e19df9fe6ee60a"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 140,
+    "project_relative_source": "runs/20261205T041157_compact_resource_pi5_107_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "4e9180ec2cee15ddca85367d483ccf38e39520f2c525a3f62186a2d46fc9eb40"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 141,
+    "project_relative_source": "runs/20261205T041639_compact_resource_pi5_107_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "cebf5243c4d80c3b9a68b6173726b20488981c36c3cec481ef477d9d9a879d77"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 142,
+    "project_relative_source": "runs/20261205T042121_compact_resource_pi5_107_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "0c9a33c6ad5a118c9e00c4a951797b6be45a8e3734d6df1cca1f9d52c3b65198"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 143,
+    "project_relative_source": "runs/20261205T042330_compact_resource_pi5_107_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "3e2f8d513b4fb5dac92ae7f04885b629fde399d22d09e6e3a47be66fac58cd24"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 144,
+    "project_relative_source": "runs/20261205T042811_compact_resource_pi5_107_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "f3169c4e35debb29b9d2fb9721e4a4d07d3bc74d3a09b92e55c0e1f284570a38"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 145,
+    "project_relative_source": "runs/20261205T043253_compact_resource_pi5_107_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "cad9ad4d078b924a71bfd5bd14bf4cacea896d6f50359e2f8da719e657ff95d3"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 146,
+    "project_relative_source": "runs/20261205T043501_compact_resource_pi5_107_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "a011bcb7e18813e22b910413f1cde982cad6a65d0bb54628daa956c65cc73650"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 147,
+    "project_relative_source": "runs/20261205T043942_compact_resource_pi5_107_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "c44e24e4fbed5350cc4f04c174049b08d0aa3201cd8a58c1a9757b66bfb9c93d"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 148,
+    "project_relative_source": "runs/20261205T044424_compact_resource_pi5_108_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "4ac3d72fd7b677e5fe706fb14aee96ec0bf88e9b97742b332ebbe0a79ca975da"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 149,
+    "project_relative_source": "runs/20261205T044632_compact_resource_pi5_108_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "edc94e81c772414821c6740a6b2e08ae26333bf2141fc26d622372cc6adc95c8"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 150,
+    "project_relative_source": "runs/20261205T045114_compact_resource_pi5_108_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "6d50b4adf355df77feb11304ab6e42ea33114d2a1d0c35ff759e11aa34f92903"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 151,
+    "project_relative_source": "runs/20261205T045556_compact_resource_pi5_108_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "93554c4ea9872d4eccf064663d9ceb0750b650ce58c4536bf908e3c1da655df2"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 152,
+    "project_relative_source": "runs/20261205T045803_compact_resource_pi5_108_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "fc32ba366299635e5507d76895c36b9ff43106fe9a08922a58c85c01fb7d10d7"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 153,
+    "project_relative_source": "runs/20261205T050246_compact_resource_pi5_108_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "ca56eee30dea1d6b679671e58c48db24bcc916d35f01b67a13ee13d50d0011cb"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 154,
+    "project_relative_source": "runs/20261205T050727_compact_resource_pi5_108_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "4dc490011c3e0f4b78e3b63ebdcaaa4fc350f06ebce3ca065e5bbb3cd7e20e40"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 155,
+    "project_relative_source": "runs/20261205T050935_compact_resource_pi5_108_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "867b4fa23b6d10cea19d5f77cc12f997007cffffabdff2f4379fe3809c784c24"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 156,
+    "project_relative_source": "runs/20261205T051416_compact_resource_pi5_108_rule_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "ad46586351d690300104fcd86d9a6b372865b5b1b56b4a3c6ec4b3384498848e"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 157,
+    "project_relative_source": "runs/20261205T051859_compact_resource_pi5_108_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "30b92975084c49ec5d88825988b5f519aa7cf3797dc1fe73db33c0d0e135ea2f"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 159,
+    "project_relative_source": "runs/20261205T052532_compact_resource_pi5_108_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "fd94d407aec5624669e12c61b6917370051e03c503fc73b96eff63517ad45259"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 160,
+    "project_relative_source": "runs/20261205T053013_compact_resource_pi5_108_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "ea9f0c8d8bdbe672068aaf2cef9335c2a3e468bcd661dacf4521cec45f80dd80"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 161,
+    "project_relative_source": "runs/20261205T053221_compact_resource_pi5_108_fixed_low_cost_merlin/compact_resource_metrics.json",
+    "sha256": "27922c80cf249e8c33c131316b0d247fbb5295fbbc56604481ae47b7bf89cb90"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 162,
+    "project_relative_source": "runs/20261205T053703_compact_resource_pi5_108_fixed_low_cost_mirai-infection/compact_resource_metrics.json",
+    "sha256": "3ba01c69d364b52706ff2d8a67d01fa33ce803d9caf9c49a742fa70d93aae532"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 163,
+    "project_relative_source": "runs/20261205T054144_compact_resource_pi5_108_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "6008cd2cdb9b08d238cb4c308ef06d67936ced4091d24eeb5e8d81213bb6e42a"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 164,
+    "project_relative_source": "runs/20261205T054352_compact_resource_pi5_108_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "7cf6ed17f3a86cedd1af6104dcd818878a4b0b56eea048e65d3cd8e1517c4b4e"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 165,
+    "project_relative_source": "runs/20261205T054833_compact_resource_pi5_108_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "c3fa1be031afd3608b9ec3521791333d0667100b47bc1564b7d29ea0271252ac"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 166,
+    "project_relative_source": "runs/20261205T055317_compact_resource_pi5_108_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "cc2ad2eb794585456fb1152cce8fd9ed00ec727204c088a4bd3f5ac447ccaa22"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 167,
+    "project_relative_source": "runs/20261205T055525_compact_resource_pi5_108_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "d304b4806a172fbb0bbc0cfe053b54798045cb47c3d882461786fb366278a359"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 168,
+    "project_relative_source": "runs/20261205T060006_compact_resource_pi5_108_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "d73eca94dbaa0e7738ffe78e87a17b468d5d6e4cfc0e65b3197e766cff1e7e57"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 169,
+    "project_relative_source": "runs/20261205T060447_compact_resource_pi5_109_matched_fedavg_shield_benign/compact_resource_metrics.json",
+    "sha256": "d5ae6144e08460255f7e24d95cb2d2181e086e92ce5965e5f2c4f5752dff6ea8"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 170,
+    "project_relative_source": "runs/20261205T060655_compact_resource_pi5_109_matched_fedavg_shield_merlin/compact_resource_metrics.json",
+    "sha256": "993cbc8a0e67dcb073c969772ab40e31c456f7e37faff7717c395f2c1a8f1e9d"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 171,
+    "project_relative_source": "runs/20261205T061137_compact_resource_pi5_109_matched_fedavg_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "7c3e3fe1cf602deabe5cf24f688ec871fa5650ac5351c38e96b7152df5942ccd"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 172,
+    "project_relative_source": "runs/20261205T061618_compact_resource_pi5_109_fixed_low_cost_benign/compact_resource_metrics.json",
+    "sha256": "714dc0b37278fc0809b0f65a8a7614a6d883369c7e2215a0ea5ea3bd4db032cf"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 175,
+    "project_relative_source": "runs/20261205T132926_compact_resource_pi5_109_fmaqs_shield_benign/compact_resource_metrics.json",
+    "sha256": "c54af9ace8ba69b72b38e592bc2971aff897264fb59abba0ea0538a697afa834"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 176,
+    "project_relative_source": "runs/20261205T133134_compact_resource_pi5_109_fmaqs_shield_merlin/compact_resource_metrics.json",
+    "sha256": "22ac2e5072dc1b86f9bb1508c9140da3307f986fa384320cac156081f3d4990f"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 177,
+    "project_relative_source": "runs/20261205T133616_compact_resource_pi5_109_fmaqs_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "819b8cdfc9e6febd84a8449730a371a1a00b14afc2a6b2ee58aac86f4f33ba68"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 178,
+    "project_relative_source": "runs/20261205T134057_compact_resource_pi5_109_local_rl_shield_benign/compact_resource_metrics.json",
+    "sha256": "a320070955027870e74631dacdf8b3939ba7a753f6f5f8155af3edac03e5de8c"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 179,
+    "project_relative_source": "runs/20261205T134305_compact_resource_pi5_109_local_rl_shield_merlin/compact_resource_metrics.json",
+    "sha256": "a5aaab9e51002f82af6804aa8835f3a65c0cbce7abd5b6714531b2d752a8841b"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 180,
+    "project_relative_source": "runs/20261205T134746_compact_resource_pi5_109_local_rl_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "e5089b21bfab62b7e28404176dca772527b5e91251f4c96c603993fb3eddd39f"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 181,
+    "project_relative_source": "runs/20261205T135227_compact_resource_pi5_109_local_rl_no_algorithm_shield_benign/compact_resource_metrics.json",
+    "sha256": "b734dc1c1fd6a2c77cc9da7103937357ac1f49fd24431d541f76d92992b7205e"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 182,
+    "project_relative_source": "runs/20261205T135435_compact_resource_pi5_109_local_rl_no_algorithm_shield_merlin/compact_resource_metrics.json",
+    "sha256": "00c0b5c60efc9e9f57e32d67b3bf5ca96b197a0e74916fff4694e12194510656"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 183,
+    "project_relative_source": "runs/20261205T135918_compact_resource_pi5_109_local_rl_no_algorithm_shield_mirai-infection/compact_resource_metrics.json",
+    "sha256": "2ea0c85431b5ac9e6a30b8bc2b428c5cb8bf013435ee6806c75c2f77f3b6b244"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 184,
+    "project_relative_source": "runs/20261205T140359_compact_resource_pi5_109_fixed_high_quality_benign/compact_resource_metrics.json",
+    "sha256": "dda8152ceb412ca9ad82b3e3b8b8b6f53ca58fd054d463bab706346a5e8f6af7"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 185,
+    "project_relative_source": "runs/20261205T140607_compact_resource_pi5_109_fixed_high_quality_merlin/compact_resource_metrics.json",
+    "sha256": "8ad339886e7b6e7a320fe2e6f1d7b3c698eb4e0e3ea7ed0c3a2d2a4989a8842f"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 186,
+    "project_relative_source": "runs/20261205T141048_compact_resource_pi5_109_fixed_high_quality_mirai-infection/compact_resource_metrics.json",
+    "sha256": "de2e3a08b2b24ac0eadac2c03d8d67a8fa7450b398a1316a97c45681736bfe42"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 187,
+    "project_relative_source": "runs/20261205T141530_compact_resource_pi5_109_rule_shield_benign/compact_resource_metrics.json",
+    "sha256": "99f574f271e40fe70da1bfb9a78621cf2b5392ad0ef336876be28dfd16fd68ff"
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 188,
+    "project_relative_source": "runs/20261205T141738_compact_resource_pi5_109_rule_shield_merlin/compact_resource_metrics.json",
+    "sha256": "1fa1bfddfaadf48b17dd60934222d157c02b98780b595d4429365f5751e676a0"
+  }
+]

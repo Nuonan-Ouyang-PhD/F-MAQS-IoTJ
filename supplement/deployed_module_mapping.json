@@ -1,0 +1,191 @@
+[
+  {
+    "processing_board": "pi4b",
+    "module": "features.py",
+    "deployed_sha256": "79581ce7fcd79992f6421447b2c7ffda75fda90ff4393f7a296c2978c14d2b69",
+    "version_manifest_sha256": "581ff6561ffeda731b8475f56b4093e1b433985dc4c47229d718f58028e7da61",
+    "included_path": "deployed_modules/79581ce7fcd7/features.py"
+  },
+  {
+    "processing_board": "pi4b",
+    "module": "prefix_features.py",
+    "deployed_sha256": "ccb783f24f715b6836ac594357827257aba025da03900f9e6789d85a4731042d",
+    "version_manifest_sha256": "581ff6561ffeda731b8475f56b4093e1b433985dc4c47229d718f58028e7da61",
+    "included_path": "deployed_modules/ccb783f24f71/prefix_features.py"
+  },
+  {
+    "processing_board": "pi4b",
+    "module": "detectors.py",
+    "deployed_sha256": "dc99a27672ed8126f721885140a2f6bbd75c670cfef9c9a716ba02c3d89a6d88",
+    "version_manifest_sha256": "581ff6561ffeda731b8475f56b4093e1b433985dc4c47229d718f58028e7da61",
+    "included_path": "deployed_modules/dc99a27672ed/detectors.py"
+  },
+  {
+    "processing_board": "pi4b",
+    "module": "controller.py",
+    "deployed_sha256": "9145d291e9f55775bbe20e4789f1fdde998cb18662679d08cd92db5ca7865da7",
+    "version_manifest_sha256": "581ff6561ffeda731b8475f56b4093e1b433985dc4c47229d718f58028e7da61",
+    "included_path": "deployed_modules/9145d291e9f5/controller.py"
+  },
+  {
+    "processing_board": "pi4b",
+    "module": "engine.py",
+    "deployed_sha256": "aeac41441bda03c400787aa3c4924cf7380b9fb633dc3b816f9ba888f8a94c1d",
+    "version_manifest_sha256": "581ff6561ffeda731b8475f56b4093e1b433985dc4c47229d718f58028e7da61",
+    "included_path": "deployed_modules/aeac41441bda/engine.py"
+  },
+  {
+    "processing_board": "pi4b",
+    "module": "methods.py",
+    "deployed_sha256": "d91654fa1ee315c078893fc8061b9c506e78b7d5b913d458234ddb3e50b6afcf",
+    "version_manifest_sha256": "581ff6561ffeda731b8475f56b4093e1b433985dc4c47229d718f58028e7da61",
+    "included_path": "deployed_modules/d91654fa1ee3/methods.py"
+  },
+  {
+    "processing_board": "pi4b",
+    "module": "federation.py",
+    "deployed_sha256": "0e218b2df7ba1d5ed65e0a9471246c6ec8f7f2e52a60beb93719ac571adec3b2",
+    "version_manifest_sha256": "581ff6561ffeda731b8475f56b4093e1b433985dc4c47229d718f58028e7da61",
+    "included_path": "deployed_modules/0e218b2df7ba/federation.py"
+  },
+  {
+    "processing_board": "pi4b",
+    "module": "resource_budget.py",
+    "deployed_sha256": "41d85c3afcb4900a2205f3194979572364d54c1c9a540edc305e2e8d5ad98ca1",
+    "version_manifest_sha256": "581ff6561ffeda731b8475f56b4093e1b433985dc4c47229d718f58028e7da61",
+    "included_path": "deployed_modules/41d85c3afcb4/resource_budget.py"
+  },
+  {
+    "processing_board": "pi4b",
+    "module": "frozen_critic.py",
+    "deployed_sha256": "8a5d717e571deed5618ffd24d8427d75827362d3cc9edd9fa190706572ea9f85",
+    "version_manifest_sha256": "581ff6561ffeda731b8475f56b4093e1b433985dc4c47229d718f58028e7da61",
+    "included_path": "deployed_modules/8a5d717e571d/frozen_critic.py"
+  },
+  {
+    "processing_board": "pi4b8g",
+    "module": "features.py",
+    "deployed_sha256": "79581ce7fcd79992f6421447b2c7ffda75fda90ff4393f7a296c2978c14d2b69",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/79581ce7fcd7/features.py"
+  },
+  {
+    "processing_board": "pi4b8g",
+    "module": "prefix_features.py",
+    "deployed_sha256": "ccb783f24f715b6836ac594357827257aba025da03900f9e6789d85a4731042d",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/ccb783f24f71/prefix_features.py"
+  },
+  {
+    "processing_board": "pi4b8g",
+    "module": "detectors.py",
+    "deployed_sha256": "dc99a27672ed8126f721885140a2f6bbd75c670cfef9c9a716ba02c3d89a6d88",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/dc99a27672ed/detectors.py"
+  },
+  {
+    "processing_board": "pi4b8g",
+    "module": "controller.py",
+    "deployed_sha256": "b1cc3f18eeb27915de5d2febf8dca320b4b00d0767dc9d3768045967f892c0f4",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/b1cc3f18eeb2/controller.py"
+  },
+  {
+    "processing_board": "pi4b8g",
+    "module": "engine.py",
+    "deployed_sha256": "b1fe4a33b4dcf2744d89f536b225ab7f05720610a24e1d2b2611596b00d6e999",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/b1fe4a33b4dc/engine.py"
+  },
+  {
+    "processing_board": "pi4b8g",
+    "module": "methods.py",
+    "deployed_sha256": "d91654fa1ee315c078893fc8061b9c506e78b7d5b913d458234ddb3e50b6afcf",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/d91654fa1ee3/methods.py"
+  },
+  {
+    "processing_board": "pi4b8g",
+    "module": "federation.py",
+    "deployed_sha256": "0e218b2df7ba1d5ed65e0a9471246c6ec8f7f2e52a60beb93719ac571adec3b2",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/0e218b2df7ba/federation.py"
+  },
+  {
+    "processing_board": "pi4b8g",
+    "module": "resource_budget.py",
+    "deployed_sha256": "41d85c3afcb4900a2205f3194979572364d54c1c9a540edc305e2e8d5ad98ca1",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/41d85c3afcb4/resource_budget.py"
+  },
+  {
+    "processing_board": "pi4b8g",
+    "module": "frozen_critic.py",
+    "deployed_sha256": "8a5d717e571deed5618ffd24d8427d75827362d3cc9edd9fa190706572ea9f85",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/8a5d717e571d/frozen_critic.py"
+  },
+  {
+    "processing_board": "pi5",
+    "module": "features.py",
+    "deployed_sha256": "79581ce7fcd79992f6421447b2c7ffda75fda90ff4393f7a296c2978c14d2b69",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/79581ce7fcd7/features.py"
+  },
+  {
+    "processing_board": "pi5",
+    "module": "prefix_features.py",
+    "deployed_sha256": "ccb783f24f715b6836ac594357827257aba025da03900f9e6789d85a4731042d",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/ccb783f24f71/prefix_features.py"
+  },
+  {
+    "processing_board": "pi5",
+    "module": "detectors.py",
+    "deployed_sha256": "dc99a27672ed8126f721885140a2f6bbd75c670cfef9c9a716ba02c3d89a6d88",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/dc99a27672ed/detectors.py"
+  },
+  {
+    "processing_board": "pi5",
+    "module": "controller.py",
+    "deployed_sha256": "b1cc3f18eeb27915de5d2febf8dca320b4b00d0767dc9d3768045967f892c0f4",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/b1cc3f18eeb2/controller.py"
+  },
+  {
+    "processing_board": "pi5",
+    "module": "engine.py",
+    "deployed_sha256": "b1fe4a33b4dcf2744d89f536b225ab7f05720610a24e1d2b2611596b00d6e999",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/b1fe4a33b4dc/engine.py"
+  },
+  {
+    "processing_board": "pi5",
+    "module": "methods.py",
+    "deployed_sha256": "d91654fa1ee315c078893fc8061b9c506e78b7d5b913d458234ddb3e50b6afcf",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/d91654fa1ee3/methods.py"
+  },
+  {
+    "processing_board": "pi5",
+    "module": "federation.py",
+    "deployed_sha256": "0e218b2df7ba1d5ed65e0a9471246c6ec8f7f2e52a60beb93719ac571adec3b2",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/0e218b2df7ba/federation.py"
+  },
+  {
+    "processing_board": "pi5",
+    "module": "resource_budget.py",
+    "deployed_sha256": "41d85c3afcb4900a2205f3194979572364d54c1c9a540edc305e2e8d5ad98ca1",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/41d85c3afcb4/resource_budget.py"
+  },
+  {
+    "processing_board": "pi5",
+    "module": "frozen_critic.py",
+    "deployed_sha256": "8a5d717e571deed5618ffd24d8427d75827362d3cc9edd9fa190706572ea9f85",
+    "version_manifest_sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7",
+    "included_path": "deployed_modules/8a5d717e571d/frozen_critic.py"
+  }
+]

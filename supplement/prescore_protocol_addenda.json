@@ -1,0 +1,69 @@
+{
+  "compact_block_selection_rule.json": {
+    "project_relative_source": "evidence/compact_block_selection_rule.json",
+    "sha256": "3649aef139c8b2c1ce37428d6e73471285a49cda09560c0cc6032ce034a9b248",
+    "parameters": {
+      "status": "FROZEN_BEFORE_CANDIDATE_ENUMERATION",
+      "information_allowed": [
+        "pinned window order",
+        "capture timestamps",
+        "binary-label support and unknown counts",
+        "causal feature vectors and flow keys",
+        "accepted per-board workload and thermal contracts"
+      ],
+      "information_excluded": [
+        "detector probabilities",
+        "method decisions",
+        "seed-specific results",
+        "case F1 or false-positive rates",
+        "measured outcomes from candidate blocks"
+      ],
+      "windows_per_mixed_case": 72,
+      "packets_per_full_window": 60,
+      "window_stride": 1,
+      "minimum_benign_packets": 20,
+      "minimum_malicious_packets": 120,
+      "minimum_benign_windows": 2,
+      "minimum_malicious_windows": 12,
+      "minimum_binary_label_coverage": 0.9,
+      "minimum_source_span_s": 30,
+      "minimum_fraction_of_source_temporal_span": 0.001,
+      "minimum_multiflow_windows": 12,
+      "warmup_candidates_windows": [
+        12,
+        18,
+        24,
+        36,
+        48
+      ],
+      "ranking": "Nearest source-time block midpoint to source-time view midpoint, then earliest whole-window offset. At each candidate choose shortest passing contiguous warm-up.",
+      "causal_acceptance": "Starting at the requested warm-up reset, feature vectors and flow keys must match complete-view, original-arrival-order features bit for bit across the whole warm-up and scoring block.",
+      "scheduler_opportunity_definition": "At least 12 scored windows have two or more eligible flows; exactly 72 three-second full-load decisions allow context and switching. Realized actions or switches are outcomes and cannot alter enrollment.",
+      "if_no_qualifying_block": "Flag the case as unqualified. Do not switch views, relax thresholds, or use predictions for selection.",
+      "normal_case": "Keep every window from both approved views in their frozen order, with original feature resets and every eligible packet included."
+    }
+  },
+  "compact_causal_checkpoint_amendment.json": {
+    "project_relative_source": "evidence/compact_causal_checkpoint_amendment.json",
+    "sha256": "62014c08c801e5673d48a57b90f29744ed4de0471d9811b3b84b8a99f9a21c40",
+    "parameters": {
+      "status": "FROZEN_BEFORE_CHECKPOINT_REPLAY",
+      "reason": "The original empty-prefix search found six support-qualified Mirai candidates but all thirty cold-prefix checks failed. Retain the original numeric eligibility, candidate order and complete parity test.",
+      "rule": "Only for a case blocked by cold-prefix parity, use the top-ranked previously eligible interval with the shortest feasible pre-registered 12-window warm-up. Reconstruct the complete extractor state strictly before that warm-up; restore and independently compare every feature and flow key in the entire warm-up plus scored block with the source history. If parity fails, block the case.",
+      "state_constraints": "State contains only causal flow accumulators, endpoint orientation, counts, moments and timestamps. Fresh frozen policy and budget at episode start. No probabilities, labels or policy history are included in checkpoint.",
+      "physical_setup": "Send the pinned causal checkpoint before the replay boundary. Prefix restore and transfer are setup; replay warm-up consumes the same budget and delayed-label path as scored windows.",
+      "predictions_at_amendment": 0
+    }
+  },
+  "gotham_independent_data_gate.json": {
+    "project_relative_source": "evidence/gotham_independent_data_gate.json",
+    "sha256": "97b7a62e8aa1a293c08aba9598775f39f7a3531ffe85e76e271fd2379651f3ad",
+    "parameters": {
+      "gate": "independent_data",
+      "status": "PASS",
+      "enrollment_sha256": "614c84a2b8e8e77e70f2aba6903786513d4bf0ea85cd48d0058bbb1de66debcc",
+      "scope": "Approved external case panel only",
+      "predictions_generated": 0
+    }
+  }
+}
