@@ -1,0 +1,180 @@
+{
+  "compact_protocol": {
+    "status": "FROZEN_COMPACT_PRE_SCORE_PROTOCOL",
+    "frozen_melbourne": "2026-12-04T12:28:57.788192+11:00",
+    "original_design": {
+      "path": "formal_comparison_design.json",
+      "sha256": "bc4cd3b9e8f0dbaab9b4cafd0b686c7869554e5360137ecfd5b9c39580d59994",
+      "occupancy_hours": 429.07497623592195
+    },
+    "revision": "Split full external detection and modeled policy comparison from repeated short physical resource measurement. Preserve all original data, models, seeds, methods and the unexecuted prior design.",
+    "enclosure": {
+      "path": "compact_gotham_materialization.json",
+      "sha256": "7508ed97e4f5be1ec594295db5cc11ed23a17d6ca6e0329e7653c8170d4e4728"
+    },
+    "enrollment_sha256": "614c84a2b8e8e77e70f2aba6903786513d4bf0ea85cd48d0058bbb1de66debcc",
+    "holdout_predictions_at_freeze": 0,
+    "core_methods": [
+      "fixed_low_cost",
+      "fixed_high_quality",
+      "rule_shield",
+      "local_rl_no_algorithm_shield",
+      "local_rl_shield",
+      "matched_fedavg_shield",
+      "fmaqs_shield"
+    ],
+    "training_seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "physical_board_order": [
+      "pi5",
+      "pi4b",
+      "pi4b8g"
+    ],
+    "independent_paired_blocks_per_board": 9,
+    "physical": {
+      "cases": {
+        "benign": {
+          "fixture": {
+            "path": "compact_benign_fixture.json",
+            "sha256": "acb338c736d6a709fad5180c027a59d07a188e7ee4c54622cc7c20d841b2a636"
+          },
+          "windows": 33,
+          "scored_windows": 33,
+          "eligible_packets": 1952
+        },
+        "merlin": {
+          "fixture": {
+            "path": "compact_merlin_fixture.json",
+            "sha256": "00cd42239404b6b804d627e9e8cd0d759f34ea730b69a92a3d5d2bfb9c399286"
+          },
+          "windows": 84,
+          "scored_windows": 72,
+          "eligible_packets": 4320
+        },
+        "mirai-infection": {
+          "fixture": {
+            "path": "compact_mirai-infection_fixture.json",
+            "sha256": "e041e6c3ba642f685baaf94489f7a9fa829be9880960192ef90d393ea18c4204"
+          },
+          "windows": 84,
+          "scored_windows": 72,
+          "eligible_packets": 4320
+        }
+      },
+      "packets_nominal_per_window": 60,
+      "seconds_per_window": 3,
+      "endpoint": "Direct DC input joules integrated over the whole episode, including replay warm-up but excluding setup, meter idle and tail.",
+      "secondary": "Scored window packet/controller latency, admission and switching by phase. A separate energy slice is exploratory unless boundaries and packet coverage pass. Physical detection diagnostics are restricted to the registered block.",
+      "budget": "Separate episode per case, same board-specific high-load costs. Initial allowance max(action joules) * all episode windows / 0.85 * 1.10. Warm-up and partial windows debit the same full nominal opportunity; no reset at the warm-up boundary.",
+      "causal": "The input extractor resets only at independent view boundaries. Mirai starts from an audited state reconstructed entirely before replay. A fresh frozen policy starts each case and receives twelve contiguous pre-roll windows in both mixed cases.",
+      "feedback": "Keep existing coordinator convention: after completing decision window t, deliver the feedback tagged t-2. First use can be in the next decision. Unknown labels supply no classifier feedback. No optimization or aggregation in held-out execution.",
+      "rate": "Retain original timestamps for prefix features; send at qualified 60 packets / nominal window, retaining normal-view final partial windows.",
+      "health": "Same validated low-temperature envelopes and per-method timing; universal physical 70 C and throttling stops. No replacement blocks for failures.",
+      "paired_order": "Seed 101\u2013109 identify the nine matched blocks per meter board. Permute all seven method identities identically across cases within block with the fixed seed, execute all methods, and keep both warm-up and cache preparation controlled. Independent device starts per method and case."
+    },
+    "offline": {
+      "detection": "One full-view causal extractor pass and four frozen detector probabilities on all 162823 eligible prefixes, with threshold 0.5. The normal campaign combines approved views for its FPR and drops no packets.",
+      "simulation": "Replay those probability traces through all seven frozen board/seed-specific policies with original label arrivals, no optimization and per-case budget. Calibrated high-load joules and latency are model inputs; report simulated outputs separately from static detector results and physical telemetry.",
+      "conditions": "Fixed midpoint of each independently validated low-temperature envelope for nominal model simulation; use calibrated board/action p99 as a proxy, no modeled latency or power represented as a device measurement. Preserve per-view feature resets, as in full source order."
+    },
+    "mechanisms": {
+      "shield": "Paired local RL with and without algorithm shield and modeled comparison against deterministic rule; report action masks and refusal counts.",
+      "aggregation": "Matched FedAvg and F-MAQS with same opportunity, initialization, learning steps and feedback delays. Report selection, accepted updates, communication and installed checksums.",
+      "selectors": "Full-case model simulation on development-trained F-MAQS resource-fair, uniform and no-history checkpoints for each seed; exact paired training records and three-device selection shares. No added physical matrix for these two controls.",
+      "fault_and_thermal": "Outage/recovery and robust-aggregation stress use an explicitly separate model or replay condition. Use pre-existing controlled 80 C simulation and preserve 70 C health guard in actual runs."
+    },
+    "statistics": {
+      "energy_precision_target_relative_halfwidth": 0.05,
+      "planning_proxy_paired_energy_halfwidth": 0.03621599207444616,
+      "noise_proxy_log_ratio_sd_from_balanced_development_actions": {
+        "pi4b": 0.005301295571281301,
+        "pi4b8g": 0.025220374230878452,
+        "pi5": 0.04628214857323104
+      },
+      "warning": "Planning proxy from four balanced calibration repeats. Report achieved paired interval widths. No guarantee for seed-dependent detection precision.",
+      "resolution_basis": "At nine paired draws the smallest two-sided exact paired randomization p is 2/512, below 0.05/12.",
+      "comparisons": "Holm for six predeclared F-MAQS contrasts for each primary outcome within the paired conditional analysis. Do not use nested prefixes as independent repetitions.",
+      "confidence": "Report 95% paired intervals on valid complete sessions, with all aborted and invalid trials accounted for.",
+      "per_case": [
+        "Both mixed cases: confusion counts, F1, precision, recall and label coverage.",
+        "Benign case: false-positive rate and coverage, with the two qualifying device views treated as one acquisition."
+      ],
+      "quality_source": "Full-view offline policy model results, conditional on each named acquisition. Static detector figures are descriptive.",
+      "energy_source": "Paired physical warm-up-inclusive episode joules within metered board and named case.",
+      "no_population_claim": "Packets, windows, views, and replay repeats are nested measurements, not independent acquisitions. No inference over unseen normal acquisitions."
+    },
+    "occupancy": {
+      "replay_windows_per_method_board_block": 201,
+      "episodes_per_method_board_block": 3,
+      "scored_windows_per_method_board_block": 177,
+      "physical_episode_count": 567,
+      "nominal_replay_hours": 31.6575,
+      "measured_setup_proxy_seconds_per_episode": 27.85669020803715,
+      "physical_occupancy_hours": 36.04492870776585,
+      "hours_saved": 393.0300475281561,
+      "scope": "Existing matched 60-packet overhead proxy used independently for three shorter episodes. Excludes training, later meter replug, failures and any extra actual snapshot-transfer time."
+    },
+    "gates_remaining": [
+      "all preregistered checkpoint proofs",
+      "pinned compact deploy and causal checkpoint handling",
+      "released scoring manifests and physical preflight"
+    ]
+  },
+  "operating_rules": {
+    "status": "PRESCORE_OPERATIONAL_RECORD_ONLY",
+    "frozen_melbourne": "2026-12-04T13:03:10.903148+11:00",
+    "protocol_sha256": "a49c1d44201a2e8072786e2eab7ac7832c5f4401afe2f3186a13b19dbf3152c6",
+    "conditions": "No clock, network, fan, governor or unrelated load changes. Record stop reasons. No alteration of the registered data, models, endpoints, temperatures or energy coverage thresholds.",
+    "transport_and_power": "A recorded UDP receive timeout or existing meter coverage-gate failure invalidates that episode. Preserve the entire record and leave the same episode unfilled. Continue only to the next registered episode; normal fresh device/power gates still apply.",
+    "other_failures": "Stop on a safety gate, acquisition identity problem, raw-file mismatch, or unclassified failure. Retain the attempt with no substitution.",
+    "matched_effects": "Use valid complete F-MAQS/contrast pairs within metered board and case only. Retain and count exclusions; no selection based on any observed score.",
+    "handoff": "Recompute and mirror the complete positional archive before issuing a local meter-switch notice. Do not move automatically.",
+    "reporting": "Physical detection summaries are descriptive for their selected, imbalanced blocks. Full-view offline detection is reported independently."
+  },
+  "training_protocol": {
+    "status": "FROZEN_PRE_SCORE_FORMAL_TRAINING",
+    "formal_design_sha256": "bc4cd3b9e8f0dbaab9b4cafd0b686c7869554e5360137ecfd5b9c39580d59994",
+    "learning_methods": [
+      "fmaqs_shield",
+      "matched_fedavg_shield",
+      "local_rl_shield",
+      "local_rl_no_algorithm_shield"
+    ],
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "windows_per_board": 72,
+    "distinct_development_windows_per_board": 24,
+    "gradient_updates_per_board": 11,
+    "local_round_steps": [
+      35,
+      71
+    ],
+    "feedback_delay_windows": 2,
+    "rule": "Shared input order, initialization and exploration schedule. Replayed development windows provide matched optimizer exposure.",
+    "selection_controls": [
+      "resource_fair",
+      "resource_no_history",
+      "uniform"
+    ],
+    "fit_scope": "Only the approved two-parent development corpus. Held-out scoring remains disabled."
+  },
+  "current_eligibility_note": "Post-freeze author recovery preserved the frozen thresholds and firmware protection. The later sustained Pi5 thermal criterion failed and was disclosed. No replacement thermal trial."
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "item": "Physical energy measurements",
+    "status": "15 missing",
+    "handling": "Nine exclusions and six discontinued entries in physical_dispositions.json. Each lacks a valid complete episode integral."
+  },
+  {
+    "item": "Exact magnitude/direction of triggering temperature",
+    "status": "missing where null",
+    "handling": "Earlier temperature samples do not identify the trigger reading."
+  },
+  {
+    "item": "Robustness and hyperparameter sweep",
+    "status": "no sealed general sweep identified",
+    "handling": "Report selector controls, modeled dropout omission, a single synthetic aggregation geometry, controlled thermal-mask examples, and Pi5 development candidate checks at their actual scope. No newly run sweep."
+  },
+  {
+    "item": "Full-scale Pi5 thermal qualification",
+    "status": "failed in sustained check",
+    "handling": "Observed trend and prediction exceeded prespecified criteria. No successful replacement record."
+  },
+  {
+    "item": "Operational files and original log payloads",
+    "status": "source references only",
+    "handling": "Code and data that orchestrate traffic replay, endpoint configuration, traffic captures, endpoint identifiers and model weights remain in the local archives."
+  },
+  {
+    "item": "GitHub commit and version lock",
+    "status": "unverified",
+    "handling": "Named author repository, verified matching commit and complete environment package lock are unavailable in the checked sources."
+  }
+]

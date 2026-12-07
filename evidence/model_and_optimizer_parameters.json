@@ -1,0 +1,86 @@
+{
+  "action_index": [
+    "TinyDL",
+    "FFNN",
+    "CNN",
+    "FISVDD"
+  ],
+  "detectors": {
+    "TinyDL": [
+      30,
+      18,
+      4,
+      1
+    ],
+    "FFNN": [
+      30,
+      32,
+      16,
+      8,
+      1
+    ],
+    "CNN": [
+      "Conv1d 1\u219210 kernel 5",
+      "Conv1d 10\u219220 kernel 3",
+      "mean pooling",
+      "20\u219256\u21921"
+    ],
+    "FISVDD": "RBF support vectors and learned weighted similarity margin; sigmoid-shaped uncalibrated confidence"
+  },
+  "critic": {
+    "layers": [
+      39,
+      128,
+      128,
+      32,
+      4
+    ],
+    "layer_normalization": "first hidden layer",
+    "activation": "ReLU after each hidden layer",
+    "gamma": 0.95,
+    "optimizer": "Adam",
+    "learning_rate": 0.00025,
+    "gradient_clip_norm": 1,
+    "loss": "Smooth L1",
+    "polyak_tau": 0.005,
+    "hard_target_copy_every_optimizer_updates": 200,
+    "local_batch": 32,
+    "ordinary_online_batch": 64,
+    "replay_capacity": 10000,
+    "actual_steps_per_client": 11,
+    "actual_train_epsilon": 1,
+    "frozen_eval_optimizer_steps": 0
+  },
+  "state_indices_0_based": {
+    "0": "temperature / 100",
+    "1\u201310": "ten thermal forecasts / 100",
+    "11": "budget fraction",
+    "12": "min(violations / 10, 1)",
+    "13\u201316": "per-action rolling F1",
+    "17\u201320": "per-action rolling confidence",
+    "21\u201324": "latency / 25 ms",
+    "25\u201328": "energy / per-board scale",
+    "29": "switch time / 25 ms",
+    "30\u201333": "previous action one-hot",
+    "34\u201338": "progress, battery, link, risk, capped switch age / 100"
+  },
+  "reward": {
+    "utility": "0.4 \u00d7 (1 correct, -1 false negative, -0.5 false positive)",
+    "energy": "-0.2 \u00d7 min(J / board scale J, 2)",
+    "latency": "-0.2 \u00d7 multiplier \u00d7 min(ms / 25, 2)",
+    "thermal": "-0.15 \u00d7 multiplier \u00d7 clip((temperature \u00b0C - 70) / 10, 0, 2)",
+    "switch": "-0.05 \u00d7 min(switch time ms / 25, 2)",
+    "reduction": "mean each term across matched-label decisions in the window, then sum; all-unknown feedback creates no reward"
+  },
+  "mask": {
+    "forecast_c_max": 77,
+    "algorithm_limit_c": 80,
+    "forecast_margin_c": 3,
+    "inference_predicted_p99_ms_max": 25,
+    "controller_ms_max": 2,
+    "remaining_budget_fraction_min": 0.15,
+    "confidence_fallback_max_age_windows": 5,
+    "confidence_fallback_below": 0.55
+  },
+  "update_scope": "Critic only. Two rounds, selected two of three, matched local optimizer step counts and shared initialization. Downlink installation resets optimizer moments."
+}

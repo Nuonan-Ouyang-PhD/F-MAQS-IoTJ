@@ -1,0 +1,3188 @@
+[
+  {
+    "seed": 101,
+    "method": "fmaqs_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 244.43033012503292,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T113714_formal_training_101_fmaqs_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "23afe5ac527c1b3934dc0295bf889ee02288ab0919dd356ed16ed89fae7511cb"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_101_fmaqs_shield_resource_fair_weights.json",
+      "sha256": "b0a5a8b6ecbb5e31c8bcd71dda41433b742f3f0453d54246fa52b5956b6216f7"
+    },
+    "initial_critic_sha256": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+          "1aa999fc358e9619c6b1c5c0658e9e1be219eafbff24f221847d0ea63b317823",
+          "d21774acae783a722ca09e5b7eec28a1ee70499c5edf05ced3e0963afb38edbf"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "9a8e9ac7fd3694ba46283295d47b2a8d76494f73fdd442c631350c3e40407e3f",
+        "checkpoint_sha256": "54f59868ef3dc06da710e3bd92a9efaac4dc6d243218cfe88a66ad5b68a40a62",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+          "1aa999fc358e9619c6b1c5c0658e9e1be219eafbff24f221847d0ea63b317823",
+          "d21774acae783a722ca09e5b7eec28a1ee70499c5edf05ced3e0963afb38edbf"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "7b0872e522c962ce6999c3a6811468afccfb072ae7a40b055ee9431d745dee31",
+        "checkpoint_sha256": "e11ac616dfec0cc980cf5e527f5bcc7799b228c5fb74d83f06d246e8bcb2e59f",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+          "1aa999fc358e9619c6b1c5c0658e9e1be219eafbff24f221847d0ea63b317823",
+          "d21774acae783a722ca09e5b7eec28a1ee70499c5edf05ced3e0963afb38edbf"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "284027a1e67bfac5b06e07180ea5a00e2a622c498158c3849d83b6bf09446b6a",
+        "checkpoint_sha256": "d31c1a29b21061f6803fe64e7c22cd16bcc783f349ef25ed32a0405697b1f9f2",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 101,
+    "method": "matched_fedavg_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.5880911250133,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T114120_formal_training_101_matched_fedavg_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "4ad21015f4392c89af10237e3edc30dd67df82606902babb8734d6aa5ab2a2bf"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_101_matched_fedavg_shield_resource_fair_weights.json",
+      "sha256": "630e266b44f9a81163eaa9a6288e39ea6ffdafe25cda0e597b099c0863b59489"
+    },
+    "initial_critic_sha256": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+          "1bccfcda4cd3361123b768d3b0a8adc4beb69accc015a971087029a745013c9a",
+          "b45d86780d28d9e96643ce5d7b18aebe67b36d47599f474028d8ecaad28e4c9f"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "f910a79e81d6f9f4ed688d6ee0c38855c1dbddee36369946d09e1156ec55f27a",
+        "checkpoint_sha256": "89f165bad6376a96faf7155ced9c144dd84e6c3d7c70201522044c553dd1da5e",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+          "1bccfcda4cd3361123b768d3b0a8adc4beb69accc015a971087029a745013c9a",
+          "b45d86780d28d9e96643ce5d7b18aebe67b36d47599f474028d8ecaad28e4c9f"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "962fc96f54865c251e2e5c094b3f4f6cd657fd76d6efed78c5b25e93911e880a",
+        "checkpoint_sha256": "0d9eb335617a7a4ee9e1b562b71d5344cf59453a6cae6dc0b8278557480ab90f",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+          "1bccfcda4cd3361123b768d3b0a8adc4beb69accc015a971087029a745013c9a",
+          "b45d86780d28d9e96643ce5d7b18aebe67b36d47599f474028d8ecaad28e4c9f"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "385ed09ffeaf3aef29f7b21f663b1547730b90ee202b5d9149b2187b158783f5",
+        "checkpoint_sha256": "976618cc387eb78a7759b4e1451f4f9a71e8730a1aefa42a0614f6178c8cb9c3",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 101,
+    "method": "local_rl_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 242.378168416908,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T114525_formal_training_101_local_rl_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "49ef201cb67b25873bb4c16721e9f24c89b85a090712c515b27c0dd4ee8c29d4"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_101_local_rl_shield_resource_fair_weights.json",
+      "sha256": "0ea34e487359213b0840ed9b0f2d09b272a66d6036d74bcc476181b562e60e89"
+    },
+    "initial_critic_sha256": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "f2f4208118a59c2926680b1b4a692e4ce528e182734517dfa07eb43d13bff61f",
+        "checkpoint_sha256": "e32e73c50c69b07452dbf15c5d88d374b6bea879e9dc5d542c8cb1e20e5ec2d2",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "f66a1e0270972e67c7a6fa1e43001083b822d670adf138b047719e99c58cd581",
+        "checkpoint_sha256": "0acaf8c092f338641020f29931d9833ee48df50fe4a437e1a86b2ab95296e823",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "a25e8a3a8a679d98be2ebc3036f4fdfa1ac9ab7479e8d72f4e3089811013bd18",
+        "checkpoint_sha256": "b31cf5b3acea1be7bbbddb3f0d0e311e96a482abe5061766108737354817d289",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 101,
+    "method": "local_rl_no_algorithm_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 242.51134191604797,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T114928_formal_training_101_local_rl_no_algorithm_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "f0ea5910cdc9a49fe245ffd9cc9c04bb41dbdf4bca32086ce71df74e8650d04c"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_101_local_rl_no_algorithm_shield_resource_fair_weights.json",
+      "sha256": "4ca158af8d7d34987e2d376a50e17a135aa604cfefa538effcb30281125ce057"
+    },
+    "initial_critic_sha256": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "5f946999b9796d2572cb9be0fd26c620f0fde84c1791e7d4906eff28afd146cf",
+        "checkpoint_sha256": "ea09c150150fcc9e69f804c03896517efdf2785f50099503267968cd4ed069b3",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "6d6d4dd3388849bec5c24d81eba1ccb5f07e571729ba333dfc1fa250ddc9cecd",
+        "checkpoint_sha256": "d6985ea11851fb4643284b0e1fb9d7654f55d9eae7eedbc494787dc7581a3306",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "03574e72b784353f15a647c68818119c7b0c7fe209f3dcacb749aa5c1e9e1229",
+        "checkpoint_sha256": "e615471fb68d584c269a377d4d1ce0b77023cf45990a0e9dfb8a44b242f0eef1",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 101,
+    "method": "fmaqs_shield",
+    "selector": "resource_no_history",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.3452764590038,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T115332_formal_training_101_fmaqs_shield_resource_no_history_checkpoint_proof.json",
+      "sha256": "7e84a1f0d426bc96781883918cbcf5f086ee3607c617cd47e449a2fbf89e767e"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_101_fmaqs_shield_resource_no_history_weights.json",
+      "sha256": "787635aae950c5c6930a12646a7758eb489045ee22aeac9df5730716789d0527"
+    },
+    "initial_critic_sha256": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+          "55e019feca5460bf217092565c87ea6a1a0178956cf7a216bb103c5c478f7adb",
+          "31c0e33f22d163197889a5d646f826696e1dd6a7abd56426d35f14e55ad0cbea"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "2cfc5bcdd3720f24ff5f39f471692152e84a9efee72d7034efe15ecc1b415047",
+        "checkpoint_sha256": "d589ad8892a8c123f0a2f07a02ed23110a684457805f1d7f1e447f139547ba78",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+          "55e019feca5460bf217092565c87ea6a1a0178956cf7a216bb103c5c478f7adb",
+          "31c0e33f22d163197889a5d646f826696e1dd6a7abd56426d35f14e55ad0cbea"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "f7187d229ee76efcf871300f2a22a81597dd6de64bb358dc3c34008f8208de51",
+        "checkpoint_sha256": "b84509909afc3c9f2d3bf17eb77fd2871644031b92ec732c0890227fe3d1a1f4",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+          "55e019feca5460bf217092565c87ea6a1a0178956cf7a216bb103c5c478f7adb",
+          "31c0e33f22d163197889a5d646f826696e1dd6a7abd56426d35f14e55ad0cbea"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "5f2a668f89072eb0a3ae1fc7ba3d7ab1fedda09677ba47bcb0ddc488eb345659",
+        "checkpoint_sha256": "43a1b8aece3aead500b5f6cf380715af1a06e19515664fc3c557c68a07b09ab7",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 101,
+    "method": "fmaqs_shield",
+    "selector": "uniform",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.37048454093747,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T115737_formal_training_101_fmaqs_shield_uniform_checkpoint_proof.json",
+      "sha256": "f75d87b2e48de516c45e1bedda01ffaa68acf29d2c1c182fc734f343e82437b3"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_101_fmaqs_shield_uniform_weights.json",
+      "sha256": "7c7c2d2c4ceb1277805ec57444ae75085aef9582f9c968465709926118f3f95e"
+    },
+    "initial_critic_sha256": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+          "b4ee71a3dc2d7dd6920c97fddad44f52da3ae7eb8770f162fe8384e6e8706459",
+          "f06da95e6a2eb541b719433e96c42eafd3936796ccb8827425749319539d7e80"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "0b3d77cef666c5fd77013f74d45f9d5b5f8a1aa10ad7d0ea576309a3531b74a7",
+        "checkpoint_sha256": "1a0e25722124f3c3c3a6aee48beb22c6077c9bd3f2f5eff58d67b3e1fe9262fa",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+          "b4ee71a3dc2d7dd6920c97fddad44f52da3ae7eb8770f162fe8384e6e8706459",
+          "f06da95e6a2eb541b719433e96c42eafd3936796ccb8827425749319539d7e80"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "c7d47b8e6cd304557e705126d7946ef1dc781923e9241771865c757590819d25",
+        "checkpoint_sha256": "db161fd1097ec9d73d47dd9274a1d8e510e50d3809c2c4aa921cbfbd7da76617",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+        "install_hashes": [
+          "9882733509c7affc1fc4a448e0420afddc7f8753fade7ce63b2aa1dcacf212e8",
+          "b4ee71a3dc2d7dd6920c97fddad44f52da3ae7eb8770f162fe8384e6e8706459",
+          "f06da95e6a2eb541b719433e96c42eafd3936796ccb8827425749319539d7e80"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "18464c45c6b13df42761b9d73e22c00ca60fc4b0e67c7b8fd7491cabb5393567",
+        "checkpoint_sha256": "95ffd461a813cd46c9484e2d6ad03b5dac18590703a50ec874fb3ff7066e37c0",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 102,
+    "method": "fmaqs_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.37778712494764,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T120141_formal_training_102_fmaqs_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "ac78adc166fd6154865c36b7e90d49c1b6258cca40498be43ad61f8ccac38815"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_102_fmaqs_shield_resource_fair_weights.json",
+      "sha256": "4365aec1f727e50c7199d15ba61c99926c9f7c8458a1a378eb8751760c007f33"
+    },
+    "initial_critic_sha256": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+          "341d73cb477dd527f84e0fe7bd2458692d2ff8a546574108ca086c50c89f7768",
+          "fa6a80cc94f29952ac141055fce3c8fe23ad7c32213bfe57c58d5ceb9b4da3df"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "f66a3706495404b566751567f3236315bc46353403016e85bd04147726c77ed7",
+        "checkpoint_sha256": "e1fbeccd1e84769f788e50ca5d4b51702538a0cac551faed7d073b55a7d75167",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+          "341d73cb477dd527f84e0fe7bd2458692d2ff8a546574108ca086c50c89f7768",
+          "fa6a80cc94f29952ac141055fce3c8fe23ad7c32213bfe57c58d5ceb9b4da3df"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "b7a499d5d315ddf70264c13625914f8d7cff537bb88afd9d1b38b11da5fa27f8",
+        "checkpoint_sha256": "297385e427eb9676228e228c92165ae680b6a00ced3d6d9b354cc3f541deaabf",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+          "341d73cb477dd527f84e0fe7bd2458692d2ff8a546574108ca086c50c89f7768",
+          "fa6a80cc94f29952ac141055fce3c8fe23ad7c32213bfe57c58d5ceb9b4da3df"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "42dc70449ceab3b8441c6a69c266445851bd7b99e0a5d8e07715eb3176280ad0",
+        "checkpoint_sha256": "ba303b5dbe07ca9fde045d4dbc04cbc538d695386d7f39de69eb0d2517a7c614",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 102,
+    "method": "matched_fedavg_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.09545591601636,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T120546_formal_training_102_matched_fedavg_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "c9fc3b7d59ae2156ca72ded6d2939d38a9adc47f0d79f267b98e533b7916cb38"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_102_matched_fedavg_shield_resource_fair_weights.json",
+      "sha256": "975846b8bcaa371f8309842ae501041702c64b841659d41678301abdc054456b"
+    },
+    "initial_critic_sha256": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+          "5695ea608f1c5507e81e3a714663dd93f98fc3149e3e0ef2aa3f625e73b63e00",
+          "fd6a12b4bcd2cadc60fcc1b8df96036341ad8b80776e98b22d4ac0af1016c124"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "430d4710d61b987980869c9683bc4b16181d3aa506d1b148da096d12597f8dbc",
+        "checkpoint_sha256": "9bee07faf961b3adb1ce619c2fbdd8706ba677a18e7b7650c199fb563021626c",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+          "5695ea608f1c5507e81e3a714663dd93f98fc3149e3e0ef2aa3f625e73b63e00",
+          "fd6a12b4bcd2cadc60fcc1b8df96036341ad8b80776e98b22d4ac0af1016c124"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "a349d2a56506cd4a9091f1d1f309021879810821bdb616c87011b4e4606bcb70",
+        "checkpoint_sha256": "8acbfa509106ae44173e324a21d16c39fd67b4e6369cae994b66f8c9e034198f",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+          "5695ea608f1c5507e81e3a714663dd93f98fc3149e3e0ef2aa3f625e73b63e00",
+          "fd6a12b4bcd2cadc60fcc1b8df96036341ad8b80776e98b22d4ac0af1016c124"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "545b7cb8dca433d50f56d24bc39d6e08816106bb4cbeb736974211f880c37cdb",
+        "checkpoint_sha256": "5daf3fa525fa364f9ad71ba52aaa83b52e101339a860f155a51cf4ea63f25b2b",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 102,
+    "method": "local_rl_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 242.40084170806222,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T120950_formal_training_102_local_rl_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "7c4cd6ddfd8255f38f2ed98e543a01b723087e20fb24a2892188342b0582dc60"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_102_local_rl_shield_resource_fair_weights.json",
+      "sha256": "5c0b696efcd151d245644737c7b55d2c91d81b51697f3407e82946004359c95b"
+    },
+    "initial_critic_sha256": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "f33ce858d601aef103745aa477eba6965186f22eecdcecbe773824201c0e92e7",
+        "checkpoint_sha256": "2b235bd3d03f4d42f8bc9d0c35ed62406f708f848ae7cbc06337889edec3ace9",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "2532610b59a13b0f4f377174487b3ec6d4611b1083783d8c9f5db0821ab11fc1",
+        "checkpoint_sha256": "e55d50bf59c3f981110d98b57c329a6f09ff85c9068c7905e260c23ba2a2c0b0",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "fd22bb9a38787eef455380b37e4d9aa640fb89bdb3e9c7a733be1e2ff2dcc1b6",
+        "checkpoint_sha256": "a2206a1fe97cc69ddf620e52095b697eaf720b7052e070e89bae5c6474e0aac8",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 102,
+    "method": "local_rl_no_algorithm_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 242.67603362502996,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T122539_formal_training_102_local_rl_no_algorithm_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "40f92222ef07c9961e31ccf445f0328cc62a620b00cb71c3f51ef93cde8e7364"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_102_local_rl_no_algorithm_shield_resource_fair_weights.json",
+      "sha256": "9e3354f3764bd5f97a81a6c004fdda5b3976a49b30317c4c7b2b432ca9286c40"
+    },
+    "initial_critic_sha256": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "121ac405800efeea317f965fd631ecad31e1ae2831ed193988c4d42b25d61c57",
+        "checkpoint_sha256": "6cb9a675384f5f3e416dc970e19fca0b596801b59549e0e7d68dff585fb4663c",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "57a03615a9a63e631cee2ddaedc5d1bab03dec0ae399e25ff7de4bedb89268d3",
+        "checkpoint_sha256": "7e7a56f989380f33ab1e9330442742990099cee0091cbb26dfbd108ca4f61046",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "98cec1daae99806f25a98800ba34c6e3b25065262e84084a8edffaacbf6a4c30",
+        "checkpoint_sha256": "61d8c5e6ceec066c1654da8ecfa2ffad79f2d802197dbfd65ee8aed77be29ee8",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 102,
+    "method": "fmaqs_shield",
+    "selector": "resource_no_history",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.94782595802099,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T123552_formal_training_102_fmaqs_shield_resource_no_history_checkpoint_proof.json",
+      "sha256": "21b8f77ec73fe274fea4a2a58d0c9bc6dac0944715938a5b93b41803a3c11078"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_102_fmaqs_shield_resource_no_history_weights.json",
+      "sha256": "974dc78883be89c049508e1639ab0b658963676941dd5059cdb55ae500316ee6"
+    },
+    "initial_critic_sha256": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+          "ace30499dfa40a1543e88aa95399b875c07de0bdee68e8da2134f5133011ec83",
+          "fd9385330dad7f9d0b277749a776473de8b4a7275e63290bc1e55719b35af33f"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "95f50b6091450331ad1c817a509c35d0b81f4b9e7ca76062e6fafdd87e2ee815",
+        "checkpoint_sha256": "ed94161dbf9d218ef5d4058b030952ddc0d769dde70bc03972d41d003bfbbbc1",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+          "ace30499dfa40a1543e88aa95399b875c07de0bdee68e8da2134f5133011ec83",
+          "fd9385330dad7f9d0b277749a776473de8b4a7275e63290bc1e55719b35af33f"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "192ad192ada2e57564819c3ba66c2e7cc3165b0aa88039f3e19b24f3f3026997",
+        "checkpoint_sha256": "b273b76b96fe2d58eb385232b26197720ebebe83d7949052c00d7f752dc86b0d",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+          "ace30499dfa40a1543e88aa95399b875c07de0bdee68e8da2134f5133011ec83",
+          "fd9385330dad7f9d0b277749a776473de8b4a7275e63290bc1e55719b35af33f"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "4414a778ef6488a025a87b869875e78e11cee5bc844cdb6e8cc4577c977e351c",
+        "checkpoint_sha256": "1c52aac6aa5fc45916a913a24e5a6e62e969c8f375b80525f8df6812c567d1b0",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 102,
+    "method": "fmaqs_shield",
+    "selector": "uniform",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.7285902920412,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T123957_formal_training_102_fmaqs_shield_uniform_checkpoint_proof.json",
+      "sha256": "0bfd50b4eb720dc092deb6d7c98c75a756f0ca96dd9bb54aa6dbc2b7a97c8b03"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_102_fmaqs_shield_uniform_weights.json",
+      "sha256": "bab6c0b0e19d77aaf47282f947fef96a5843e0a2fb8728e045f6a08eab8f9ffc"
+    },
+    "initial_critic_sha256": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+          "6dc0b0be83c59e0904690660eede17dde7cab8a666ab1edfc41359e4eaae8c6a",
+          "8cd3be66c5b71cd0d673423dd066f1ff650ace118d5e0f1b65e5b12ce82cc5d1"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "da410bdfc0607f20f935f97e379309dc603d83e562f312bf649d6fe51f9901dd",
+        "checkpoint_sha256": "173d0be08bc51a214f05cde19b6fe68185009a7df423ee14680b8c62c4ed69be",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+          "6dc0b0be83c59e0904690660eede17dde7cab8a666ab1edfc41359e4eaae8c6a",
+          "8cd3be66c5b71cd0d673423dd066f1ff650ace118d5e0f1b65e5b12ce82cc5d1"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "f6159a50038b369cb39ce9422c7b577b1151afff437652acd2995d23ab863e66",
+        "checkpoint_sha256": "bf876c51b874d76a9672218935dd0a9578c5bc2444670e5d396c9bad6c2ae71b",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+        "install_hashes": [
+          "c7ac544e0f981c6394cd525d01399d4f092752ad288243633dc6577e61a260fa",
+          "6dc0b0be83c59e0904690660eede17dde7cab8a666ab1edfc41359e4eaae8c6a",
+          "8cd3be66c5b71cd0d673423dd066f1ff650ace118d5e0f1b65e5b12ce82cc5d1"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "34175547ed72f72b5396683cf80a1842c5f2a89275b9b2046df700f7970134b0",
+        "checkpoint_sha256": "f08396d782f0f873f2209da1102de14900eed114b22540d45676459d16e4ea02",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 103,
+    "method": "fmaqs_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.42078104207758,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T124402_formal_training_103_fmaqs_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "7d7b0ce4334a02b2720d5338b34387c20c693bfcb4efdaf8237982090c5183c4"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_103_fmaqs_shield_resource_fair_weights.json",
+      "sha256": "2d76e851cd8cad7cba81621db5f561360fa356a80e58ee203d3f0bf890d3a0b7"
+    },
+    "initial_critic_sha256": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+          "178c276fe0873a95cd38b7cbec18a157bb1915335fafa29fcca5a244aa0a815c",
+          "0df2f78a3dc695681964e8e2bb103653fd620d02b152362fa04c8c4e82827215"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "932ffe57c53ae1313fb32a80e3bce413c16fc5d98f732e6709c3760e6da899ad",
+        "checkpoint_sha256": "7aef52a0b8daf61272b26463efe0b40c3998c01bcf7f230390f0ca335fc64200",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+          "178c276fe0873a95cd38b7cbec18a157bb1915335fafa29fcca5a244aa0a815c",
+          "0df2f78a3dc695681964e8e2bb103653fd620d02b152362fa04c8c4e82827215"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "8742b2059c894f1bb3790939ea06d4b9ccacb4952f7ce7f4353e021b866d4075",
+        "checkpoint_sha256": "57bf93da74fc95c505def7cd407fa18e250577b2eac7bb505384cea5317d6f97",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+          "178c276fe0873a95cd38b7cbec18a157bb1915335fafa29fcca5a244aa0a815c",
+          "0df2f78a3dc695681964e8e2bb103653fd620d02b152362fa04c8c4e82827215"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "f1ba128f28ba022fa06862c62b8b4c515aedd925ef405b6813b9d0a1740828c4",
+        "checkpoint_sha256": "ee6853d54fb0fefd29b69dfcd0cc259dc2f9f41abd7cce08c35e879e0d02a6b5",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 103,
+    "method": "matched_fedavg_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 244.8453822080046,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T124807_formal_training_103_matched_fedavg_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "1ae2f98180e2249744c5621861b0987e1bdd060f6862dacb9182f9ef3c2de342"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_103_matched_fedavg_shield_resource_fair_weights.json",
+      "sha256": "07750efc994a87b9b30228b00531395739c617a909ddcd805dee291e82e2fe10"
+    },
+    "initial_critic_sha256": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+          "3d3fb032add34515bb8c9e3aac168fe4e129d87c0a02e4de402395199b110b96",
+          "ba5d721908d9998bb79d4fed33a467a97674d0bbdfeaeb0569cd9514f80616c5"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "ef6f94e434e86dabab7650357ac4c6d0bb22f6fcfd197286c4bf60ea006aa62f",
+        "checkpoint_sha256": "a45f265b5f0ee31024448c095f8583a1c9ba79f4c38b213c6d29ba4cf5444c95",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+          "3d3fb032add34515bb8c9e3aac168fe4e129d87c0a02e4de402395199b110b96",
+          "ba5d721908d9998bb79d4fed33a467a97674d0bbdfeaeb0569cd9514f80616c5"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "16f3e7250e81816c1853d2e157acf100fc538c50670e6123363acf2eb96308d1",
+        "checkpoint_sha256": "8c13c44df1c87d084860cf8b5423c66479faffe0d9589aac04d22ec3c34a1a30",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+          "3d3fb032add34515bb8c9e3aac168fe4e129d87c0a02e4de402395199b110b96",
+          "ba5d721908d9998bb79d4fed33a467a97674d0bbdfeaeb0569cd9514f80616c5"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "d207dc71f418ded04edd2f89cae012dbb39108dbaf396b753731eb795f5e9504",
+        "checkpoint_sha256": "9ef3deadf238a67cf7a7619e90a99befd60ec7d1a66f1e3f7b1b89c36c0c4a31",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 103,
+    "method": "local_rl_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 242.95536558295134,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T125213_formal_training_103_local_rl_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "aca833a3f0a6ea29781280655f86ba82f28603aba48b1427785c2a35c6cd1905"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_103_local_rl_shield_resource_fair_weights.json",
+      "sha256": "7fc85449c1c4879ab1f0610e4fe457b739a00cc87b6bc7c11fb0cb86bf9e632d"
+    },
+    "initial_critic_sha256": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "0d671cffa208edceceaa6d4f3f2a9c91e4251ce8ec610836c05b5a340e839353",
+        "checkpoint_sha256": "e90d0fbff95576230a7055a3da5bd3d3a590aed94e1f4506ba706dfceaebf1d3",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "088ab709a8b6e628d9e7add6670210d4f5688bd32e61aa5c6e4edeb5239931e4",
+        "checkpoint_sha256": "9a238cfd193a1ec307623568c6bcdc17e1f71b2cf698c657c37130f2859b7b4c",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "af9aec8441cf850701614c0e3c82d9cfc7d3466b599383f65d9ce2b71c0ed3a3",
+        "checkpoint_sha256": "8d3aa75702b4bd181be1136e8e1db1f81e75d7fcfcf57a3541c478ab79e4bb20",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 103,
+    "method": "local_rl_no_algorithm_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 242.44958745804615,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T125618_formal_training_103_local_rl_no_algorithm_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "0739ae5e8fff134eaed51ecaf65cf0230c30da6b672dd847f35be5abf3d1be70"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_103_local_rl_no_algorithm_shield_resource_fair_weights.json",
+      "sha256": "e28c2c2bc20e8005e96a536f2c8a2de636d9ff6486851e8eab33a4848bd99201"
+    },
+    "initial_critic_sha256": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "bb1178a739e8f5c60188b8a5cd2ad6d8b04bd4691eeb95a0dc202c9ccf1bf914",
+        "checkpoint_sha256": "63380f0984c22599dce99e1f03067d165436c5ab9ee79670b165ff3ef93f0f8d",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "2096e2492487ee940a00d19aabe81acc2259e120c469d6f0d6ad4bb9ac9aeb94",
+        "checkpoint_sha256": "efaa31f815821ba1db9b1740359f8f5347ebc34caf78eb3f7d5e9a586bbf2749",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "94d233e6315522a52a5dcc0b9d9fd64bddd00ff79801b039b13749fee85e79d7",
+        "checkpoint_sha256": "9b0d500f1a9fe315344596654fb70e4d28b1075e2c48fde580e9922d5e55900f",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 103,
+    "method": "fmaqs_shield",
+    "selector": "resource_no_history",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.369367458974,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T130021_formal_training_103_fmaqs_shield_resource_no_history_checkpoint_proof.json",
+      "sha256": "9fb07306cc305440b28f9389051fc976addabb924d96a50d06b22cefe80639d8"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_103_fmaqs_shield_resource_no_history_weights.json",
+      "sha256": "9d708f58d5f5435ec8ebe89e36694068d8865201ffbdda0a2dd684e0427ca22b"
+    },
+    "initial_critic_sha256": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+          "62cb4590f6259585be942506f69a47f946720fe1b716c6f3b38e1b06f6657db0",
+          "8c41eb1417e475afa69c5347c3564bea62d7ffdb62b0c62b6b506d981f0985f6"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "d0e01c6127a01c16c69a92dc62bc43902c2176d12ad5f78ca60907dd5f61095f",
+        "checkpoint_sha256": "d921d8427a0b322f98810d1d5ae0e72bf1f55f86c79d55f69d8d5546f4862f19",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+          "62cb4590f6259585be942506f69a47f946720fe1b716c6f3b38e1b06f6657db0",
+          "8c41eb1417e475afa69c5347c3564bea62d7ffdb62b0c62b6b506d981f0985f6"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "b8f4b61a79af776c01b96ee154e7b99c820374e7fec32d4a9e74a32491d2f84e",
+        "checkpoint_sha256": "62e3acba7d5a23ba05c1df51aaed6aec29ddbe528b3832b8674d89208ca30e25",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+          "62cb4590f6259585be942506f69a47f946720fe1b716c6f3b38e1b06f6657db0",
+          "8c41eb1417e475afa69c5347c3564bea62d7ffdb62b0c62b6b506d981f0985f6"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "82caf5d40f71262b9a184f3f555f35e2713a73016ca550dd9146b9824a255aa7",
+        "checkpoint_sha256": "6a8e57d5ad5e7b3ba9cb83d9241679fa37ef49e25797552359caad9eb6229f42",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 103,
+    "method": "fmaqs_shield",
+    "selector": "uniform",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.30733066704124,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T130426_formal_training_103_fmaqs_shield_uniform_checkpoint_proof.json",
+      "sha256": "49af016629c8788f4d19616e8c0d5e1b449b112a53fdabcf9045d62d7932e3db"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_103_fmaqs_shield_uniform_weights.json",
+      "sha256": "5b325769a4b379d2a5e1444b6bcf6733192cd24e301b3efc5d1990cd83d7a525"
+    },
+    "initial_critic_sha256": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+          "60266f677677a2ab415527419f4fc5254f9b4f3531d8e5bc089f9d0e9b025b22",
+          "9b2cb8a63aedfb36a2134bdb53498f8f996626509f04dea17fd55507dbcee4ab"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "b555880e20615a2d7d4bd5314ab6b884a330a9ceb80d747e4b0a32105730cdd1",
+        "checkpoint_sha256": "323b7052186ce798f17fb795ff062ad3bae38a420707b8320abab7efbc888585",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+          "60266f677677a2ab415527419f4fc5254f9b4f3531d8e5bc089f9d0e9b025b22",
+          "9b2cb8a63aedfb36a2134bdb53498f8f996626509f04dea17fd55507dbcee4ab"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "7b6314710b9cf95fcc1bb12b82f37487fcff1ef56c27d54f8cf9a690f09215fc",
+        "checkpoint_sha256": "456f336d73c52f081a05dd1e6b6cc0c419a40357d05186c922183e8250c67f5e",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+        "install_hashes": [
+          "c371b84cd084f9aff547ccb1a6adfc12f5069014a63f2e8772c661be456d7939",
+          "60266f677677a2ab415527419f4fc5254f9b4f3531d8e5bc089f9d0e9b025b22",
+          "9b2cb8a63aedfb36a2134bdb53498f8f996626509f04dea17fd55507dbcee4ab"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "7848383ef87ab06df01184339bb29fb8551a4bf082683cf21b433fc7d8852f27",
+        "checkpoint_sha256": "54de555efc058af4ff4c04fe0822f8a5b16145ce9bdb8b38fd2cd650eeffb5e0",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 104,
+    "method": "fmaqs_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.85117987496778,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T130831_formal_training_104_fmaqs_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "7753eaa439c60acd74e8d5cbc7ccb7201e5412e0249605bf8220ace260fb88f2"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_104_fmaqs_shield_resource_fair_weights.json",
+      "sha256": "5b5ba19ea24d03cd4fb1761893db9d41b8ad5ddcbc4630fa468bc6b70ceed922"
+    },
+    "initial_critic_sha256": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+          "1b8d0584865b2e5d296c41c91fb35986c1010cd3829629406ba05e872cf44793",
+          "863484ebb1bcc5bdec6cfb786e25c8dfb6561001e35f4fdd900de512a60e8e42"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "78ae5b8d2b6d28eb73cf0ca6dbefa22969cadca1b83f5b19ad6a901585f0ba2f",
+        "checkpoint_sha256": "d5e053c7b4d1a990c256f013c08b52e1f2816fbd226fc56baac57feb5f18f655",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+          "1b8d0584865b2e5d296c41c91fb35986c1010cd3829629406ba05e872cf44793",
+          "863484ebb1bcc5bdec6cfb786e25c8dfb6561001e35f4fdd900de512a60e8e42"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "cff4f65bf6b903ffd7d383e5a778c2b1e9353429723ed80e7c42c420a08f0504",
+        "checkpoint_sha256": "c12793fb6850ef945855d397787bd7bc04feda6f7ff56c121f69015a45a54f18",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+          "1b8d0584865b2e5d296c41c91fb35986c1010cd3829629406ba05e872cf44793",
+          "863484ebb1bcc5bdec6cfb786e25c8dfb6561001e35f4fdd900de512a60e8e42"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "b96c09e022b8ceb5236dbe7ce1a3f6aa627de3153d4bab41162291d8228ea77f",
+        "checkpoint_sha256": "f2bcbe8ff56299b8276b47b7f785dea841b8b1a2ffc994efecc7def1dcb1d92e",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 104,
+    "method": "matched_fedavg_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.76810766698327,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T131237_formal_training_104_matched_fedavg_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "235126d8a32f7f85c1fe38069260b66a08f727320d5cff0f2724f6ec06969208"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_104_matched_fedavg_shield_resource_fair_weights.json",
+      "sha256": "fda57a69e6c2e89077fa3e91abc19f538987644314c521fb653ca935912a572d"
+    },
+    "initial_critic_sha256": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+          "6a1a3743bede0b636995c19c050d12f70b1b362568b79f4c8df1d1309ff7b221",
+          "43bda80809ff3c6d1bde23d49f007894c62dde6facb209747e530b5e761af405"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "74b5fc7ff4dd0fa5aa2e3d9d4d3c3a3ffa618930846900648a773eda0186818c",
+        "checkpoint_sha256": "e2934cdbb8f230affebdd576e9428f46e642908722d329e170cfa5140f13de75",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+          "6a1a3743bede0b636995c19c050d12f70b1b362568b79f4c8df1d1309ff7b221",
+          "43bda80809ff3c6d1bde23d49f007894c62dde6facb209747e530b5e761af405"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "1c9df0062639df9611308e61f3ff5e89e1409c2a37163fc9e6265f6eb806b354",
+        "checkpoint_sha256": "3331145fdce33f75c27c3575faeea7a84fb20c80f020a9bff252e555a326ceef",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+          "6a1a3743bede0b636995c19c050d12f70b1b362568b79f4c8df1d1309ff7b221",
+          "43bda80809ff3c6d1bde23d49f007894c62dde6facb209747e530b5e761af405"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "de385d187ed01f947b850c1afa0f946aafc026a08ffc370a8137c026eac24ca4",
+        "checkpoint_sha256": "b40f7b3658f763fb9189db75f77ef60c6b4dc6b687d2cc94e287acf29c2a45b1",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 104,
+    "method": "local_rl_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.16478195902891,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T131642_formal_training_104_local_rl_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "953e7acfb78b07dc12e863331fa00dfc73763178aab98155750431706ea3d930"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_104_local_rl_shield_resource_fair_weights.json",
+      "sha256": "f82094d35cc1c2ebdc9ec46693aaf7b806c88ecab1e4aed16b4b82e921128007"
+    },
+    "initial_critic_sha256": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "de465fa1365bd5ff5663020e425eb931c1f12cdc7ddc130c5dbe04d23315a4c2",
+        "checkpoint_sha256": "1cf9fb9e145bbb26ef06a682106939e6e75702ff7a31283909610a4ea296ca0f",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "ddf5fb477570c333a0ba814193fea5a61ab6eaea3763052fc814ddd90a92d9c8",
+        "checkpoint_sha256": "e421e5de152bf20c35dd74877dac629de8cdbcfe517d118ac9e0d4447021be3b",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "d14a1e65e9f634550815717f48121be31647de52fcdfec130bc7953212f286b7",
+        "checkpoint_sha256": "dac91297d11f81916d595461f7820840f70cca57daeb7da2b000542cfcef25de",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 104,
+    "method": "local_rl_no_algorithm_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.079594208044,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T132047_formal_training_104_local_rl_no_algorithm_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "b6c4df02408c9730a6deecbc9a759306f213af8b0fb6084ca47fb5b990e2b736"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_104_local_rl_no_algorithm_shield_resource_fair_weights.json",
+      "sha256": "3c2769d4d0ee58e1648800b7bf797050c6577a760132ca784ee02f42d1d3485a"
+    },
+    "initial_critic_sha256": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "b6ee7dbf12d418f4fa2824d8893339392bc9cd5f29189c50864dfde03efeca7c",
+        "checkpoint_sha256": "c3ee6719ef69b47df5270883dfa1381b5a1897e302ad6645fb9ba26c25888ba6",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "b67cd89f0b8403f66d361e9a5cb83468e7a7db2870b33c251ea9ac537cc81b9c",
+        "checkpoint_sha256": "1a38ae384387bc52a6cd7b03028c4f98667ce25229924be6ca0e0e9ec22c4705",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "ea388b7fc67bd94ec85652d3d178d9ab43a983c2b17e260f04cfacf37556fdd2",
+        "checkpoint_sha256": "77b4c9389c62358406dc7b3776568ab446f62d142d89cbdf20471120c5cc0dc3",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 104,
+    "method": "fmaqs_shield",
+    "selector": "resource_no_history",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 244.25517641706392,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T132452_formal_training_104_fmaqs_shield_resource_no_history_checkpoint_proof.json",
+      "sha256": "6100fe7ec0b23cb88d7455039a1ba28ca05ecde7e68edcfd5c1ff587235401e7"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_104_fmaqs_shield_resource_no_history_weights.json",
+      "sha256": "fe603cbd6d640a39bc097c3716c251af3d585c7f60953f7c7e917e2ed9038dc2"
+    },
+    "initial_critic_sha256": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+          "3b23f33e285838368de942464aed1ee6702ba69fe43dff9f9f2b48f5ae5a8c80",
+          "d6b505b62ff7b2fd15287ac50dc6a1b68191b2d32f6539e5decfa7c2c80a4a70"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "54af8bd3a8ea947c2133ef823e1215178fe1d951b8085be4a7c81bcbc0bcd70e",
+        "checkpoint_sha256": "c972619b555f3bdeb89f5efcec3391624a2abf9f9cd3481d591eea876405f549",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+          "3b23f33e285838368de942464aed1ee6702ba69fe43dff9f9f2b48f5ae5a8c80",
+          "d6b505b62ff7b2fd15287ac50dc6a1b68191b2d32f6539e5decfa7c2c80a4a70"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "17a3dfacbefe27533fb2ec8c0739a81336ff47860c7cdcffc728b7e8e99c801d",
+        "checkpoint_sha256": "2aed5a33f38851ede7c18f248d314ca432de0e7e86c1a0f2507cc21fd06cccdc",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+          "3b23f33e285838368de942464aed1ee6702ba69fe43dff9f9f2b48f5ae5a8c80",
+          "d6b505b62ff7b2fd15287ac50dc6a1b68191b2d32f6539e5decfa7c2c80a4a70"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "f915068653c978b068f9543b3e1ea62261b393c94e6ddf834d2b786d3f14029b",
+        "checkpoint_sha256": "ecbbf6a5b2e699d39c702a55beb8ff4a2db44089ad3a7d5c87d634e443d3c755",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 104,
+    "method": "fmaqs_shield",
+    "selector": "uniform",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.9158536249306,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T132923_formal_training_104_fmaqs_shield_uniform_checkpoint_proof.json",
+      "sha256": "e2a63c3be276b51cd1944276b55f1916affb8c9ede6526a64a1bb103ee57dc70"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_104_fmaqs_shield_uniform_weights.json",
+      "sha256": "b436524d1e5bfe079b1ee4765f661fd959ba1dccba1e21c436018992b4bc89e1"
+    },
+    "initial_critic_sha256": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+          "4c8ec985f7ea4b1d856d71734c8d51acc808be0c72c3059287be11cfc89618ba",
+          "3c360016f615040342090b1c6b5906b28c18483db9cc795f5695004a047dc3b4"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "e8a304883d075a540eef1bbcafc7ca1534beac68d9bd7b347b638208800cf7e9",
+        "checkpoint_sha256": "617a27347160ebe6160963345655f7f3f19472b5b61a399d4888c35cc6cf1658",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+          "4c8ec985f7ea4b1d856d71734c8d51acc808be0c72c3059287be11cfc89618ba",
+          "3c360016f615040342090b1c6b5906b28c18483db9cc795f5695004a047dc3b4"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "dcf7fb36212049954052714c1776153c7c425bb07954ce45c4c5ccb4a4947431",
+        "checkpoint_sha256": "774a5296a70e4ef73f20ca33ed3797785463afe7a66c24c7b7c9d09c4c35c169",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+        "install_hashes": [
+          "55d1aea982be76d1e3143641d006000db3e9fd33895cd9d7c3a1d5e4544c7119",
+          "4c8ec985f7ea4b1d856d71734c8d51acc808be0c72c3059287be11cfc89618ba",
+          "3c360016f615040342090b1c6b5906b28c18483db9cc795f5695004a047dc3b4"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "5ee74e193306565b26ee8a3a69d2e9547e7af3dba1e5abe5eb9b36b2acb4998e",
+        "checkpoint_sha256": "059beb04c66752ee25b5ae4d42dea060b3691da257dc353b8a58a11b2efa38f8",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 105,
+    "method": "fmaqs_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 245.7543521670159,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T133329_formal_training_105_fmaqs_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "04fb314fb23d2344d2f9a07bc12db395dc1abb6e963579f4ede9ad5195305574"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_105_fmaqs_shield_resource_fair_weights.json",
+      "sha256": "b16549bdeefb3e080b1b80de0ab8cf3aab8fe145ee156cc59b7dc544855bc256"
+    },
+    "initial_critic_sha256": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+          "ffb6af236491ca7a0887c381907a55807609674f0e72c33b920a8fd7c77a5f7a",
+          "6aae80c0db9187e7d98cd9448911b785a6c935a0dda7033ba0d8fe56c545632f"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "9c77493f7e21f6b2bfc52ef7eef27d254b5db39aa0eb66fe8c27f1e65d160fff",
+        "checkpoint_sha256": "fbd5d26314f01619f40f5ebb37df41190e12c57449a57aa689ac94762a6375ca",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+          "ffb6af236491ca7a0887c381907a55807609674f0e72c33b920a8fd7c77a5f7a",
+          "6aae80c0db9187e7d98cd9448911b785a6c935a0dda7033ba0d8fe56c545632f"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "312cf72edc4e071ad68ac86e96319943e5fd93a92c756f84381cc2958c035c6d",
+        "checkpoint_sha256": "44c0f7c057f0534218724e077f72d8764ad36b717cc12853b73cd92199004c58",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+          "ffb6af236491ca7a0887c381907a55807609674f0e72c33b920a8fd7c77a5f7a",
+          "6aae80c0db9187e7d98cd9448911b785a6c935a0dda7033ba0d8fe56c545632f"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "1e13591e1d108c156ed409ed41415a465f5b338c16d40250e87baddd1fc6b901",
+        "checkpoint_sha256": "dfac271ad02e7b9d9c7b97320ac3cb8dacb63bd32c93582b98a99e892cf7da64",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 105,
+    "method": "matched_fedavg_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 244.60070604202338,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T133737_formal_training_105_matched_fedavg_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "6efc8488f479ed6a0fbf897a90add05089ce08b793f99b967338e27c3adb08bc"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_105_matched_fedavg_shield_resource_fair_weights.json",
+      "sha256": "64923c8ac08fe3a6776587eeab5b6914918d924aa047c09aacb402175d30b426"
+    },
+    "initial_critic_sha256": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+          "5abe2e2f5a57b5bf893cc1ba8278474cd76968aa572715f0999f43d3ad4d4456",
+          "f264478149f28e259870660cbfd59b656b7055c3db4e297e24b287e2169503d4"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "9133014d1aab5390c0247992cfd4508ab4d7e8ffb2296e8dac0e6f2c93778897",
+        "checkpoint_sha256": "67fcabab0ffa85307caba3f6e86d5c6121f61d5a320b85f48f1d5c64fdea75c4",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+          "5abe2e2f5a57b5bf893cc1ba8278474cd76968aa572715f0999f43d3ad4d4456",
+          "f264478149f28e259870660cbfd59b656b7055c3db4e297e24b287e2169503d4"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "0c46c47e2c6550efbb8b123571759cb67594bd530f9f1014c4b63bcedf05c443",
+        "checkpoint_sha256": "dd6826af98399a6538bc3a2af35e75169f1082dfa534b026372c4d12041f7247",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+          "5abe2e2f5a57b5bf893cc1ba8278474cd76968aa572715f0999f43d3ad4d4456",
+          "f264478149f28e259870660cbfd59b656b7055c3db4e297e24b287e2169503d4"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "f36f6d981a58b29ac83fa9d37a13701134cf6fe0d4525c2a097b3ece487da65a",
+        "checkpoint_sha256": "533435318b10c2770fd28dd8ef0426fd36d6ad05c5c06120feef34042fd2ca9c",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 105,
+    "method": "local_rl_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 242.4734993330203,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T134143_formal_training_105_local_rl_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "37d815bcd2c8c8ddae793d4fa8b5c2a38e9c78d4b1805b97d8133f59d3e9a487"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_105_local_rl_shield_resource_fair_weights.json",
+      "sha256": "7b37d1b3b0e7a3462d885af5a211c465a4e082373927e8d86f8af6d9c078da29"
+    },
+    "initial_critic_sha256": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "46ffeaaa2355c8851b2d2db189bb142d2fad235063b0ee49529017215a5882b5",
+        "checkpoint_sha256": "d39ef001f8a6b46bdb06a43ac53fb3c1d5111618fcea6a8318346a57858dd1ef",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "1392092eb9ab30b7e116bf6cd1e832dbc23c3aed4d8d3bf325460086587ecbf9",
+        "checkpoint_sha256": "345ddd5863263c6432563144ed103ad4e4b48db135ecb8908ef7b37442d8e229",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "ca5ad8717648b32bd311c70bcd297dc9c5b9eeb472790b91cbb2a793c22643e6",
+        "checkpoint_sha256": "ca1f59276c24744e75a874162f7ea343858c1143e2181fb727c6ab5dd4a9bd37",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 105,
+    "method": "local_rl_no_algorithm_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 246.08914970897604,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T134547_formal_training_105_local_rl_no_algorithm_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "c1c81280d4130497c3289d4b9073c94e1b342fd62ef6661486d28116041ca806"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_105_local_rl_no_algorithm_shield_resource_fair_weights.json",
+      "sha256": "dafbc77eed3be004dcb56f6905ad0d87cd491a3ff2da85682ea17c841219ed63"
+    },
+    "initial_critic_sha256": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "cfc478c5e6fe3c825b28255d1d3a012391c534477368d7a3a2e77cf92b68cb98",
+        "checkpoint_sha256": "1e55d6f73b59bfa47426e239630f23c2ae7c2103b20b2c864599ca0a2b84ed14",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "0e6330278bba2d49bff930f96602b610f42b52c64bbea635a61b0829f45eeea9",
+        "checkpoint_sha256": "1d7d75c942bfabb5abc4b6090b6650beeedb966374699d20e09214cbfe4d9a73",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "aa7fa9e2033fd144149c483d102a8d0ff9f5cb028db0d7edf6712e892ba19017",
+        "checkpoint_sha256": "c40e4128edf4af6bc7acc095c8182407d8df095c19f89cf168aad4fb9883f364",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 105,
+    "method": "fmaqs_shield",
+    "selector": "resource_no_history",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.16605150001124,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T134954_formal_training_105_fmaqs_shield_resource_no_history_checkpoint_proof.json",
+      "sha256": "fcf2ae378bb28ce8ecf5376e9b7e12f4632421d2eb03c414f5837b02c760bcea"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_105_fmaqs_shield_resource_no_history_weights.json",
+      "sha256": "c5031f853149a1390369bc2cb98986a6dcf20f760b49668aa846f065c7c605f0"
+    },
+    "initial_critic_sha256": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+          "134efebb5b8eee8c45229617d17048dea4d68587d445fd59bcebcbf941a43c85",
+          "e2d416a299ec18d5f59bcaa21c8bb0157d469802fea0e38278e1acd82d933469"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "d0958b810cd5d2380eddaa335a7e4d176fc96d49c052fd045f4ee8e5a75f4323",
+        "checkpoint_sha256": "858e584aab2ce5abb784d900468e00366efce8ed0cf4f29fc773c07f5bf7bfb6",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+          "134efebb5b8eee8c45229617d17048dea4d68587d445fd59bcebcbf941a43c85",
+          "e2d416a299ec18d5f59bcaa21c8bb0157d469802fea0e38278e1acd82d933469"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "c215ea6f541255b7ad57a547df872186e3505abbc902cb18e3ff85bac0760634",
+        "checkpoint_sha256": "a00f7f1be6a8f2937fa41bc4ddc98a658ffdb06ab6dafe3a7fb797f62a9b25a9",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+          "134efebb5b8eee8c45229617d17048dea4d68587d445fd59bcebcbf941a43c85",
+          "e2d416a299ec18d5f59bcaa21c8bb0157d469802fea0e38278e1acd82d933469"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "a0d21a07c072350d8176917fca93dcc97ccfb7bbb4c4d68fd9fe41e3ff980ec8",
+        "checkpoint_sha256": "795c04e1e6c96039ce9548c8792a03528685aa0c04cb1035aa8b42f86435de5a",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 105,
+    "method": "fmaqs_shield",
+    "selector": "uniform",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.31769904203247,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T135359_formal_training_105_fmaqs_shield_uniform_checkpoint_proof.json",
+      "sha256": "c17db5d2e608925067bd6d49f3469c090cd2757bb1527d117d72087d0fbdac7c"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_105_fmaqs_shield_uniform_weights.json",
+      "sha256": "d949e81834af56e46f8c86b9291c72bffa5480382fe74d440e64681010c39214"
+    },
+    "initial_critic_sha256": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+          "e6b4282b3c80bd822aba67ef09c9afd65cef5e65db246402c30e31d7642ca392",
+          "29989ebd342077e50c59640f73592c29ca39c94de2ed800d2ad289173727d2fc"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "cda699118f1d31da57c9897530b16ae2dfefa501abef67f5bd6e8349749ef077",
+        "checkpoint_sha256": "5c0c9ee2aa47f6ce002f70f98a60059f3ddfbcbd67fde467057a9fc4472201e4",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+          "e6b4282b3c80bd822aba67ef09c9afd65cef5e65db246402c30e31d7642ca392",
+          "29989ebd342077e50c59640f73592c29ca39c94de2ed800d2ad289173727d2fc"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "82312ea873243d833d321c8d3e4f8d79737206e2bb08350cfe97b773b53849d8",
+        "checkpoint_sha256": "86a30466c6d5e24c0114c06b156ed91128a28599b0ee4da578dab207d42bdf57",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+        "install_hashes": [
+          "23d1798ff092f55fb076d601a227044451773345aa992dc33e66299f2b8df78e",
+          "e6b4282b3c80bd822aba67ef09c9afd65cef5e65db246402c30e31d7642ca392",
+          "29989ebd342077e50c59640f73592c29ca39c94de2ed800d2ad289173727d2fc"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "c227f1a1f33018b444bd5385042dfa283ac9a30765b144bdfb0583f18f2cb1a6",
+        "checkpoint_sha256": "a6acf502fcef8f827cf329b1c1bb5f0179bce700f6c7fd18e5d8d7494bcd86d4",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 106,
+    "method": "fmaqs_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.4497213329887,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T135803_formal_training_106_fmaqs_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "c948e2d5efba0c6ceb62929016adcdde8476c1aa1c42ecfc7a44d08f1388b6ac"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_106_fmaqs_shield_resource_fair_weights.json",
+      "sha256": "0d34d9b40b8448d8ed88319ac2dd6203119a6a12769312928505007801d5ad06"
+    },
+    "initial_critic_sha256": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+          "ff3859061c87487dc6a820b020f43f302b58abbf5d9855fc323582b59284c390",
+          "32143664a108ab98c1d87c24840608eb4e6394a061e8b0dd92a852cb6d4ba651"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "fff1a162ff6d59e4cc5c72eeab9f7bd20c1653e914c597f3c3dfb3e565d16557",
+        "checkpoint_sha256": "0ce7020fdcd2afac64f303e86cb9fe0d121d4e8ca02e8489db4b97bc4907e73f",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+          "ff3859061c87487dc6a820b020f43f302b58abbf5d9855fc323582b59284c390",
+          "32143664a108ab98c1d87c24840608eb4e6394a061e8b0dd92a852cb6d4ba651"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "e66ca8e93523f6b34551c400f726d0e330db328d2d179983e9786f46f71666f4",
+        "checkpoint_sha256": "b36ef5a37d187f3a4206567da9c7bc63122f116dcb52e48ca8618c26b993e2bf",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+          "ff3859061c87487dc6a820b020f43f302b58abbf5d9855fc323582b59284c390",
+          "32143664a108ab98c1d87c24840608eb4e6394a061e8b0dd92a852cb6d4ba651"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "97c6ab8f920b223ad22fa7f5b5f945a0172d88a0a0635e83f505f90b873b6fc0",
+        "checkpoint_sha256": "4f0735f02c46a6bc83e2194df90de045a2b555b039cc2d7e59ae72c8166497e5",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 106,
+    "method": "matched_fedavg_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.3566189999692,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T140208_formal_training_106_matched_fedavg_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "6453235a6145077936196fd93cabf894445e6ba9af607d4cd94d941b58c51f35"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_106_matched_fedavg_shield_resource_fair_weights.json",
+      "sha256": "42b6421aaffcd7b8584e795ac1be08d5297b7970ef7c8557485d71aa42a0265f"
+    },
+    "initial_critic_sha256": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+          "59c53684b7c23f125961904caffe598299adf32d1a66e936a52a4d78f925cd4b",
+          "70df1bb7b21b2d95d5140f1e22a7c25904a2bc3a278922ac8160a98514b3399f"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "ea189ac4e453e67573c0c746cf93e1620172efc1f60867d415a4d5d4647625de",
+        "checkpoint_sha256": "4c1123e97b0f53c2689460fe8373bfbdca8c63cd7a9c63da9dad4cc43ab6e709",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+          "59c53684b7c23f125961904caffe598299adf32d1a66e936a52a4d78f925cd4b",
+          "70df1bb7b21b2d95d5140f1e22a7c25904a2bc3a278922ac8160a98514b3399f"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "e1f60e826155d791b6192161d038083c87bcd267d4670ec5c1304c7c1d7f8b22",
+        "checkpoint_sha256": "cce6021e62a94bafe480007e96c4114a095991770288fbb59ddb1bba8acbc1ba",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+          "59c53684b7c23f125961904caffe598299adf32d1a66e936a52a4d78f925cd4b",
+          "70df1bb7b21b2d95d5140f1e22a7c25904a2bc3a278922ac8160a98514b3399f"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "dbad547163839f800045d6ec35a589a042d62f644c183bfdb5136cf81f9302e6",
+        "checkpoint_sha256": "34579e39e6a8e6a8ea40445060b17752d9f02150f7a612b4f9b89cf3a36834b0",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 106,
+    "method": "local_rl_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 242.24824337498285,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T140613_formal_training_106_local_rl_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "978ce24126baa47772ba1deadf41f4a1029ff492a0289ff3a9429bd42ad88d6c"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_106_local_rl_shield_resource_fair_weights.json",
+      "sha256": "81c7bc6c95305c03cbc2ffc469f4015ca40ac60ca943645213a36c3d7bfa9fad"
+    },
+    "initial_critic_sha256": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "0123a610bb2cb42a936604e5464e7d3386005ae880b8fee56e870df74ee75d0a",
+        "checkpoint_sha256": "16f6bc9782631b8be104eb482a9cb261a5dcf93248b74a093407f6773584cd89",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "fc393fcd2986f5d4deff62d1b79011e3b681c7d84ac84bb4714c0f92a137a039",
+        "checkpoint_sha256": "1098798e97d38dc86f5b4a93ad25e510be636f616b0e5d062e63a65d52c3dccc",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "d4df1ab5b54d3a52988f0b82e1e57ac6adafd57823404b4865589a90ad95f59d",
+        "checkpoint_sha256": "6235e241215b06d2b3ad6870ea7321398a62cd8b6287191d9e1fff243dcc06c9",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 106,
+    "method": "local_rl_no_algorithm_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 242.58283212489914,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T141017_formal_training_106_local_rl_no_algorithm_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "66a534c99574effa377c94819002a00ba31f2dcbe4e12f9ebb6b9180931c2844"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_106_local_rl_no_algorithm_shield_resource_fair_weights.json",
+      "sha256": "ac3964ae6cbc7999cce24214417e12d03feea70503c542f8294fa1edc871e830"
+    },
+    "initial_critic_sha256": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "1c86fe2c5041bc1c8b94aae6f2bf0fe375a9c83ce519ef9878a6640708fb97db",
+        "checkpoint_sha256": "2305971b212b304e1e821aac6ecb762d72df90038e2a8db4381955b44903ef82",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "07ecb1a07783d85a08ef5c9e7e59a11debb40ee3e1c2d122fb8e1ce2a733dd62",
+        "checkpoint_sha256": "4479a8a863888af7bb7ef33255f017304b671ad83d341d51d36cb1848098dcc4",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "f2d8e15c9a49eab5ee6a8bc33f94e14ce9ca4c556beff3b38f9f8d0f40067eb3",
+        "checkpoint_sha256": "7acec167b5422416888a0bd035f4c6d6072f72cbeef258d5a5ae8785be5cb7dd",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 106,
+    "method": "fmaqs_shield",
+    "selector": "resource_no_history",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.60469616600312,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T141421_formal_training_106_fmaqs_shield_resource_no_history_checkpoint_proof.json",
+      "sha256": "1a4e3cebe2b6ff7ebb6dbe8d28dc6b9860de721486545b6d33243a11d1874261"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_106_fmaqs_shield_resource_no_history_weights.json",
+      "sha256": "6ab2d9762ec9d5eb2b55acb12f5de00387ebefcf794b1df847505e9b034c7bb7"
+    },
+    "initial_critic_sha256": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+          "9b74e12d0936d0ece10ad97f0c61745edc7beb77eba391edd360094747749e60",
+          "507434cff68aaaff2ed96cbd00d9d8455fef8d3fc6caab05f8bc943e875131cf"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "9ef50b95896ee65d370b6f011d270df18a0127268948d1292c12df3b982dd65a",
+        "checkpoint_sha256": "c64cc26897c5499d0b6f15f5cbf1609060ca6208482ea31f77a000e73c6885bd",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+          "9b74e12d0936d0ece10ad97f0c61745edc7beb77eba391edd360094747749e60",
+          "507434cff68aaaff2ed96cbd00d9d8455fef8d3fc6caab05f8bc943e875131cf"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "b77118a73a2ddd3cad0f6a8c66d07cce6cc4bbce2c9d050bc1fb78caa107343f",
+        "checkpoint_sha256": "f2f45834bc1770d1406ac4c9c9160ce5b33d63f7cda0217dc4f300a2f576175e",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+          "9b74e12d0936d0ece10ad97f0c61745edc7beb77eba391edd360094747749e60",
+          "507434cff68aaaff2ed96cbd00d9d8455fef8d3fc6caab05f8bc943e875131cf"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "4ab4b6156abba3624936d1d000715606b9bebd0959c1f4d53de05ade88195afa",
+        "checkpoint_sha256": "85425c7daf92302fec39571a93985437494d7d8abe75472dcfa0a1f5cceff91b",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 106,
+    "method": "fmaqs_shield",
+    "selector": "uniform",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.30940691696014,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T141826_formal_training_106_fmaqs_shield_uniform_checkpoint_proof.json",
+      "sha256": "948d25a6ca21faa2f0ab2b7959dd8a9c4aaa753fef37a246dc668f3e15c2e591"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_106_fmaqs_shield_uniform_weights.json",
+      "sha256": "c78fbc84e69416eaf757d3d443ed68fc55f3bd7572db5cc393d8ba46abe24dc5"
+    },
+    "initial_critic_sha256": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+          "26f842669766e3740083b26ace33bea89f3425803f6292eb5da74ddf829eb9db",
+          "8ea3d1665cb3e1078ac809e7a1bf72d9cbfb9fffc9791f46c6b8aeb86cc84b9f"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "f750c547028397263ab77c30069a021c569f61b08c1c1b60248c23c53079562e",
+        "checkpoint_sha256": "8678f5b41f00a86244ffab5d35c4c322af377b72f48530cb9142402b8055048b",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+          "26f842669766e3740083b26ace33bea89f3425803f6292eb5da74ddf829eb9db",
+          "8ea3d1665cb3e1078ac809e7a1bf72d9cbfb9fffc9791f46c6b8aeb86cc84b9f"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "cf6f9baa7b2b1b41d2fed753bcb74a2342a62654a39af963ae81dec37f1c21b9",
+        "checkpoint_sha256": "de5f4ac164257ef504b15148ab4db4587b8d896d61772bb8a0964aed82361e0f",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+        "install_hashes": [
+          "40f209b91da5b38b31ef9b4532a3ab74c67d278f338ed054d5af4122a58cde35",
+          "26f842669766e3740083b26ace33bea89f3425803f6292eb5da74ddf829eb9db",
+          "8ea3d1665cb3e1078ac809e7a1bf72d9cbfb9fffc9791f46c6b8aeb86cc84b9f"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "dea97042b3b01a2b35887eef3dfd8e2571a2073d0dc66055bc17e7d6c7856afd",
+        "checkpoint_sha256": "e235f6d68f478195d5bbeab8a4e2e921f0cc596028122524af5834711d28d143",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 107,
+    "method": "fmaqs_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.45693866699003,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T142230_formal_training_107_fmaqs_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "7c54c9dd773a4a03474af6fa35cddda3cf5364531eebf63838cb5bac591b6c48"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_107_fmaqs_shield_resource_fair_weights.json",
+      "sha256": "b81418f8ffb1806e5261da2a9daf87291cdb99997550b5036e14e80e7996bc80"
+    },
+    "initial_critic_sha256": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+          "1067f0d6274ac1f27eae442e24c8002d26d069e388caf99039bd56271354ca09",
+          "e0e8135f17736df93139d0fe850d0acacce7ed2b1458061ff08eb4039c54ee87"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "2ca9ac246dec921488e51fb26edff101a3461259e5e94b2057d98da5cc7d8e15",
+        "checkpoint_sha256": "0f546d0b76febc772554f9555114d07f34a80aee2e242b62bbdbf02d357c9a34",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+          "1067f0d6274ac1f27eae442e24c8002d26d069e388caf99039bd56271354ca09",
+          "e0e8135f17736df93139d0fe850d0acacce7ed2b1458061ff08eb4039c54ee87"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "705effe9cf0abbe9af49ac898b27f56a8ec8ad286e3f99e3a5537f73480dbdc9",
+        "checkpoint_sha256": "1715d01066315c4127878f605a5b75c566baa022a2e0824ff1c0c3b3794c8d2d",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+          "1067f0d6274ac1f27eae442e24c8002d26d069e388caf99039bd56271354ca09",
+          "e0e8135f17736df93139d0fe850d0acacce7ed2b1458061ff08eb4039c54ee87"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "3dd1dfcd1cc13e8a81a5aa64522f7b4280c9a5ee86c899f25489371679985297",
+        "checkpoint_sha256": "331c492b797c5e37ad2ce424e6a128550f3f9cd3a0d1f3c4f3d923aaaa8c8bb7",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 107,
+    "method": "matched_fedavg_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.395716209081,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T142635_formal_training_107_matched_fedavg_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "b6f7fd78cd68f08350fc94dd63de567f60d3e4910161f75727479f54be1db145"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_107_matched_fedavg_shield_resource_fair_weights.json",
+      "sha256": "bd3aff103e2476066c6d043b1b95278f68524d81bc78ca2e754fa2b72ecb66fa"
+    },
+    "initial_critic_sha256": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+          "5588cbceb3b02a658f78c40c8781f7cbaaeabc70e21171bff10529e807d2bc4d",
+          "70cfa1c03d15d31c286bde6fb064a3443ff4ead946f354f17c4ec715efda51be"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "33a7eccea1d257e9a79974ca98975164825671c9bf869107636cd851b63c7553",
+        "checkpoint_sha256": "ad0efbd065c58b57424f022f14a0d3f4aa844695b531d2f277444e3ee52ac52f",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+          "5588cbceb3b02a658f78c40c8781f7cbaaeabc70e21171bff10529e807d2bc4d",
+          "70cfa1c03d15d31c286bde6fb064a3443ff4ead946f354f17c4ec715efda51be"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "492adcc634166759eb5745414e13b6c2de220d60f01994732428b0f999052d22",
+        "checkpoint_sha256": "f8e7013f5b669b40455b973655da952b4afcee5331acfe20bcd982f3d5f4ebcf",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+          "5588cbceb3b02a658f78c40c8781f7cbaaeabc70e21171bff10529e807d2bc4d",
+          "70cfa1c03d15d31c286bde6fb064a3443ff4ead946f354f17c4ec715efda51be"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "7996de52e16bc017e7adc176c608522112c473dc0e8f75801104ab41228146de",
+        "checkpoint_sha256": "db4d2b4eabd444f9ddf770925c8b3d8a6aad137952a74b2784794a804a2d9f01",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 107,
+    "method": "local_rl_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 242.49193512497004,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T143040_formal_training_107_local_rl_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "e1018bc572c56b6ce6090a3bb014af45d05ce9f3244bf0af6a9f2fbcf16136ed"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_107_local_rl_shield_resource_fair_weights.json",
+      "sha256": "d17be2b886c7e4649515f709908edf46ca7c57c48ed1bd183060f71902d0e38b"
+    },
+    "initial_critic_sha256": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "94ef0433838efcb9775c81ba929a8ffd867fdc5c7be463336a9dc1ab66111b9a",
+        "checkpoint_sha256": "17a249417af728abf863296d6d8e6c0cfe88cc4f2e9ec5a2a6221d4818f33dbf",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "eb828aaa8e62f51d4fa95d194fed4900ab349eb0aa3b44b58490485c24922b83",
+        "checkpoint_sha256": "c137ca449d4665f5a0789f06884fd30656238cf324bdd562b36e1243e5412f8e",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "ff5dd569e16fe8e05b6fea3a027724ded11ef017e2e699e8b6653d1e35ef0332",
+        "checkpoint_sha256": "5e8c6b2ec60801364799602af67f818211143df4355466d0181fe58dd9e4dabe",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 107,
+    "method": "local_rl_no_algorithm_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 242.5601611250313,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T143656_formal_training_107_local_rl_no_algorithm_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "9623f0555266f5ae79f7739dd5815dd361fa9b6e525ffcfa2527d7053ecdfb21"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_107_local_rl_no_algorithm_shield_resource_fair_weights.json",
+      "sha256": "4d97ad37245c653f3cb90ec6a8f20d6e93670ce95a367f20f8a0d82d49f5142a"
+    },
+    "initial_critic_sha256": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "8e7e09ef5e7e67f509e9081cebad72306b7539be102125df911df379bfadaa0f",
+        "checkpoint_sha256": "0c80159908973de3bca5e48d1f77f3d01dc7956d68252b93510697af9ba52695",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "d9109b761c767cd6ba07d0c6269c2ea781399c20b2bd745d2f8a8d91c5ef9d92",
+        "checkpoint_sha256": "9d36517413ee392bae4a6c5ace30f6f26fb73a98e9cf252dbfd74914696a9665",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "18337776521eaca57f086f9f6f25988727ed075a3cb0ff8088ffa9c0f4b41345",
+        "checkpoint_sha256": "b913b28064e08c97e89d84aa198398ddd6b97cbdf65052fcbf5ecc337b1f8a37",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 107,
+    "method": "fmaqs_shield",
+    "selector": "resource_no_history",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.55443324998487,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T144100_formal_training_107_fmaqs_shield_resource_no_history_checkpoint_proof.json",
+      "sha256": "8706ec257663c099c538b70b76a0d001222e5a732f12ae28f394025a66cbd575"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_107_fmaqs_shield_resource_no_history_weights.json",
+      "sha256": "97e7025e8ff3c8c810ae095c157bd74233274e02042074f1ecc27d0467899301"
+    },
+    "initial_critic_sha256": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+          "2480a22b3a2412436e26ce78ed5ba009ac258d4aa447767deffb246cf1409462",
+          "38f04f0cadb127c980dd7fa613fd085f3d93f49cbcc2ddf3c9bce8e8e1ba295b"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "001c3bc711c98aede8b18b1823a0c11a53cde9bea25185e138f492a7574dfeec",
+        "checkpoint_sha256": "5c3ed1e355f3f54cbc11c9f24fdcf6d7a980b272a133e92d7295d54d6fa27707",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+          "2480a22b3a2412436e26ce78ed5ba009ac258d4aa447767deffb246cf1409462",
+          "38f04f0cadb127c980dd7fa613fd085f3d93f49cbcc2ddf3c9bce8e8e1ba295b"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "2babff963102fc08686058f8547d207c1863270fbd67e4ae05dbf7349d4ca74e",
+        "checkpoint_sha256": "00a6c255f16a01bacf3aed0b9fd7950a84fbdd17fe75cf826b8fcaacd6490569",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+          "2480a22b3a2412436e26ce78ed5ba009ac258d4aa447767deffb246cf1409462",
+          "38f04f0cadb127c980dd7fa613fd085f3d93f49cbcc2ddf3c9bce8e8e1ba295b"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "04b9c7107719a685426796055432fe6aeb86c021ff00e28c68eb046d49b8071a",
+        "checkpoint_sha256": "41b78d2b41e946652f836b771048a3e009860ee275b499cae975c953c527484d",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 107,
+    "method": "fmaqs_shield",
+    "selector": "uniform",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.59071354102343,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T144505_formal_training_107_fmaqs_shield_uniform_checkpoint_proof.json",
+      "sha256": "f029a45b2c851b07b53b4ee9516b5f9e550a53d4355fce6b5855b095b9031334"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_107_fmaqs_shield_uniform_weights.json",
+      "sha256": "52759690a0e1cbe88697f74a78eae75d4a0b15006f3a2a46ff94bcd7d49883bd"
+    },
+    "initial_critic_sha256": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+          "6081b2126b44c83c18a56a5799c2ab91163cfb8ec153d66aed75d2df8496c2ef",
+          "0584f308a1ea04de08e0fc55d6a9de22129fafee7f716025dec2749be9a7d222"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "72dc331209fd979161d8e5e297418a7880d42adc1298eeb0f1af854fcedd1096",
+        "checkpoint_sha256": "e59a1499a347674939fcd1972edb21b7b444741cb114a0ef02641d10c3b07040",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+          "6081b2126b44c83c18a56a5799c2ab91163cfb8ec153d66aed75d2df8496c2ef",
+          "0584f308a1ea04de08e0fc55d6a9de22129fafee7f716025dec2749be9a7d222"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "547f5b4a721067adbd9da582c1a1ff76eed33855bee807ccf859a723dd8d4aca",
+        "checkpoint_sha256": "78e574e08542a101534c0fa731f595f44b22b2299ba15691b04ae5af46880539",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+        "install_hashes": [
+          "8128b5e6014232518b30182e724572609f7db1de5082ddd987c771edd6d98122",
+          "6081b2126b44c83c18a56a5799c2ab91163cfb8ec153d66aed75d2df8496c2ef",
+          "0584f308a1ea04de08e0fc55d6a9de22129fafee7f716025dec2749be9a7d222"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "d8d74566f6629ae1cd26692f920a2c206e553764810f22ead1745114b48eca16",
+        "checkpoint_sha256": "1190d44d4ad289517cd41d51586b6520f3c4fcf1cec7c9c44060a8a0bdf43cfd",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 108,
+    "method": "fmaqs_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.30812274990603,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T144911_formal_training_108_fmaqs_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "ca4aa456f5097045c5d75af8aeb37f96cea038c97082c4b3c0ba5425bb040899"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_108_fmaqs_shield_resource_fair_weights.json",
+      "sha256": "f8d85b76b9339aa21a48d360424d55bb95bf6ea49e58829efb1b3217fdea3a25"
+    },
+    "initial_critic_sha256": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+          "a8947a234a16e57c6cb02e6b4b19a98b1b5ccb5c61579dcfaae75ce291efaf8c",
+          "fde0bab5bc54a73b56c26ffcf6e0447bcbab716a30a8d00877e64a2d6dfecfd0"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "41b267d4e290d2272079146454f1655558d7cfb15904b4f5f71e756e3ad770cf",
+        "checkpoint_sha256": "9ae5a93e83a89b4c88e4df0449a938d1991c207e7c4b3751b8f9775145d490a9",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+          "a8947a234a16e57c6cb02e6b4b19a98b1b5ccb5c61579dcfaae75ce291efaf8c",
+          "fde0bab5bc54a73b56c26ffcf6e0447bcbab716a30a8d00877e64a2d6dfecfd0"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "c5118e8630d3ddd7bd59b55c0ff0f399bfd1641e45b3370053440a231d076707",
+        "checkpoint_sha256": "f70548497a069f06eb8de9639ab7a0eb2e5d612ba248f952edec6ec85521cc69",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+          "a8947a234a16e57c6cb02e6b4b19a98b1b5ccb5c61579dcfaae75ce291efaf8c",
+          "fde0bab5bc54a73b56c26ffcf6e0447bcbab716a30a8d00877e64a2d6dfecfd0"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "6672168c549f6de7abeb0cea61717b319cf92c881cbfe326ce176e81225b578e",
+        "checkpoint_sha256": "aa3bb4451cb7a0698d0c791a1667a207292ca8eaa717f9308cb458613c0d6c06",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 108,
+    "method": "matched_fedavg_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.47985562495887,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T145316_formal_training_108_matched_fedavg_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "98e0d5fef4d0cae2d85bc0d0f49cb733bfa2c0b4d87dd620f808cdfc10ea2b6e"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_108_matched_fedavg_shield_resource_fair_weights.json",
+      "sha256": "fc7df69628759687bf4390b67a7f2c56d148445d5f1cf794a3b1f53a2e834c93"
+    },
+    "initial_critic_sha256": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+          "ff885beedcd76c0bfdee3f932b35b2bf0ee11940253b38622d554a195f96e027",
+          "b9d3e1fe98534fd30a09aed587c402fa63a07b81589339861f8abb3698227df2"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "595bd3e1768dd8f7004db6d05907fa66a5bca9b38fc7a292b6c487435d63a243",
+        "checkpoint_sha256": "a6b8705dfab24b285f27c5995a40c0f8a60486c3c375fcb8e447cca570310a64",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+          "ff885beedcd76c0bfdee3f932b35b2bf0ee11940253b38622d554a195f96e027",
+          "b9d3e1fe98534fd30a09aed587c402fa63a07b81589339861f8abb3698227df2"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "7ded2e05fc1637803cca45af61110f10e3de7494c618856d418ac0e984b55731",
+        "checkpoint_sha256": "ffefecd4a924609334ec2201f66f0f73bce95715820ff44dccb98587d2758c3e",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+          "ff885beedcd76c0bfdee3f932b35b2bf0ee11940253b38622d554a195f96e027",
+          "b9d3e1fe98534fd30a09aed587c402fa63a07b81589339861f8abb3698227df2"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "eb0766fbfdc773b5744de1a5d14fae0bdc36793ce0d8c134dbb41b64abe7177a",
+        "checkpoint_sha256": "e0297c0c6ab2189380cbdbbbea12d1581fd560d5e9475ae2569a24a0142f9c89",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 108,
+    "method": "local_rl_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.24189433304127,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T145721_formal_training_108_local_rl_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "19f6ee206ea97c691a3118774c5f678b446caf59f9067faa3142dcdfda9053e7"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_108_local_rl_shield_resource_fair_weights.json",
+      "sha256": "1c2a696db7ad03cfe3dc9b36fc458024607651cd3d89ed5e895b6b5b7e882c33"
+    },
+    "initial_critic_sha256": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "d4f0c0609de8b1d92a682ff869f22e8728faf73a26952d68309074dc5bd0650e",
+        "checkpoint_sha256": "094d4a4d8831a47fef525d367dcc6c5833013e05057c28ca10aec32509ae2795",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "8742b42a8e7789dcd22f9ce2f9c6a2c52996d5cf24f6636e9b7b3c2630f47918",
+        "checkpoint_sha256": "6623eb48e92d8a861d4503b0408b74c155264cc7896ef6e896dddde64676dd18",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "bfdbdf4c22a63bd039403a25092da79be327c32050679c519724ea8ac286c5d0",
+        "checkpoint_sha256": "185307303a20d5ad63b944556c09bdf552c3e90a485b9250ec00e3578508ce54",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 108,
+    "method": "local_rl_no_algorithm_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.146565125091,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T163232_formal_training_108_local_rl_no_algorithm_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "69189e71732a9f2870305f9cb810a5e2a5b79771b59fd43c26b9c629a7d1ac3f"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_108_local_rl_no_algorithm_shield_resource_fair_weights.json",
+      "sha256": "ecface22d6c3af38d5dac967b99241f06d47a51af4c484f0718cc8d5a7e6740b"
+    },
+    "initial_critic_sha256": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "1e908fdf892bc738ff98e4b400360d7db84b606ef84b8590b94ae8621770331f",
+        "checkpoint_sha256": "4fb54a0c2c53f4183276028a793ef098f8bde6f38d502da6891bc0bdd94db51f",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "24b9c6600d72c17e7a4d4f953b1add91acbab86a9e9a38af64e96846e1d9c59f",
+        "checkpoint_sha256": "8875cfdf236379a1733a337925f2e6f748f746bfb0c0aaf6caa780540c32306a",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "176e2507ee7baf78c879bdc230f2fcf666a8c63201c0d691fac18b4a492c87ed",
+        "checkpoint_sha256": "9861782444b1b416ebdc3cc1e37ab79ed776abbdbd5c6c3a9f10f14115308089",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 108,
+    "method": "fmaqs_shield",
+    "selector": "resource_no_history",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.4946530420566,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T163638_formal_training_108_fmaqs_shield_resource_no_history_checkpoint_proof.json",
+      "sha256": "7969968606265de62e2150df197bb10752c9084863a2958e890875e2a5407671"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_108_fmaqs_shield_resource_no_history_weights.json",
+      "sha256": "693549206919d0546f586d4eff244565e377b007e7304dc612e2b630089fc19f"
+    },
+    "initial_critic_sha256": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+          "42432eef4c678dffbb2c20baf2966b7d473fc0b721be442cbca535f351a13596",
+          "28a5b4010d11c75d2507a63cf989a1cf39efde18b88fcf8f3f388c810b4e3700"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "618845cafeac0f2986c1dce5c2073c75c9796b2e818b629816ea95522ba9da45",
+        "checkpoint_sha256": "c580b12e4132c7bd4537237cb3548d67b0325fbc251a348c78a4d12ae7e3d1b8",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+          "42432eef4c678dffbb2c20baf2966b7d473fc0b721be442cbca535f351a13596",
+          "28a5b4010d11c75d2507a63cf989a1cf39efde18b88fcf8f3f388c810b4e3700"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "ad0a5abb1d557c0422efa4e5d64915c7bec2929af62a8f3528d1a1b1680caeb8",
+        "checkpoint_sha256": "7f919b6e564fcbf7c28ef48da0838f74eee335cd16311822f54d1b6f55418c17",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+          "42432eef4c678dffbb2c20baf2966b7d473fc0b721be442cbca535f351a13596",
+          "28a5b4010d11c75d2507a63cf989a1cf39efde18b88fcf8f3f388c810b4e3700"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "8fb3cd1dce9293a8e45fbfc448d65f18dfc259d60585de13ff4fff62acf71b78",
+        "checkpoint_sha256": "8bdd4caf9c31c9851a21fea9da5f1870573491a1333bb81222e72f52173bb03c",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 108,
+    "method": "fmaqs_shield",
+    "selector": "uniform",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.56437816598918,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T164043_formal_training_108_fmaqs_shield_uniform_checkpoint_proof.json",
+      "sha256": "1c072f5049b927e7f9c0a3f4ccfea5c61bde1b41b4a431a42f0a434ddb1f145c"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_108_fmaqs_shield_uniform_weights.json",
+      "sha256": "0541d2402e057ea5b6857c2d8d7ad6439cb200633a18b44cc5114c647eb37177"
+    },
+    "initial_critic_sha256": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+          "80f51ed912298fd977863b7a0c24fb8906ac6a5e7c7bff556e4cf1d6625d74e1",
+          "6474f210c6dd07926fba16d80bfb9f0cb0695864e48a06bd17f59026d01eb2aa"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "96c5c61f71a7961fc95f8057bdf398b1cab294ce91b7f4ea1161f0c94904c306",
+        "checkpoint_sha256": "68b9742ba47f5b6cbd93ead1c5e1daca07a4ca0c80e9c6a193857fa24a1a2de3",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+          "80f51ed912298fd977863b7a0c24fb8906ac6a5e7c7bff556e4cf1d6625d74e1",
+          "6474f210c6dd07926fba16d80bfb9f0cb0695864e48a06bd17f59026d01eb2aa"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "27dd756a1eb81f609a193771d48015356b3bdfa2d533b4d1aa2d14bf5de05f65",
+        "checkpoint_sha256": "210d3874419d5c5cb0f60143f1a4d9973b2734f44ecc823bd2de8f3e746475b3",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+        "install_hashes": [
+          "2c5f25207c0484165a760534e6b79272dfb27ac1c4f4fd61515d68adf0e628b3",
+          "80f51ed912298fd977863b7a0c24fb8906ac6a5e7c7bff556e4cf1d6625d74e1",
+          "6474f210c6dd07926fba16d80bfb9f0cb0695864e48a06bd17f59026d01eb2aa"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "d84310d16b270a8fe26a902e32c51224ea8aad8fd7f765a5f3a89dd028ef4aa1",
+        "checkpoint_sha256": "c4f488404e5683fbc3172301b3787b18ed2156b1ca4416fff59c98d508e3980a",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 109,
+    "method": "fmaqs_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.31798608310055,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T164448_formal_training_109_fmaqs_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "5137bae054116faa268f274655b986eecffe20c987ebe4a65421751ae0f1e45c"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_109_fmaqs_shield_resource_fair_weights.json",
+      "sha256": "b25ab7ee79cbe150519fb4cba577f618c15884d7d3b0748396c4f25734520c48"
+    },
+    "initial_critic_sha256": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+          "aca16629bed2cf2cbf26beb706b9cd4a777e309575aa32b4e2bef057e6d58fdb",
+          "0fa9e711e54b2a07bc2fb5901699e02ce77f9e3b372570906fba1f7fc4e37ab7"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "fca16468e42ebe1066e8a9dd8c2601bd0b6a5ed60a2f4e75596b941a44624218",
+        "checkpoint_sha256": "bcce0f8cf9621ebfc212fb28c76738bd3086386702987bcaee4f7378a6ec4e26",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+          "aca16629bed2cf2cbf26beb706b9cd4a777e309575aa32b4e2bef057e6d58fdb",
+          "0fa9e711e54b2a07bc2fb5901699e02ce77f9e3b372570906fba1f7fc4e37ab7"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "941c58fe42ec97aff631a50f5b9ace8efcc4f5213212e379077db130d730b76d",
+        "checkpoint_sha256": "606d4b90d8c100b1a8213cdde9b16d1160c8c708dcc5da15755b7e851db754dc",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+          "aca16629bed2cf2cbf26beb706b9cd4a777e309575aa32b4e2bef057e6d58fdb",
+          "0fa9e711e54b2a07bc2fb5901699e02ce77f9e3b372570906fba1f7fc4e37ab7"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "d927a7c794d65294c2f4a7bc90d6254bbbd29d2ea376cf884d5369771d970e21",
+        "checkpoint_sha256": "021152706f9111da70cfff6af43efcb4f1ad608e60513d2f31e71c3c5ec8129d",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 109,
+    "method": "matched_fedavg_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.18754358310252,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T164852_formal_training_109_matched_fedavg_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "0ec62796df04c9e56fa026969dbb87a73c732c2bacc8643041ae6d27e4009589"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_109_matched_fedavg_shield_resource_fair_weights.json",
+      "sha256": "59cd9d8902faddf7b3be927d9680409c3c550204713ff0d0c4058b268d61b5a9"
+    },
+    "initial_critic_sha256": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+          "3aa98fca590ec3757d7e53ba1cfe78888e6558412ce24dce0394943f0c32502a",
+          "0c3e58d6af60c2f0f33ab17d9236f42356f604f20a39e1171b08718ffa0de04b"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "e9cf5148900b970fa4817ac37532e560c5cc197125066b879d7a74fd71f37e58",
+        "checkpoint_sha256": "396b7fd660c8bca09f7d501fc3632d0e80f45a8a33110cefbd1d53664cc1cd8f",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+          "3aa98fca590ec3757d7e53ba1cfe78888e6558412ce24dce0394943f0c32502a",
+          "0c3e58d6af60c2f0f33ab17d9236f42356f604f20a39e1171b08718ffa0de04b"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "389eba2401f7026e7b697c4f196fda0eba0be7d0e7c8d5677098cb10e709a77b",
+        "checkpoint_sha256": "24bddae22839396f8697e1a94c3ca5e19077ab17c7a7051a84764f7b10b8c1ae",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+          "3aa98fca590ec3757d7e53ba1cfe78888e6558412ce24dce0394943f0c32502a",
+          "0c3e58d6af60c2f0f33ab17d9236f42356f604f20a39e1171b08718ffa0de04b"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "5758f22be8458ff35e721a1c24663c307ec2feed81cf48c2603485148b1f20e6",
+        "checkpoint_sha256": "def0cb450beb0e6fdadb882e85074ac8610c9af9dbec038128170371b6555b1e",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 109,
+    "method": "local_rl_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 242.3474052499514,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T165829_formal_training_109_local_rl_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "1301b23f089defb4cf290e596f66212ecf3adb0b72d80312b4a43ce6f7d34588"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_109_local_rl_shield_resource_fair_weights.json",
+      "sha256": "2dbbe6ed81ad930b32f5cd50ae71b6bfeb36fb36a5d5851ff489d28efcc3fe06"
+    },
+    "initial_critic_sha256": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "6e01891666a2ed54249bb145d3f755c71373b0aaa894abe40b3498e8231b157d",
+        "checkpoint_sha256": "c209b5abd655221ddbe141bc87823c71aa1949b341dd6b88b7b8146393fa8fb3",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "82d807918a4ed002f2ffd322338bdf0284ec61980c96d1c6311d5d9ef011f5bd",
+        "checkpoint_sha256": "4c9063026ff7d1b55a74c9c0cff49c78f9727f378b64b9c9267e7165701806f7",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "34d860227a84f12c67692e2b089ee7656155e0cceda52f7885072c48e7349ff5",
+        "checkpoint_sha256": "e3dfa2f537d1c79cf974137e2e8b83ebfdc9814d26bc3316d2e749b704066d17",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 109,
+    "method": "local_rl_no_algorithm_shield",
+    "selector": "resource_fair",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 242.21003199997358,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T170232_formal_training_109_local_rl_no_algorithm_shield_resource_fair_checkpoint_proof.json",
+      "sha256": "9084949229ea3df35d638371cb7793ea3c828eebdcc6060bf905227ec3973024"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_109_local_rl_no_algorithm_shield_resource_fair_weights.json",
+      "sha256": "1be82e9064ec3bc44956ca58debdf74974ffa311a280de13f96f89b13eca78db"
+    },
+    "initial_critic_sha256": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "aba68970b6e20eae31780d77249ebebb7c1014db9120caaf1a02b1d73cfe1147",
+        "checkpoint_sha256": "7a309fffb05e2304a6e9326afd517e556c352f48d6f2f26f7f2ba2a753c7d107",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "414ce62c2b65ada53a23d942553fbaeeb7cb178791e6270f946a4a49ecdeaf19",
+        "checkpoint_sha256": "ba031b912d9678dfe81ef40a29283e584f5224f4d6210da05794137cf53b1afe",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b"
+        ],
+        "last_install_version": 0,
+        "final_online_sha256": "91d32ccc447988cc2685fd4c2a3e8660a8e52c0260085b24dba44b0eece15f78",
+        "checkpoint_sha256": "df027e74e51c88ef001a87f0837cb8e55f61a41ef889a7a6ba5f52672d5771eb",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 109,
+    "method": "fmaqs_shield",
+    "selector": "resource_no_history",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.76441291696392,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T170636_formal_training_109_fmaqs_shield_resource_no_history_checkpoint_proof.json",
+      "sha256": "acea2686b2466903fd468eb9961db7fd4662f8eea233a14894538e04072ecd15"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_109_fmaqs_shield_resource_no_history_weights.json",
+      "sha256": "1e395913161b0e4597053e92e49849608e758f313408d50971d1b19d5dcf69d4"
+    },
+    "initial_critic_sha256": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+          "21be3864fa2a443043ffc403152240a2564169ce3b892206f1541996cbfbda31",
+          "7bddfccfa44dfc4836e8204f07c61d05e61846044a7cb323cb83e8a4bd2bd860"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "74f41d0be502bcb392598ac430f5ff2cc587e16331668c40485babb2e8a05bf2",
+        "checkpoint_sha256": "3ad15f940328b80dad922466b01d7509b78bf30be66ecb61ec7e526c82319160",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+          "21be3864fa2a443043ffc403152240a2564169ce3b892206f1541996cbfbda31",
+          "7bddfccfa44dfc4836e8204f07c61d05e61846044a7cb323cb83e8a4bd2bd860"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "ef6c35395d367d08bd39a807ccc527f366610e2de183f27450e9f7181ec7d47c",
+        "checkpoint_sha256": "3cabff4211cffe2e9ceae6ac9a6a115487d25fa43051792618c47f19b3bd46fa",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+          "21be3864fa2a443043ffc403152240a2564169ce3b892206f1541996cbfbda31",
+          "7bddfccfa44dfc4836e8204f07c61d05e61846044a7cb323cb83e8a4bd2bd860"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "f3fea3898384eedd3fd66fcfb54a18c3f2de39874ef8178a5df800f7901ac06b",
+        "checkpoint_sha256": "550cb6b74692c3f27416a9edb98042b62a3c499dc6adbb4d3aebdb84c256f99c",
+        "final_matches_last_install": false
+      }
+    ]
+  },
+  {
+    "seed": 109,
+    "method": "fmaqs_shield",
+    "selector": "uniform",
+    "status": "PASS_REGISTERED_TRAINING_CHECKPOINT",
+    "duration_s": 243.81091312505305,
+    "proof": {
+      "local_project_relative_path": "evidence/20261204T171040_formal_training_109_fmaqs_shield_uniform_checkpoint_proof.json",
+      "sha256": "ffc656d38467bba2cfe255fe4b77d861b8d09b33fdd128480cb5c6e93d53a5ce"
+    },
+    "weight_reference": {
+      "local_project_relative_path": "evidence/formal_109_fmaqs_shield_uniform_weights.json",
+      "sha256": "13fc6b144a756f76144d1f6d26b5f2544e3351da5be9797aa074e4a73270e1fd"
+    },
+    "initial_critic_sha256": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+    "input_inventory_sha256": "2daad4c26a6d713f90f74fe2b19d8e0b240219edeba7b24d1e1f2061b2428e9e",
+    "clients": [
+      {
+        "board": "pi4b",
+        "input_sha256": "0fb5171133805f5b0c8149899be5c7298e6e19e3240a3f110d36d080bd504df2",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+          "8dc1258723784c372d47294808d95c253cbe1ce29b5007e1bceff4aa5a7b3188",
+          "7dfbaffbf2e45985743ba9eea52ebc3ed05c1161a6d16f706c0e273cb3b18d55"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "9c95231dfa90f8d79fad53afbe8afb54bbc8745c4fd5c4a8a8d325237aa7caaa",
+        "checkpoint_sha256": "05c282c65c16f451e3b50448c55932903eb55dee8ecca91bba89ed7277efc203",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi4b8g",
+        "input_sha256": "60b958e28bf20cf952e59daf550c620a1598ab2d8e56ae1f0f89d7dbca0edd9d",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+          "8dc1258723784c372d47294808d95c253cbe1ce29b5007e1bceff4aa5a7b3188",
+          "7dfbaffbf2e45985743ba9eea52ebc3ed05c1161a6d16f706c0e273cb3b18d55"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "2075acfb5b3b43964805974364ad0f9293564cdf1f209428b4a37834286a09a9",
+        "checkpoint_sha256": "88bc6a08de2c1146cfbda72bc423c374ed82429bc984607a6d66e40139e5aeaf",
+        "final_matches_last_install": false
+      },
+      {
+        "board": "pi5",
+        "input_sha256": "b1ab1da80518e6c5a261b8860542f66776ffdd4b827eaf1d1d68034da11a5a75",
+        "initial_target_sha256_from_install": "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+        "install_hashes": [
+          "ee7e43d57e5dd1ffe3776d46bdaf2c61b974c64408b045db5c49d17d210de51b",
+          "8dc1258723784c372d47294808d95c253cbe1ce29b5007e1bceff4aa5a7b3188",
+          "7dfbaffbf2e45985743ba9eea52ebc3ed05c1161a6d16f706c0e273cb3b18d55"
+        ],
+        "last_install_version": 2,
+        "final_online_sha256": "23f78f24f38ce748e1057a541ab36b1cc71613ce5132add4ff53d5ebd7751033",
+        "checkpoint_sha256": "dab20e048a9b1262b9f75a2a7e889ea63ab9f05a15d699eb5f365f63303f4233",
+        "final_matches_last_install": false
+      }
+    ]
+  }
+]

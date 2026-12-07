@@ -1,0 +1,71 @@
+{
+  "status": "FROZEN_COMPACT_PRE_SCORE_PROTOCOL",
+  "frozen_melbourne": "2026-12-04T12:28:57.788192+11:00",
+  "holdout_predictions_at_freeze": 0,
+  "core_methods": [
+    "fixed_low_cost",
+    "fixed_high_quality",
+    "rule_shield",
+    "local_rl_no_algorithm_shield",
+    "local_rl_shield",
+    "matched_fedavg_shield",
+    "fmaqs_shield"
+  ],
+  "training_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "meter_positions": [
+    "pi4b",
+    "pi4b8g",
+    "pi5"
+  ],
+  "registered_physical_trials_per_position": 189,
+  "registered_physical_trials": 567,
+  "cases": [
+    "benign",
+    "merlin",
+    "mirai-infection"
+  ],
+  "unit_of_external_scope": "named acquisition; three approved acquisitions, one is normal; views are nested",
+  "physical_layout": {
+    "normal_scored_windows": 33,
+    "mixed_warmup_windows": 12,
+    "mixed_scored_windows": 72,
+    "physical_operating_ranges_c": {
+      "pi4b": [
+        31,
+        45
+      ],
+      "pi4b8g": [
+        34,
+        47
+      ],
+      "pi5": [
+        44,
+        52
+      ]
+    },
+    "health_stop_c": 70
+  },
+  "analysis": {
+    "measured_primary": "J of whole-board DC input for complete replay including warm-up; one metered board",
+    "simulation_primary": "case-specific F1 for mixed cases and FPR for the single normal case",
+    "pairing": "actual same-seed intersection within board and acquisition; no replacements/filling",
+    "inference": "paired 95% t interval, two-sided exact sign flip, Holm over six contrasts per board/acquisition/endpoint"
+  },
+  "model_scope": {
+    "fixed_detectors": 4,
+    "detector_prefix_features": 30,
+    "critic_state_dimensions": 39,
+    "labels_delayed_windows": 2,
+    "evaluation_optimizer_updates": 0
+  }
+}

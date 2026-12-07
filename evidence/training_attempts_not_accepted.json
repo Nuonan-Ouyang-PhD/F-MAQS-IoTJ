@@ -1,0 +1,38 @@
+[
+  {
+    "run": "20261204T121353_formal_training_102_local_rl_no_algorithm_shield_resource_fair",
+    "recorded_failure_events": 1,
+    "console_sha256": "91257fde19b778821f3a4b313201ea79dcd58c59b511db5f771a3138d9f54546",
+    "verified_mirror_inventory_file_count": 24
+  },
+  {
+    "run": "20261204T122943_formal_training_102_fmaqs_shield_resource_no_history",
+    "recorded_failure_events": 1,
+    "console_sha256": "fceaefd8c34f4706748f5b8aa37dbc80763f8b3967569d546eb5c677fd43e312",
+    "verified_mirror_inventory_file_count": 24
+  },
+  {
+    "run": "20261204T132858_formal_training_104_fmaqs_shield_uniform",
+    "recorded_failure_events": 1,
+    "console_sha256": "596ec06e55fb019827ba6bdfb7df7001b567cb5f7b482b8d7578178120fed963",
+    "verified_mirror_inventory_file_count": 24
+  },
+  {
+    "run": "20261204T143443_formal_training_107_local_rl_no_algorithm_shield_resource_fair",
+    "recorded_failure_events": 1,
+    "console_sha256": "2d1de4e64abc0f0c26cfd902f1ae98f1d8af40e108c8e04f5763af088f0cc4fc",
+    "verified_mirror_inventory_file_count": 24
+  },
+  {
+    "run": "20261204T150126_formal_training_108_local_rl_no_algorithm_shield_resource_fair",
+    "recorded_failure_events": 1,
+    "console_sha256": "17bc621caebc57a6bd6c0ca8925be0b753228e7291b426e52c226152be8b5cfe",
+    "verified_mirror_inventory_file_count": 1
+  },
+  {
+    "run": "20261204T165256_formal_training_109_local_rl_shield_resource_fair",
+    "recorded_failure_events": 1,
+    "console_sha256": "9f5834ebb2ea6f668a572555be23421ad4320c30eb6991927b238acb62c6e0bf",
+    "verified_mirror_inventory_file_count": 33
+  }
+]

@@ -1,0 +1,3386 @@
+[
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38604191572042945,
+        "temperature": 0.36998,
+        "link_cost": 0.39305999875068665
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.955970695970696,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.37796369715836686,
+        "temperature": 0.37485,
+        "link_cost": 0.34190667793154716
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3826071018714602,
+        "temperature": 0.4685,
+        "link_cost": 0.48177664168179035
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "1aa999fc358e9619c6b1c5c0658e9e1be219eafbff24f221847d0ea63b317823",
+    "group": "101::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7720985874823747,
+        "temperature": 0.37485,
+        "link_cost": 0.33402835950255394
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9769590643274852,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7565672952170566,
+        "temperature": 0.37972,
+        "link_cost": 0.3933800011873245
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5684210526315789,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7649252755986058,
+        "temperature": 0.485,
+        "link_cost": 0.4739149985834956
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "d21774acae783a722ca09e5b7eec28a1ee70499c5edf05ced3e0963afb38edbf",
+    "group": "101::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38604191572042945,
+        "temperature": 0.37485,
+        "link_cost": 0.31795167829841375
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.955970695970696,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.37796369715836686,
+        "temperature": 0.36998,
+        "link_cost": 0.3187316795811057
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3826071018714602,
+        "temperature": 0.4575,
+        "link_cost": 0.5791716417297721
+      }
+    },
+    "application_uplink": 14145,
+    "aggregate_sha256": "1bccfcda4cd3361123b768d3b0a8adc4beb69accc015a971087029a745013c9a",
+    "group": "101::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi4b"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi4b"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7720985874823747,
+        "temperature": 0.37485,
+        "link_cost": 0.2960783615708351
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9769590643274852,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7565672952170566,
+        "temperature": 0.37972,
+        "link_cost": 0.31656667590141296
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5684210526315789,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7649252755986058,
+        "temperature": 0.4575,
+        "link_cost": 0.4839499993249774
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "b45d86780d28d9e96643ce5d7b18aebe67b36d47599f474028d8ecaad28e4c9f",
+    "group": "101::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38604191572042945,
+        "temperature": 0.37485,
+        "link_cost": 0.40399336256086826
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.955970695970696,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.37796369715836686,
+        "temperature": 0.37485,
+        "link_cost": 0.31391668133437634
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3826071018714602,
+        "temperature": 0.4685,
+        "link_cost": 0.4857699992135167
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "55e019feca5460bf217092565c87ea6a1a0178956cf7a216bb103c5c478f7adb",
+    "group": "101::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7720985874823747,
+        "temperature": 0.38946,
+        "link_cost": 0.41280000004917383
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9769590643274852,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7565672952170566,
+        "temperature": 0.39433,
+        "link_cost": 0.3186050010845065
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5684210526315789,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7649252755986058,
+        "temperature": 0.474,
+        "link_cost": 0.47658999916166067
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "31c0e33f22d163197889a5d646f826696e1dd6a7abd56426d35f14e55ad0cbea",
+    "group": "101::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38604191572042945,
+        "temperature": 0.37485,
+        "link_cost": 0.4183766385540366
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.955970695970696,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.37796369715836686,
+        "temperature": 0.38459000000000004,
+        "link_cost": 0.30873000156134367
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3826071018714602,
+        "temperature": 0.485,
+        "link_cost": 0.6054516416043043
+      }
+    },
+    "application_uplink": 14145,
+    "aggregate_sha256": "b4ee71a3dc2d7dd6920c97fddad44f52da3ae7eb8770f162fe8384e6e8706459",
+    "group": "101::fmaqs_shield::uniform",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi4b"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi4b"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7720985874823747,
+        "temperature": 0.37972,
+        "link_cost": 0.3059416823089123
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9769590643274852,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7565672952170566,
+        "temperature": 0.38459000000000004,
+        "link_cost": 0.31783831771463156
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5684210526315789,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7649252755986058,
+        "temperature": 0.474,
+        "link_cost": 0.3196933213621378
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "f06da95e6a2eb541b719433e96c42eafd3936796ccb8827425749319539d7e80",
+    "group": "101::fmaqs_shield::uniform",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3861654800920269,
+        "temperature": 0.37972,
+        "link_cost": 0.4808683227747679
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9785087719298246,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.379332413528747,
+        "temperature": 0.36998,
+        "link_cost": 0.30691999942064285
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.7684210526315789,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38315045895963895,
+        "temperature": 0.474,
+        "link_cost": 0.4822500003501773
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "341d73cb477dd527f84e0fe7bd2458692d2ff8a546574108ca086c50c89f7768",
+    "group": "102::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7722305075861943,
+        "temperature": 0.38459000000000004,
+        "link_cost": 0.31764999963343143
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9647058823529411,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7586622056215451,
+        "temperature": 0.38946,
+        "link_cost": 0.3213883563876152
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.7569377990430622,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7661279896427434,
+        "temperature": 0.4685,
+        "link_cost": 0.4812366794794798
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "fa6a80cc94f29952ac141055fce3c8fe23ad7c32213bfe57c58d5ceb9b4da3df",
+    "group": "102::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3861654800920269,
+        "temperature": 0.37972,
+        "link_cost": 0.3896266361698508
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9785087719298246,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.379332413528747,
+        "temperature": 0.38946,
+        "link_cost": 0.48950832337141037
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.7684210526315789,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38315045895963895,
+        "temperature": 0.4685,
+        "link_cost": 0.4753283178433776
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "5695ea608f1c5507e81e3a714663dd93f98fc3149e3e0ef2aa3f625e73b63e00",
+    "group": "102::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7722305075861943,
+        "temperature": 0.38459000000000004,
+        "link_cost": 0.3175950003787875
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9647058823529411,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7586622056215451,
+        "temperature": 0.38459000000000004,
+        "link_cost": 0.310758319683373
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.7569377990430622,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7661279896427434,
+        "temperature": 0.47950000000000004,
+        "link_cost": 0.3222883166745305
+      }
+    },
+    "application_uplink": 14145,
+    "aggregate_sha256": "fd6a12b4bcd2cadc60fcc1b8df96036341ad8b80776e98b22d4ac0af1016c124",
+    "group": "102::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3861654800920269,
+        "temperature": 0.37485,
+        "link_cost": 0.5510366801172495
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9785087719298246,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.379332413528747,
+        "temperature": 0.38459000000000004,
+        "link_cost": 0.39387331809848547
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.7684210526315789,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38315045895963895,
+        "temperature": 0.485,
+        "link_cost": 0.5599016835913062
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "ace30499dfa40a1543e88aa95399b875c07de0bdee68e8da2134f5133011ec83",
+    "group": "102::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7722305075861943,
+        "temperature": 0.37972,
+        "link_cost": 0.2947233198210597
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9647058823529411,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7586622056215451,
+        "temperature": 0.38946,
+        "link_cost": 0.3993250010535121
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.7569377990430622,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7661279896427434,
+        "temperature": 0.485,
+        "link_cost": 0.4879250004887581
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "fd9385330dad7f9d0b277749a776473de8b4a7275e63290bc1e55719b35af33f",
+    "group": "102::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3861654800920269,
+        "temperature": 0.37972,
+        "link_cost": 0.5393149983137846
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9785087719298246,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.379332413528747,
+        "temperature": 0.39433,
+        "link_cost": 0.5371916387230158
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.7684210526315789,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38315045895963895,
+        "temperature": 0.4575,
+        "link_cost": 0.40861499961465597
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "6dc0b0be83c59e0904690660eede17dde7cab8a666ab1edfc41359e4eaae8c6a",
+    "group": "102::fmaqs_shield::uniform",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7722305075861943,
+        "temperature": 0.38459000000000004,
+        "link_cost": 0.39368999656289816
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9647058823529411,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7586622056215451,
+        "temperature": 0.38459000000000004,
+        "link_cost": 0.4274966800585389
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.7569377990430622,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7661279896427434,
+        "temperature": 0.4575,
+        "link_cost": 0.4843800002709031
+      }
+    },
+    "application_uplink": 14145,
+    "aggregate_sha256": "8cd3be66c5b71cd0d673423dd066f1ff650ace118d5e0f1b65e5b12ce82cc5d1",
+    "group": "102::fmaqs_shield::uniform",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3860164007040854,
+        "temperature": 0.37485,
+        "link_cost": 0.39922500029206276
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9614005602240896,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3799017849674373,
+        "temperature": 0.38946,
+        "link_cost": 0.3203899972140789
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3826677097802892,
+        "temperature": 0.47950000000000004,
+        "link_cost": 0.4869283176958561
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "178c276fe0873a95cd38b7cbec18a157bb1915335fafa29fcca5a244aa0a815c",
+    "group": "103::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi4b"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi4b"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7720204463353537,
+        "temperature": 0.37972,
+        "link_cost": 0.37823167629539967
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9594427244582043,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7582389937952916,
+        "temperature": 0.40407,
+        "link_cost": 0.3140133572742343
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6569377990430623,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7652481690265092,
+        "temperature": 0.4905,
+        "link_cost": 0.48590836115181446
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "0df2f78a3dc695681964e8e2bb103653fd620d02b152362fa04c8c4e82827215",
+    "group": "103::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3860164007040854,
+        "temperature": 0.38459000000000004,
+        "link_cost": 0.39897999726235867
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9614005602240896,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3799017849674373,
+        "temperature": 0.39433,
+        "link_cost": 0.38606999907642603
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3826677097802892,
+        "temperature": 0.4685,
+        "link_cost": 0.5077333189547062
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "3d3fb032add34515bb8c9e3aac168fe4e129d87c0a02e4de402395199b110b96",
+    "group": "103::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7720204463353537,
+        "temperature": 0.38459000000000004,
+        "link_cost": 0.41366167832165956
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9594427244582043,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7582389937952916,
+        "temperature": 0.39433,
+        "link_cost": 1.0
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6569377990430623,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7652481690265092,
+        "temperature": 0.4685,
+        "link_cost": 0.7310016406700015
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "ba5d721908d9998bb79d4fed33a467a97674d0bbdfeaeb0569cd9514f80616c5",
+    "group": "103::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3860164007040854,
+        "temperature": 0.37485,
+        "link_cost": 0.4154650028795004
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9614005602240896,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3799017849674373,
+        "temperature": 0.3992,
+        "link_cost": 0.30818168073892593
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3826677097802892,
+        "temperature": 0.485,
+        "link_cost": 0.4847299959510565
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "62cb4590f6259585be942506f69a47f946720fe1b716c6f3b38e1b06f6657db0",
+    "group": "103::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7720204463353537,
+        "temperature": 0.38946,
+        "link_cost": 0.39899999741464853
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9594427244582043,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7582389937952916,
+        "temperature": 0.3992,
+        "link_cost": 0.3944633202627301
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6569377990430623,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7652481690265092,
+        "temperature": 0.474,
+        "link_cost": 0.4800783609971404
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "8c41eb1417e475afa69c5347c3564bea62d7ffdb62b0c62b6b506d981f0985f6",
+    "group": "103::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3860164007040854,
+        "temperature": 0.37485,
+        "link_cost": 0.3188833221793175
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9614005602240896,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3799017849674373,
+        "temperature": 0.39433,
+        "link_cost": 0.3117816802114248
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3826677097802892,
+        "temperature": 0.47950000000000004,
+        "link_cost": 0.48052163794636726
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "60266f677677a2ab415527419f4fc5254f9b4f3531d8e5bc089f9d0e9b025b22",
+    "group": "103::fmaqs_shield::uniform",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7720204463353537,
+        "temperature": 0.40893999999999997,
+        "link_cost": 0.312109999358654
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9594427244582043,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7582389937952916,
+        "temperature": 0.41381,
+        "link_cost": 0.31656332314014435
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6569377990430623,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7652481690265092,
+        "temperature": 0.485,
+        "link_cost": 0.32103499863296747
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "9b2cb8a63aedfb36a2134bdb53498f8f996626509f04dea17fd55507dbcee4ab",
+    "group": "103::fmaqs_shield::uniform",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38600782333592987,
+        "temperature": 0.37972,
+        "link_cost": 0.31088667921721935
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9888888888888889,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.37885441838478495,
+        "temperature": 0.40407,
+        "link_cost": 0.4862666828557849
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5380116959064327,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38297283417059624,
+        "temperature": 0.474,
+        "link_cost": 0.4754416411742568
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "1b8d0584865b2e5d296c41c91fb35986c1010cd3829629406ba05e872cf44793",
+    "group": "104::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7720481384105589,
+        "temperature": 0.38946,
+        "link_cost": 0.3030500002205372
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9857142857142858,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7574345657026585,
+        "temperature": 0.3992,
+        "link_cost": 0.3177416790276766
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.7569377990430622,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7658307218276474,
+        "temperature": 0.47950000000000004,
+        "link_cost": 0.32653164118528366
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "863484ebb1bcc5bdec6cfb786e25c8dfb6561001e35f4fdd900de512a60e8e42",
+    "group": "104::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38600782333592987,
+        "temperature": 0.38946,
+        "link_cost": 0.5659316387027502
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9888888888888889,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.37885441838478495,
+        "temperature": 0.3992,
+        "link_cost": 0.4689033189788461
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5380116959064327,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38297283417059624,
+        "temperature": 0.474,
+        "link_cost": 0.4778750007972121
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "6a1a3743bede0b636995c19c050d12f70b1b362568b79f4c8df1d1309ff7b221",
+    "group": "104::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi4b"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi4b"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7720481384105589,
+        "temperature": 0.39433,
+        "link_cost": 0.3075083205476403
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9857142857142858,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7574345657026585,
+        "temperature": 0.40407,
+        "link_cost": 0.315236640162766
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.7569377990430622,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7658307218276474,
+        "temperature": 0.4685,
+        "link_cost": 0.48841163981705904
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "43bda80809ff3c6d1bde23d49f007894c62dde6facb209747e530b5e761af405",
+    "group": "104::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38600782333592987,
+        "temperature": 0.38459000000000004,
+        "link_cost": 0.46614332124590874
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9888888888888889,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.37885441838478495,
+        "temperature": 0.39433,
+        "link_cost": 0.315453358925879
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5380116959064327,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38297283417059624,
+        "temperature": 0.4685,
+        "link_cost": 0.5115666799247265
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "3b23f33e285838368de942464aed1ee6702ba69fe43dff9f9f2b48f5ae5a8c80",
+    "group": "104::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7720481384105589,
+        "temperature": 0.3992,
+        "link_cost": 0.4214266827329993
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9857142857142858,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7574345657026585,
+        "temperature": 0.3992,
+        "link_cost": 0.3026616806164384
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.7569377990430622,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7658307218276474,
+        "temperature": 0.474,
+        "link_cost": 0.544743319042027
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "d6b505b62ff7b2fd15287ac50dc6a1b68191b2d32f6539e5decfa7c2c80a4a70",
+    "group": "104::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38600782333592987,
+        "temperature": 0.38946,
+        "link_cost": 0.4913333198055625
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9888888888888889,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.37885441838478495,
+        "temperature": 0.38946,
+        "link_cost": 0.4058516398072243
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5380116959064327,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38297283417059624,
+        "temperature": 0.4685,
+        "link_cost": 0.4779466800391674
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "4c8ec985f7ea4b1d856d71734c8d51acc808be0c72c3059287be11cfc89618ba",
+    "group": "104::fmaqs_shield::uniform",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi4b"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi4b"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7720481384105589,
+        "temperature": 0.40407,
+        "link_cost": 0.353900003246963
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9857142857142858,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7574345657026585,
+        "temperature": 0.40893999999999997,
+        "link_cost": 0.268740002065897
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.7569377990430622,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7658307218276474,
+        "temperature": 0.4685,
+        "link_cost": 0.3215683624148369
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "3c360016f615040342090b1c6b5906b28c18483db9cc795f5695004a047dc3b4",
+    "group": "104::fmaqs_shield::uniform",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38612703358980527,
+        "temperature": 0.38459000000000004,
+        "link_cost": 0.5069049960002303
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.976923076923077,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.37795581532229083,
+        "temperature": 0.39433,
+        "link_cost": 0.27069336269050837
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6684210526315789,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3822298698388402,
+        "temperature": 0.4575,
+        "link_cost": 0.6128766806796193
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "ffb6af236491ca7a0887c381907a55807609674f0e72c33b920a8fd7c77a5f7a",
+    "group": "105::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7721888620662787,
+        "temperature": 0.3992,
+        "link_cost": 0.3148583183065057
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9659786721706226,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7561390002298607,
+        "temperature": 0.40407,
+        "link_cost": 0.3904950013384223
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6569377990430623,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.765654114051038,
+        "temperature": 0.47950000000000004,
+        "link_cost": 0.4852216364815831
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "6aae80c0db9187e7d98cd9448911b785a6c935a0dda7033ba0d8fe56c545632f",
+    "group": "105::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38612703358980527,
+        "temperature": 0.38946,
+        "link_cost": 0.4684333596378565
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.976923076923077,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.37795581532229083,
+        "temperature": 0.39433,
+        "link_cost": 0.3972616419196129
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6684210526315789,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3822298698388402,
+        "temperature": 0.474,
+        "link_cost": 0.4809366771951318
+      }
+    },
+    "application_uplink": 14145,
+    "aggregate_sha256": "5abe2e2f5a57b5bf893cc1ba8278474cd76968aa572715f0999f43d3ad4d4456",
+    "group": "105::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7721888620662787,
+        "temperature": 0.39433,
+        "link_cost": 0.32026500441133976
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9659786721706226,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7561390002298607,
+        "temperature": 0.38946,
+        "link_cost": 0.4140316415578127
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6569377990430623,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.765654114051038,
+        "temperature": 0.4685,
+        "link_cost": 0.39218164049088955
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "f264478149f28e259870660cbfd59b656b7055c3db4e297e24b287e2169503d4",
+    "group": "105::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38612703358980527,
+        "temperature": 0.39433,
+        "link_cost": 0.4781933594495058
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.976923076923077,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.37795581532229083,
+        "temperature": 0.38946,
+        "link_cost": 0.3157500037923455
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6684210526315789,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3822298698388402,
+        "temperature": 0.452,
+        "link_cost": 1.0
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "134efebb5b8eee8c45229617d17048dea4d68587d445fd59bcebcbf941a43c85",
+    "group": "105::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7721888620662787,
+        "temperature": 0.3992,
+        "link_cost": 0.3155816812068224
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9659786721706226,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7561390002298607,
+        "temperature": 0.40893999999999997,
+        "link_cost": 0.397855001501739
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6569377990430623,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.765654114051038,
+        "temperature": 0.46299999999999997,
+        "link_cost": 0.48088832292705774
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "e2d416a299ec18d5f59bcaa21c8bb0157d469802fea0e38278e1acd82d933469",
+    "group": "105::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38612703358980527,
+        "temperature": 0.38459000000000004,
+        "link_cost": 0.46527164056897163
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.976923076923077,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.37795581532229083,
+        "temperature": 0.39433,
+        "link_cost": 0.355744999833405
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6684210526315789,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3822298698388402,
+        "temperature": 0.4685,
+        "link_cost": 0.4741616826504469
+      }
+    },
+    "application_uplink": 14145,
+    "aggregate_sha256": "e6b4282b3c80bd822aba67ef09c9afd65cef5e65db246402c30e31d7642ca392",
+    "group": "105::fmaqs_shield::uniform",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7721888620662787,
+        "temperature": 0.39433,
+        "link_cost": 0.31636500265449286
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9659786721706226,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7561390002298607,
+        "temperature": 0.39433,
+        "link_cost": 0.34784331917762756
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6569377990430623,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.765654114051038,
+        "temperature": 0.4685,
+        "link_cost": 0.46371668111532927
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "29989ebd342077e50c59640f73592c29ca39c94de2ed800d2ad289173727d2fc",
+    "group": "105::fmaqs_shield::uniform",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38611765589875024,
+        "temperature": 0.38459000000000004,
+        "link_cost": 0.5004950007423759
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9904761904761905,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3772166738193917,
+        "temperature": 0.3992,
+        "link_cost": 0.281276642344892
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5411483253588517,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3826603871219423,
+        "temperature": 0.474,
+        "link_cost": 0.4918916430324316
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "ff3859061c87487dc6a820b020f43f302b58abbf5d9855fc323582b59284c390",
+    "group": "106::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7721153012207248,
+        "temperature": 0.3992,
+        "link_cost": 0.29256331734359264
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9626373626373625,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7556401757810316,
+        "temperature": 0.40407,
+        "link_cost": 0.3934166394174099
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6569377990430623,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7661891314684363,
+        "temperature": 0.47950000000000004,
+        "link_cost": 0.4030916793271899
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "32143664a108ab98c1d87c24840608eb4e6394a061e8b0dd92a852cb6d4ba651",
+    "group": "106::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38611765589875024,
+        "temperature": 0.39433,
+        "link_cost": 0.45420499984174967
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9904761904761905,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3772166738193917,
+        "temperature": 0.39433,
+        "link_cost": 0.39581664372235537
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5411483253588517,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3826603871219423,
+        "temperature": 0.47950000000000004,
+        "link_cost": 0.482798321172595
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "59c53684b7c23f125961904caffe598299adf32d1a66e936a52a4d78f925cd4b",
+    "group": "106::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi5",
+      "pi4b"
+    ],
+    "accepted": [
+      "pi5",
+      "pi4b"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7721153012207248,
+        "temperature": 0.3992,
+        "link_cost": 0.3117433609440923
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9626373626373625,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7556401757810316,
+        "temperature": 0.40893999999999997,
+        "link_cost": 0.3149600001052022
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6569377990430623,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7661891314684363,
+        "temperature": 0.46299999999999997,
+        "link_cost": 0.487973322160542
+      }
+    },
+    "application_uplink": 14145,
+    "aggregate_sha256": "70df1bb7b21b2d95d5140f1e22a7c25904a2bc3a278922ac8160a98514b3399f",
+    "group": "106::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38611765589875024,
+        "temperature": 0.3992,
+        "link_cost": 0.3401166805997491
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9904761904761905,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3772166738193917,
+        "temperature": 0.39433,
+        "link_cost": 0.31768667977303267
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5411483253588517,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3826603871219423,
+        "temperature": 0.4685,
+        "link_cost": 0.4717683233320713
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "9b74e12d0936d0ece10ad97f0c61745edc7beb77eba391edd360094747749e60",
+    "group": "106::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7721153012207248,
+        "temperature": 0.41381,
+        "link_cost": 0.4072699975222349
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9626373626373625,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7556401757810316,
+        "temperature": 0.39433,
+        "link_cost": 0.3148499969393015
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6569377990430623,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7661891314684363,
+        "temperature": 0.474,
+        "link_cost": 0.4750983230769634
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "507434cff68aaaff2ed96cbd00d9d8455fef8d3fc6caab05f8bc943e875131cf",
+    "group": "106::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38611765589875024,
+        "temperature": 0.40407,
+        "link_cost": 0.4792849998921156
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9904761904761905,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3772166738193917,
+        "temperature": 0.3992,
+        "link_cost": 0.3302833205088973
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.5411483253588517,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3826603871219423,
+        "temperature": 0.4685,
+        "link_cost": 0.6498383218422532
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "26f842669766e3740083b26ace33bea89f3425803f6292eb5da74ddf829eb9db",
+    "group": "106::fmaqs_shield::uniform",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi5",
+      "pi4b"
+    ],
+    "accepted": [
+      "pi5",
+      "pi4b"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7721153012207248,
+        "temperature": 0.3992,
+        "link_cost": 0.395423318259418
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9626373626373625,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7556401757810316,
+        "temperature": 0.39433,
+        "link_cost": 0.38282335735857487
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6569377990430623,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7661891314684363,
+        "temperature": 0.4575,
+        "link_cost": 0.5024233181029558
+      }
+    },
+    "application_uplink": 14145,
+    "aggregate_sha256": "8ea3d1665cb3e1078ac809e7a1bf72d9cbfb9fffc9791f46c6b8aeb86cc84b9f",
+    "group": "106::fmaqs_shield::uniform",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38592292937639294,
+        "temperature": 0.39433,
+        "link_cost": 0.3989649983122945
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9777777777777779,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3768039652651638,
+        "temperature": 0.39433,
+        "link_cost": 0.38417335599660873
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.48026315789473684,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38233072681486346,
+        "temperature": 0.474,
+        "link_cost": 0.5709716817364097
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "1067f0d6274ac1f27eae442e24c8002d26d069e388caf99039bd56271354ca09",
+    "group": "107::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi4b"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi4b"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7719191979624066,
+        "temperature": 0.38459000000000004,
+        "link_cost": 0.4034316772595048
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9933333333333334,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7537855824306124,
+        "temperature": 0.40893999999999997,
+        "link_cost": 0.31751331873238087
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6411483253588517,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7650909175585949,
+        "temperature": 0.474,
+        "link_cost": 0.5818366818130016
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "e0e8135f17736df93139d0fe850d0acacce7ed2b1458061ff08eb4039c54ee87",
+    "group": "107::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi5",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi5",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38592292937639294,
+        "temperature": 0.38946,
+        "link_cost": 0.3949266765266657
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9777777777777779,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3768039652651638,
+        "temperature": 0.41381,
+        "link_cost": 0.3133333567529917
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.48026315789473684,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38233072681486346,
+        "temperature": 0.474,
+        "link_cost": 0.5575033184140921
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "5588cbceb3b02a658f78c40c8781f7cbaaeabc70e21171bff10529e807d2bc4d",
+    "group": "107::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi5",
+      "pi4b"
+    ],
+    "accepted": [
+      "pi5",
+      "pi4b"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7719191979624066,
+        "temperature": 0.40893999999999997,
+        "link_cost": 0.3395016770809889
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9933333333333334,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7537855824306124,
+        "temperature": 0.41868,
+        "link_cost": 0.3267600014805794
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6411483253588517,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7650909175585949,
+        "temperature": 0.474,
+        "link_cost": 0.3125733230262995
+      }
+    },
+    "application_uplink": 14145,
+    "aggregate_sha256": "70cfa1c03d15d31c286bde6fb064a3443ff4ead946f354f17c4ec715efda51be",
+    "group": "107::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38592292937639294,
+        "temperature": 0.40893999999999997,
+        "link_cost": 0.31549000181257725
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9777777777777779,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3768039652651638,
+        "temperature": 0.39433,
+        "link_cost": 0.3198566799983382
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.48026315789473684,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38233072681486346,
+        "temperature": 0.474,
+        "link_cost": 0.4770883219316602
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "2480a22b3a2412436e26ce78ed5ba009ac258d4aa447767deffb246cf1409462",
+    "group": "107::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7719191979624066,
+        "temperature": 0.40407,
+        "link_cost": 0.3177333204075694
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9933333333333334,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7537855824306124,
+        "temperature": 0.41381,
+        "link_cost": 0.3061383171007037
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6411483253588517,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7650909175585949,
+        "temperature": 0.474,
+        "link_cost": 0.48763168044388294
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "38f04f0cadb127c980dd7fa613fd085f3d93f49cbcc2ddf3c9bce8e8e1ba295b",
+    "group": "107::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi5",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi5",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38592292937639294,
+        "temperature": 0.39433,
+        "link_cost": 0.4279016796499491
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9777777777777779,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3768039652651638,
+        "temperature": 0.40407,
+        "link_cost": 0.3150849975645542
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.48026315789473684,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38233072681486346,
+        "temperature": 0.47950000000000004,
+        "link_cost": 0.48764000181108713
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "6081b2126b44c83c18a56a5799c2ab91163cfb8ec153d66aed75d2df8496c2ef",
+    "group": "107::fmaqs_shield::uniform",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi5",
+      "pi4b"
+    ],
+    "accepted": [
+      "pi5",
+      "pi4b"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7719191979624066,
+        "temperature": 0.40893999999999997,
+        "link_cost": 0.30364835634827614
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9933333333333334,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7537855824306124,
+        "temperature": 0.3992,
+        "link_cost": 0.327878356911242
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.6411483253588517,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7650909175585949,
+        "temperature": 0.474,
+        "link_cost": 0.31719500198960304
+      }
+    },
+    "application_uplink": 14145,
+    "aggregate_sha256": "0584f308a1ea04de08e0fc55d6a9de22129fafee7f716025dec2749be9a7d222",
+    "group": "107::fmaqs_shield::uniform",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38608974218761194,
+        "temperature": 0.3992,
+        "link_cost": 0.31045999843627214
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9904761904761905,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3776999293634806,
+        "temperature": 0.40407,
+        "link_cost": 0.317856683395803
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.4842105263157895,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3830423156670698,
+        "temperature": 0.474,
+        "link_cost": 0.46993163879960775
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "a8947a234a16e57c6cb02e6b4b19a98b1b5ccb5c61579dcfaae75ce291efaf8c",
+    "group": "108::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7722243311867394,
+        "temperature": 0.40893999999999997,
+        "link_cost": 0.31090332195162773
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9823529411764707,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7566901637996328,
+        "temperature": 0.41868,
+        "link_cost": 0.31743000261485577
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.8454545454545455,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7660569353546647,
+        "temperature": 0.47950000000000004,
+        "link_cost": 0.3044883580878377
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "fde0bab5bc54a73b56c26ffcf6e0447bcbab716a30a8d00877e64a2d6dfecfd0",
+    "group": "108::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi5",
+      "pi4b"
+    ],
+    "accepted": [
+      "pi5",
+      "pi4b"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38608974218761194,
+        "temperature": 0.39433,
+        "link_cost": 0.4041850008070469
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9904761904761905,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3776999293634806,
+        "temperature": 0.40893999999999997,
+        "link_cost": 0.3170366818085313
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.4842105263157895,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3830423156670698,
+        "temperature": 0.474,
+        "link_cost": 0.47631663735955954
+      }
+    },
+    "application_uplink": 14145,
+    "aggregate_sha256": "ff885beedcd76c0bfdee3f932b35b2bf0ee11940253b38622d554a195f96e027",
+    "group": "108::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi5",
+      "pi4b"
+    ],
+    "accepted": [
+      "pi5",
+      "pi4b"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7722243311867394,
+        "temperature": 0.40407,
+        "link_cost": 0.39959668181836605
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9823529411764707,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7566901637996328,
+        "temperature": 0.42355,
+        "link_cost": 0.4076583217829466
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.8454545454545455,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7660569353546647,
+        "temperature": 0.474,
+        "link_cost": 0.552613316103816
+      }
+    },
+    "application_uplink": 14145,
+    "aggregate_sha256": "b9d3e1fe98534fd30a09aed587c402fa63a07b81589339861f8abb3698227df2",
+    "group": "108::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38608974218761194,
+        "temperature": 0.40407,
+        "link_cost": 0.37692167796194553
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9904761904761905,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3776999293634806,
+        "temperature": 0.42355,
+        "link_cost": 0.32177836168557405
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.4842105263157895,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3830423156670698,
+        "temperature": 0.485,
+        "link_cost": 0.4690199997276068
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "42432eef4c678dffbb2c20baf2966b7d473fc0b721be442cbca535f351a13596",
+    "group": "108::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7722243311867394,
+        "temperature": 0.42355,
+        "link_cost": 0.4217750020325184
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9823529411764707,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7566901637996328,
+        "temperature": 0.42355,
+        "link_cost": 0.3206733614206314
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.8454545454545455,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7660569353546647,
+        "temperature": 0.485,
+        "link_cost": 0.3086533211171627
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "28a5b4010d11c75d2507a63cf989a1cf39efde18b88fcf8f3f388c810b4e3700",
+    "group": "108::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi5",
+      "pi4b"
+    ],
+    "accepted": [
+      "pi5",
+      "pi4b"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.38608974218761194,
+        "temperature": 0.40893999999999997,
+        "link_cost": 0.4824333218857646
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9904761904761905,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3776999293634806,
+        "temperature": 0.40893999999999997,
+        "link_cost": 0.47168167773634195
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.4842105263157895,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3830423156670698,
+        "temperature": 0.485,
+        "link_cost": 0.7299566408619285
+      }
+    },
+    "application_uplink": 14145,
+    "aggregate_sha256": "80f51ed912298fd977863b7a0c24fb8906ac6a5e7c7bff556e4cf1d6625d74e1",
+    "group": "108::fmaqs_shield::uniform",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi5",
+      "pi4b"
+    ],
+    "accepted": [
+      "pi5",
+      "pi4b"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7722243311867394,
+        "temperature": 0.42355,
+        "link_cost": 0.40194667875766754
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9823529411764707,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7566901637996328,
+        "temperature": 0.42841999999999997,
+        "link_cost": 0.31254332046955824
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.8454545454545455,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7660569353546647,
+        "temperature": 0.485,
+        "link_cost": 0.5565616767853498
+      }
+    },
+    "application_uplink": 14145,
+    "aggregate_sha256": "6474f210c6dd07926fba16d80bfb9f0cb0695864e48a06bd17f59026d01eb2aa",
+    "group": "108::fmaqs_shield::uniform",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3860542707932455,
+        "temperature": 0.40407,
+        "link_cost": 0.4764583194628358
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9888888888888889,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3795282732979497,
+        "temperature": 0.41868,
+        "link_cost": 0.4879116779193282
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.52046783625731,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3826943524055304,
+        "temperature": 0.4905,
+        "link_cost": 0.4731716401875019
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "aca16629bed2cf2cbf26beb706b9cd4a777e309575aa32b4e2bef057e6d58fdb",
+    "group": "109::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7720738750628366,
+        "temperature": 0.41868,
+        "link_cost": 0.3217016812413931
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9857142857142858,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7558176504421317,
+        "temperature": 0.42841999999999997,
+        "link_cost": 0.31658164225518703
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.7411483253588517,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7648056325725525,
+        "temperature": 0.474,
+        "link_cost": 0.32072999980300665
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "0fa9e711e54b2a07bc2fb5901699e02ce77f9e3b372570906fba1f7fc4e37ab7",
+    "group": "109::fmaqs_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3860542707932455,
+        "temperature": 0.40893999999999997,
+        "link_cost": 0.4870166815817356
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9888888888888889,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3795282732979497,
+        "temperature": 0.41381,
+        "link_cost": 0.39659999776631594
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.52046783625731,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3826943524055304,
+        "temperature": 0.485,
+        "link_cost": 0.4831716790795326
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "3aa98fca590ec3757d7e53ba1cfe78888e6558412ce24dce0394943f0c32502a",
+    "group": "109::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi5",
+      "pi4b"
+    ],
+    "accepted": [
+      "pi5",
+      "pi4b"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7720738750628366,
+        "temperature": 0.40893999999999997,
+        "link_cost": 0.364206675440073
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9857142857142858,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7558176504421317,
+        "temperature": 0.43816000000000005,
+        "link_cost": 0.4014150006696582
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.7411483253588517,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7648056325725525,
+        "temperature": 0.47950000000000004,
+        "link_cost": 0.4753266414627433
+      }
+    },
+    "application_uplink": 14145,
+    "aggregate_sha256": "0c3e58d6af60c2f0f33ab17d9236f42356f604f20a39e1171b08718ffa0de04b",
+    "group": "109::matched_fedavg_shield::resource_fair",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3860542707932455,
+        "temperature": 0.40893999999999997,
+        "link_cost": 0.4981849994510412
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9888888888888889,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3795282732979497,
+        "temperature": 0.41381,
+        "link_cost": 0.47003667801618576
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.52046783625731,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3826943524055304,
+        "temperature": 0.507,
+        "link_cost": 0.5706433206796646
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "21be3864fa2a443043ffc403152240a2564169ce3b892206f1541996cbfbda31",
+    "group": "109::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "accepted": [
+      "pi4b8g",
+      "pi5"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7720738750628366,
+        "temperature": 0.40407,
+        "link_cost": 0.6100916769355536
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9857142857142858,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7558176504421317,
+        "temperature": 0.42355,
+        "link_cost": 0.3218916803598404
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.7411483253588517,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7648056325725525,
+        "temperature": 0.485,
+        "link_cost": 0.4836433567106724
+      }
+    },
+    "application_uplink": 14147,
+    "aggregate_sha256": "7bddfccfa44dfc4836e8204f07c61d05e61846044a7cb323cb83e8a4bd2bd860",
+    "group": "109::fmaqs_shield::resource_no_history",
+    "selected_gini_group": 0.3333333333333333,
+    "accepted_gini_group": 0.3333333333333333
+  },
+  {
+    "round": 0,
+    "selected": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "accepted": [
+      "pi4b",
+      "pi4b8g"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3860542707932455,
+        "temperature": 0.41381,
+        "link_cost": 0.4841200029477477
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9888888888888889,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3795282732979497,
+        "temperature": 0.42355,
+        "link_cost": 0.4564716434106231
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.52046783625731,
+        "sample_score": 0.4722222222222222,
+        "energy": 0.3826943524055304,
+        "temperature": 0.474,
+        "link_cost": 0.5709833232685924
+      }
+    },
+    "application_uplink": 14148,
+    "aggregate_sha256": "8dc1258723784c372d47294808d95c253cbe1ce29b5007e1bceff4aa5a7b3188",
+    "group": "109::fmaqs_shield::uniform",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  },
+  {
+    "round": 1,
+    "selected": [
+      "pi5",
+      "pi4b"
+    ],
+    "accepted": [
+      "pi5",
+      "pi4b"
+    ],
+    "installed": [
+      "pi4b",
+      "pi4b8g",
+      "pi5"
+    ],
+    "metadata": {
+      "pi4b": {
+        "eligible": true,
+        "utility": 0.0,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7720738750628366,
+        "temperature": 0.41381,
+        "link_cost": 0.2920116810128093
+      },
+      "pi4b8g": {
+        "eligible": true,
+        "utility": 0.9857142857142858,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7558176504421317,
+        "temperature": 0.42355,
+        "link_cost": 0.39891832042485476
+      },
+      "pi5": {
+        "eligible": true,
+        "utility": 0.7411483253588517,
+        "sample_score": 0.9722222222222222,
+        "energy": 0.7648056325725525,
+        "temperature": 0.47950000000000004,
+        "link_cost": 1.0
+      }
+    },
+    "application_uplink": 14145,
+    "aggregate_sha256": "7dfbaffbf2e45985743ba9eea52ebc3ed05c1161a6d16f706c0e273cb3b18d55",
+    "group": "109::fmaqs_shield::uniform",
+    "selected_gini_group": 0.16666666666666666,
+    "accepted_gini_group": 0.16666666666666666
+  }
+]

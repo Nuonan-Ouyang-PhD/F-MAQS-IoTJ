@@ -1,0 +1,366 @@
+{
+  "status": "TRAIN_DEV_DETECTOR_SELECTION_FROZEN",
+  "selection_plan_sha256": "22403471359d2ebe2965454e39858ffe1769cb23a80a01152f2540cbda5d3359",
+  "training_manifest_sha256": "fbd82f6e5ce0562378bc4cd54b471a27ff05e6126181856051c7c1351e91dcec",
+  "feature_dimension": 30,
+  "critic_dimension": 39,
+  "selected": {
+    "TinyDL": {
+      "seed": 2,
+      "threshold": 0.5,
+      "artifact": "TinyDL.pt",
+      "sha256": "f23ca68b2dabec0bbb416b4a375686099168dba2d7f243e00db0545710baccbf",
+      "dev_f1": 0.815,
+      "dev_confusion": [
+        [
+          6632,
+          2
+        ],
+        [
+          72,
+          163
+        ]
+      ]
+    },
+    "FFNN": {
+      "seed": 3,
+      "threshold": 0.5,
+      "artifact": "FFNN.pt",
+      "sha256": "75a869a34a99140a814d6871b2b5789cdcf40f9785aca577202835697d0f098b",
+      "dev_f1": 0.815,
+      "dev_confusion": [
+        [
+          6632,
+          2
+        ],
+        [
+          72,
+          163
+        ]
+      ]
+    },
+    "CNN": {
+      "seed": 2,
+      "threshold": 0.5,
+      "artifact": "CNN.pt",
+      "sha256": "5fcbc6a8324bd133f654452c0e9b4ab368176e302a644628ef25a00747c74e35",
+      "dev_f1": 0.7932692307692307,
+      "dev_confusion": [
+        [
+          6618,
+          16
+        ],
+        [
+          70,
+          165
+        ]
+      ]
+    },
+    "FISVDD": {
+      "seed": 3,
+      "threshold": 0.5,
+      "artifact": "FISVDD.npz",
+      "sha256": "6ccfd6d006b6122374b4d5a424dab2deedd5ebba8082ba980aab5338b865655e",
+      "dev_f1": 0.04969315970663074,
+      "dev_confusion": [
+        [
+          354,
+          6280
+        ],
+        [
+          69,
+          166
+        ]
+      ]
+    }
+  },
+  "candidate_records": [
+    {
+      "model": "TinyDL",
+      "seed": 1,
+      "train_s": 0.10725066694431007,
+      "train_rows": 18431,
+      "epochs": 5,
+      "training_loss_per_epoch": [
+        1.303175174169989,
+        1.073950744785765,
+        0.8642182345598844,
+        0.7850421156040347,
+        0.7380537770566857
+      ],
+      "development_confusion": [
+        [
+          6634,
+          0
+        ],
+        [
+          235,
+          0
+        ]
+      ],
+      "development_f1": 0.0
+    },
+    {
+      "model": "FFNN",
+      "seed": 1,
+      "train_s": 0.08075104199815542,
+      "train_rows": 18431,
+      "epochs": 5,
+      "training_loss_per_epoch": [
+        1.2438314882182926,
+        0.41978045848469736,
+        0.07333136151272038,
+        0.0666878431652225,
+        0.06721491054792708
+      ],
+      "development_confusion": [
+        [
+          6632,
+          2
+        ],
+        [
+          73,
+          162
+        ]
+      ],
+      "development_f1": 0.8120300751879699
+    },
+    {
+      "model": "CNN",
+      "seed": 1,
+      "train_s": 1.3340703340945765,
+      "train_rows": 18431,
+      "epochs": 5,
+      "training_loss_per_epoch": [
+        1.2558852448905067,
+        0.8485784358982411,
+        0.5017844632475732,
+        0.23862478025283862,
+        0.12161267092410524
+      ],
+      "development_confusion": [
+        [
+          6620,
+          14
+        ],
+        [
+          72,
+          163
+        ]
+      ],
+      "development_f1": 0.7912621359223301
+    },
+    {
+      "model": "FISVDD",
+      "seed": 1,
+      "train_s": 0.0033535000402480364,
+      "train_rows": 500,
+      "support_vectors": 20,
+      "development_confusion": [
+        [
+          359,
+          6275
+        ],
+        [
+          164,
+          71
+        ]
+      ],
+      "development_f1": 0.021577267892417564
+    },
+    {
+      "model": "TinyDL",
+      "seed": 2,
+      "train_s": 0.07980962505098432,
+      "train_rows": 18431,
+      "epochs": 5,
+      "training_loss_per_epoch": [
+        1.0830750739404327,
+        0.515122281280021,
+        0.177687712394113,
+        0.09588633575393078,
+        0.07815194821965384
+      ],
+      "development_confusion": [
+        [
+          6632,
+          2
+        ],
+        [
+          72,
+          163
+        ]
+      ],
+      "development_f1": 0.815
+    },
+    {
+      "model": "FFNN",
+      "seed": 2,
+      "train_s": 0.0801975840004161,
+      "train_rows": 18431,
+      "epochs": 5,
+      "training_loss_per_epoch": [
+        0.9790226255590675,
+        0.1695571065371064,
+        0.07123976912769672,
+        0.06743425240777673,
+        0.06677181755413547
+      ],
+      "development_confusion": [
+        [
+          6432,
+          202
+        ],
+        [
+          73,
+          162
+        ]
+      ],
+      "development_f1": 0.5409015025041736
+    },
+    {
+      "model": "CNN",
+      "seed": 2,
+      "train_s": 1.3214934170246124,
+      "train_rows": 18431,
+      "epochs": 5,
+      "training_loss_per_epoch": [
+        1.2821059437842268,
+        0.9755111157030674,
+        0.6491525448702297,
+        0.3926552195995553,
+        0.19526395120187898
+      ],
+      "development_confusion": [
+        [
+          6618,
+          16
+        ],
+        [
+          70,
+          165
+        ]
+      ],
+      "development_f1": 0.7932692307692307
+    },
+    {
+      "model": "FISVDD",
+      "seed": 2,
+      "train_s": 0.002558042062446475,
+      "train_rows": 500,
+      "support_vectors": 20,
+      "development_confusion": [
+        [
+          359,
+          6275
+        ],
+        [
+          163,
+          72
+        ]
+      ],
+      "development_f1": 0.02187784867821331
+    },
+    {
+      "model": "TinyDL",
+      "seed": 3,
+      "train_s": 0.07462708407547325,
+      "train_rows": 18431,
+      "epochs": 5,
+      "training_loss_per_epoch": [
+        1.0731752882537513,
+        0.6368296462703945,
+        0.4848631865862725,
+        0.42925533991707016,
+        0.3966938500538631
+      ],
+      "development_confusion": [
+        [
+          6632,
+          2
+        ],
+        [
+          73,
+          162
+        ]
+      ],
+      "development_f1": 0.8120300751879699
+    },
+    {
+      "model": "FFNN",
+      "seed": 3,
+      "train_s": 0.07648795796558261,
+      "train_rows": 18431,
+      "epochs": 5,
+      "training_loss_per_epoch": [
+        1.138081019702539,
+        0.2966568266671638,
+        0.0712065020051919,
+        0.06669876405453955,
+        0.0660416032555248
+      ],
+      "development_confusion": [
+        [
+          6632,
+          2
+        ],
+        [
+          72,
+          163
+        ]
+      ],
+      "development_f1": 0.815
+    },
+    {
+      "model": "CNN",
+      "seed": 3,
+      "train_s": 1.294501957949251,
+      "train_rows": 18431,
+      "epochs": 5,
+      "training_loss_per_epoch": [
+        1.2919464212356235,
+        0.9060167957940742,
+        0.34099899951614554,
+        0.13034128550102328,
+        0.08926918469423985
+      ],
+      "development_confusion": [
+        [
+          6620,
+          14
+        ],
+        [
+          72,
+          163
+        ]
+      ],
+      "development_f1": 0.7912621359223301
+    },
+    {
+      "model": "FISVDD",
+      "seed": 3,
+      "train_s": 0.0028939169133082032,
+      "train_rows": 500,
+      "support_vectors": 23,
+      "development_confusion": [
+        [
+          354,
+          6280
+        ],
+        [
+          69,
+          166
+        ]
+      ],
+      "development_f1": 0.04969315970663074
+    }
+  ],
+  "preprocessing_sha256": "623c1400d6d1c8df539673f247bc83ad55d4a7837d7ebd914eb55e9f39f0b0f5",
+  "changed_deployment_assets": [
+    "CNN.pt",
+    "FFNN.pt",
+    "FISVDD.npz",
+    "TinyDL.pt"
+  ],
+  "scope": "Detector comparison pool. Test data release, resource refresh and formal critic fitting remain separate."
+}

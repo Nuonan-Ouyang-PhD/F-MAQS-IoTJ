@@ -1,0 +1,29 @@
+{
+  "github": {
+    "status": "UNVERIFIED",
+    "remote_or_repository": null,
+    "commit": null,
+    "evidence": "Local experiment root is not a Git checkout; GitHub name/description search did not identify the author\u2019s repository. No linkage from a candidate to the final deployed SHA-256 inventory was established."
+  },
+  "offline_verifier": {
+    "entry": "python3 -B verify_full.py",
+    "python": "3.9+",
+    "dependencies": "Python standard library only"
+  },
+  "source_dependencies": {
+    "critic_and_detectors": [
+      "numpy",
+      "torch"
+    ],
+    "online_feature_parser": [
+      "numpy",
+      "dpkt"
+    ],
+    "training_detector_selection": [
+      "numpy",
+      "torch",
+      "scikit-learn"
+    ],
+    "historical_runtime_exact_pin_status": "Exact complete device package lock not established. Deployed modules, vendored parser and sealed assets are identified by their manifest hashes."
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "local_project_relative_path": "evidence/formal_compact_protocol.json",
+    "sha256": "a49c1d44201a2e8072786e2eab7ac7832c5f4401afe2f3186a13b19dbf3152c6"
+  },
+  {
+    "local_project_relative_path": "evidence/formal_training_protocol.json",
+    "sha256": "005b3c5d4c449de2f96dfab2d51cd84fcc452f3a24faba53bc1168bc0291c195"
+  },
+  {
+    "local_project_relative_path": "evidence/compact_position_operating_rules.json",
+    "sha256": "9d7ab0bcff759366a325945f07af1e2293e752bfafa7e272db3f3257eb7b5973"
+  },
+  {
+    "local_project_relative_path": "runtime_compact/closed_loop_runtime.py",
+    "sha256": "5d65d2d8787338a48cf4c43139ce50d972e259a733133894f8e908f7c39c9a10"
+  },
+  {
+    "local_project_relative_path": "runtime_train/closed_loop_runtime.py",
+    "sha256": "a07f96ab641b2fe58e6269a21c2feef2ad3e17352d8f4903b9c9752a627281dd"
+  },
+  {
+    "local_project_relative_path": "runtime/wifi_methods.py",
+    "sha256": "614b05fa95e9ec5848dc4c8bf87a3467d200384e420e8a2007fdf4f8813dd033"
+  },
+  {
+    "local_project_relative_path": "run_compact_offline.py",
+    "sha256": "4361a0046b1811d1f4511bad27a7b108ac772d4246ecf50d29b3db17f43a559b"
+  },
+  {
+    "local_project_relative_path": "run_compact_resource_batch.py",
+    "sha256": "8b347445433c92efa094df697e4121b7fcea64c77889ff3e3b40f183710ef17a"
+  },
+  {
+    "local_project_relative_path": "run_registered_training_batch.sh",
+    "sha256": "6bcf40a2cbfa9e9e64f66be6e83e71680a6cd9f8a98febcd10c97720368285c7"
+  },
+  {
+    "local_project_relative_path": "verify_compact_prescore.py",
+    "sha256": "9b7ecddb59202b23c7ae32bb7b700f2d4e3deddcb62eea3a0bc8cf05664c34cf"
+  },
+  {
+    "local_project_relative_path": "audit_registered_training.py",
+    "sha256": "3fc083a8762e88d57e5697d8e7048f0c4a348a343957def39c579fbea4daca05"
+  },
+  {
+    "local_project_relative_path": "compact_position_audit.py",
+    "sha256": "fcc981782799c624fc564e573d8a930cb1b350b108f97cf43cd8e2bcf895f0f8"
+  },
+  {
+    "local_project_relative_path": "run_compact_mechanisms.py",
+    "sha256": "2487964dfdeb036db6a0a53f4dd80b2197e475fbc40b97f83db8bc225c90a555"
+  },
+  {
+    "local_project_relative_path": "prepare_compact_workers.py",
+    "sha256": "f78b103755c774a0692c3329aa0be209b676b6fe311e3933cb8d5d4f4394d47b"
+  }
+]

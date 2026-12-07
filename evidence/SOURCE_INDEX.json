@@ -1,0 +1,2545 @@
+{
+  "protocol_summary.json": {
+    "classification": "registered design, not an outcome",
+    "units": "trial/window counts, degrees C, joules, rates",
+    "scope": "Non-operational frozen protocol summary; no runtime settings or replay inputs.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/formal_compact_protocol.json",
+        "sha256": "a49c1d44201a2e8072786e2eab7ac7832c5f4401afe2f3186a13b19dbf3152c6"
+      },
+      {
+        "local_project_relative_path": "evidence/gotham_approved_case_enrollment.json",
+        "sha256": "614c84a2b8e8e77e70f2aba6903786513d4bf0ea85cd48d0058bbb1de66debcc"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_release_gate_thermal_scope.json",
+        "sha256": "0dbef0daea656c2d5743524d8a93222ae5920c04c53402b91585c5f2a244b3e1"
+      }
+    ]
+  },
+  "physical_trials.csv": {
+    "classification": "physical, measured",
+    "units": "J, seed and trial counts",
+    "scope": "567 registered trials; one metered board, complete replay including warm-up.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b_recomputed.json",
+        "sha256": "edcbd129825e25d22ef3ef548711950072d86f7121b59f0dc283459253aab63c"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b8g_recomputed.json",
+        "sha256": "74ce28c9f61c44e6c70501d7c1cf8d440d3410bc8dce56fcbf9ae90e92e9c07d"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi5_recomputed.json",
+        "sha256": "5a74502178636e03648419e2a5f5f2733a2e0ea43f02138308d1aeadf101700e"
+      }
+    ]
+  },
+  "physical_missingness.csv": {
+    "classification": "physical, measured dispositions",
+    "units": "trial counts; missing J is blank",
+    "scope": "9 registered exclusions and 6 discontinued trials; partial power is not a complete trial.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b_recomputed.json",
+        "sha256": "edcbd129825e25d22ef3ef548711950072d86f7121b59f0dc283459253aab63c"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b8g_recomputed.json",
+        "sha256": "74ce28c9f61c44e6c70501d7c1cf8d440d3410bc8dce56fcbf9ae90e92e9c07d"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi5_recomputed.json",
+        "sha256": "5a74502178636e03648419e2a5f5f2733a2e0ea43f02138308d1aeadf101700e"
+      }
+    ]
+  },
+  "physical_diagnostics.csv": {
+    "classification": "physical, measured",
+    "units": "milliseconds and counts",
+    "scope": "Scored times are Pi kernel-to-result and controller decisions, separately. Action diagnostic windows include warm-up. Board is the processing board.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b_recomputed.json",
+        "sha256": "edcbd129825e25d22ef3ef548711950072d86f7121b59f0dc283459253aab63c"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b8g_recomputed.json",
+        "sha256": "74ce28c9f61c44e6c70501d7c1cf8d440d3410bc8dce56fcbf9ae90e92e9c07d"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi5_recomputed.json",
+        "sha256": "5a74502178636e03648419e2a5f5f2733a2e0ea43f02138308d1aeadf101700e"
+      }
+    ]
+  },
+  "simulation_trials.csv": {
+    "classification": "policy simulation",
+    "units": "confusion counts and endpoint fractions",
+    "scope": "729 policy simulation rows, grouped by modeled board contract; seed rows reuse one acquisition.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/full_case_policy_simulation.jsonl",
+        "sha256": "9f206e266876bfd9d39de06d223eaf01c6107a53766fb81f7981bda0995c33b2"
+      }
+    ]
+  },
+  "detector_counts.csv": {
+    "classification": "offline detector inference",
+    "units": "label and confusion counts",
+    "scope": "12 detector/acquisition rows; 162,823 eligible prefixes counted once across four detectors.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/full_offline_static_detection.json",
+        "sha256": "1cf988df674c1ac139d4a78f3da1843942f40bbe8b7ec115169878e39faf1424"
+      }
+    ]
+  },
+  "training_accounting.csv": {
+    "classification": "physical training logs and direct Pi5 training input energy",
+    "units": "application bytes, J, and counts",
+    "scope": "54 accepted groups. Pi5 training replay energy is whole-board input; TCP application totals include framing/control.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/compact_training_control_audit.json",
+        "sha256": "3eec67c19b733e91ac0f97d8232a7086fce4178b22f8d9d397d9514410d51aa9"
+      }
+    ]
+  },
+  "paired_contrasts.csv": {
+    "classification": "physical measured plus separate simulation families",
+    "units": "J or rate fractions; count of pairs; p-values",
+    "scope": "108 paired contrasts in 18 Holm families. Use outcome column to keep evidence modes separate.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/formal_compact_paired_statistics.json",
+        "sha256": "d231e0220de0675ceb09dc397969343f9fa3d9a5c9614494147d1182cbd6b235"
+      },
+      {
+        "local_project_relative_path": "evidence/formal_compact_joint_verification_20261207.json",
+        "sha256": "651390a5947256452f3fcd22ec94abb1ea04f0a94d12154bc200814544ce6630"
+      }
+    ]
+  },
+  "verify.py": {
+    "classification": "numeric-only verification",
+    "units": "CSV counts, J, rates and p-values",
+    "scope": "Existing reviewed standard-library verifier; no external or device access.",
+    "sources": [
+      {
+        "local_project_relative_path": "manuscript_rebuild/submission_20261207_r2/reproduction/verify.py",
+        "sha256": "c145c1c2eea2fcc02bb2fd5ebf2e4c50f5392dd977eab1c730e39322eeb35340"
+      }
+    ]
+  },
+  "case_label_coverage.csv": {
+    "classification": "offline derived label coverage",
+    "units": "eligible and matched prefix counts, fraction",
+    "scope": "Normal pools two qualifying views from one acquisition. Mixed cases provide one acquisition each.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/gotham_approved_case_enrollment.json",
+        "sha256": "614c84a2b8e8e77e70f2aba6903786513d4bf0ea85cd48d0058bbb1de66debcc"
+      },
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/full_offline_static_detection.json",
+        "sha256": "1cf988df674c1ac139d4a78f3da1843942f40bbe8b7ec115169878e39faf1424"
+      }
+    ]
+  },
+  "detector_metrics.csv": {
+    "classification": "offline detector inference",
+    "units": "confusion counts and rate fractions",
+    "scope": "Normal recall and F1 blank because the normal acquisition has no matched positives.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/full_offline_static_detection.json",
+        "sha256": "1cf988df674c1ac139d4a78f3da1843942f40bbe8b7ec115169878e39faf1424"
+      }
+    ]
+  },
+  "simulation_cell_summary.csv": {
+    "classification": "policy simulation",
+    "units": "means of seed-level confusion counts and endpoint fractions",
+    "scope": "81 groups: 63 core and 18 selector-control cells. Mean rate is across seed rates; do not recompute as a ratio of mean counts.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/full_case_policy_simulation.jsonl",
+        "sha256": "9f206e266876bfd9d39de06d223eaf01c6107a53766fb81f7981bda0995c33b2"
+      },
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/full_offline_static_detection.json",
+        "sha256": "1cf988df674c1ac139d4a78f3da1843942f40bbe8b7ec115169878e39faf1424"
+      }
+    ]
+  },
+  "training_client_diagnostics.csv": {
+    "classification": "physical training logs",
+    "units": "counts, milliseconds, epsilon fraction, delay in windows",
+    "scope": "162 client records from 54 accepted groups; two-window logical feedback delay, not analyst time. Initial/target/input matched audit retained at source; no model assets.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/compact_training_control_audit.json",
+        "sha256": "3eec67c19b733e91ac0f97d8232a7086fce4178b22f8d9d397d9514410d51aa9"
+      }
+    ]
+  },
+  "training_group_summary.csv": {
+    "classification": "physical training logs and direct Pi5 training energy",
+    "units": "counts, application bytes and J",
+    "scope": "Descriptive summaries only. 54 accepted groups, six unsuccessful attempts kept in the lab archive.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/compact_training_control_audit.json",
+        "sha256": "3eec67c19b733e91ac0f97d8232a7086fce4178b22f8d9d397d9514410d51aa9"
+      }
+    ]
+  },
+  "training_participation.csv": {
+    "classification": "physical training logs",
+    "units": "per-group counts, Gini fraction",
+    "scope": "36 federated groups, three client roles per group, two rounds. Gini is one group statistic repeated for the three role rows.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/compact_mechanism_results.json",
+        "sha256": "9139079c5ada4e50dd889ff91e874b7006bc666e7fe9c9d087258beb27315298"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_training_control_audit.json",
+        "sha256": "3eec67c19b733e91ac0f97d8232a7086fce4178b22f8d9d397d9514410d51aa9"
+      }
+    ]
+  },
+  "controlled_diagnostic_summary.json": {
+    "classification": "synthetic diagnostic and modeled omission",
+    "units": "vector counts, unitless L2, action/count or boolean",
+    "scope": "One screening geometry; no vector data, construction method, payload, or executable attack. No actual outage test. Thermal comparison is synthetic.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/compact_mechanism_results.json",
+        "sha256": "9139079c5ada4e50dd889ff91e874b7006bc666e7fe9c9d087258beb27315298"
+      },
+      {
+        "local_project_relative_path": "evidence/controlled_80c_thermal_simulation.json",
+        "sha256": "af51d74f52f7f153ab54f10dc252bc0a3dcff5eeb021a4bfb7c75c8ceebfb594"
+      }
+    ]
+  },
+  "physical_timing_trials.csv": {
+    "classification": "physical, measured",
+    "units": "milliseconds, packet/window/switch counts",
+    "scope": "552 valid runs times three processing boards. Per-trial timing source hashes are pinned; join meter position and slot to the local sealed ledger. No timestamps, endpoints, packet contents or live connection data.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b_recomputed.json",
+        "sha256": "edcbd129825e25d22ef3ef548711950072d86f7121b59f0dc283459253aab63c"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b8g_recomputed.json",
+        "sha256": "74ce28c9f61c44e6c70501d7c1cf8d440d3410bc8dce56fcbf9ae90e92e9c07d"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi5_recomputed.json",
+        "sha256": "5a74502178636e03648419e2a5f5f2733a2e0ea43f02138308d1aeadf101700e"
+      },
+      {
+        "local_project_relative_path": "evidence/formal_compact_joint_verification_20261207.json",
+        "sha256": "651390a5947256452f3fcd22ec94abb1ea04f0a94d12154bc200814544ce6630"
+      }
+    ]
+  },
+  "thermal_validation_summary.csv": {
+    "classification": "physical telemetry, including benign synthetic workload at later check",
+    "units": "degrees C, degrees C/minute",
+    "scope": "Each stage has one trajectory per board. Overlapping forecast anchors are not independent; Pi5 failed later 45-min criteria.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/pi4b_thermal_refresh_validation.json",
+        "sha256": "301585067ca0e99ccb11a2d0d0fd55534916a3a26c04e2285edf27da07c757e4"
+      },
+      {
+        "local_project_relative_path": "evidence/pi4b8g_thermal_refresh_validation.json",
+        "sha256": "cf00ed03a0a0b86dda8770afb6b6b89a65ad20b893620797f368bbb501441c12"
+      },
+      {
+        "local_project_relative_path": "evidence/pi5_new_pool_thermal_validation.json",
+        "sha256": "6d34cb2b0e28e28ffc19a1e4b4d509fecb0d41c4652672c77477be24f2dfe3cc"
+      },
+      {
+        "local_project_relative_path": "runs/20261205T220601_three_pi_synthetic_thermal_validation/closeout_diagnosis.md",
+        "sha256": "fad3cb07417ac73084e9e823fc73e8064687ff39c7a13a87f7192b16a90a8e44"
+      }
+    ]
+  },
+  "evidence_summary.json": {
+    "classification": "mixed evidence, separated by key",
+    "units": "trial, contrast and digest counts; J for energy differences",
+    "scope": "Numerical audit, not evidence of equivalence; includes no external identities.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/formal_compact_paired_statistics.json",
+        "sha256": "d231e0220de0675ceb09dc397969343f9fa3d9a5c9614494147d1182cbd6b235"
+      },
+      {
+        "local_project_relative_path": "evidence/formal_compact_joint_verification_20261207.json",
+        "sha256": "651390a5947256452f3fcd22ec94abb1ea04f0a94d12154bc200814544ce6630"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_training_control_audit.json",
+        "sha256": "3eec67c19b733e91ac0f97d8232a7086fce4178b22f8d9d397d9514410d51aa9"
+      },
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/full_offline_static_detection.json",
+        "sha256": "1cf988df674c1ac139d4a78f3da1843942f40bbe8b7ec115169878e39faf1424"
+      },
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/full_case_policy_simulation.jsonl",
+        "sha256": "9f206e266876bfd9d39de06d223eaf01c6107a53766fb81f7981bda0995c33b2"
+      }
+    ]
+  },
+  "LIMITATIONS.md": {
+    "classification": "derived documentation",
+    "units": "as documented in the linked tables",
+    "scope": "Boundaries for interpreting physical, simulation, offline and synthetic evidence.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/gotham_approved_case_enrollment.json",
+        "sha256": "614c84a2b8e8e77e70f2aba6903786513d4bf0ea85cd48d0058bbb1de66debcc"
+      },
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/full_offline_static_detection.json",
+        "sha256": "1cf988df674c1ac139d4a78f3da1843942f40bbe8b7ec115169878e39faf1424"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_training_control_audit.json",
+        "sha256": "3eec67c19b733e91ac0f97d8232a7086fce4178b22f8d9d397d9514410d51aa9"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b_recomputed.json",
+        "sha256": "edcbd129825e25d22ef3ef548711950072d86f7121b59f0dc283459253aab63c"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b8g_recomputed.json",
+        "sha256": "74ce28c9f61c44e6c70501d7c1cf8d440d3410bc8dce56fcbf9ae90e92e9c07d"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi5_recomputed.json",
+        "sha256": "5a74502178636e03648419e2a5f5f2733a2e0ea43f02138308d1aeadf101700e"
+      },
+      {
+        "local_project_relative_path": "evidence/pi4b_thermal_refresh_validation.json",
+        "sha256": "301585067ca0e99ccb11a2d0d0fd55534916a3a26c04e2285edf27da07c757e4"
+      },
+      {
+        "local_project_relative_path": "evidence/pi4b8g_thermal_refresh_validation.json",
+        "sha256": "cf00ed03a0a0b86dda8770afb6b6b89a65ad20b893620797f368bbb501441c12"
+      },
+      {
+        "local_project_relative_path": "evidence/pi5_new_pool_thermal_validation.json",
+        "sha256": "6d34cb2b0e28e28ffc19a1e4b4d509fecb0d41c4652672c77477be24f2dfe3cc"
+      },
+      {
+        "local_project_relative_path": "runs/20261205T220601_three_pi_synthetic_thermal_validation/closeout_diagnosis.md",
+        "sha256": "fad3cb07417ac73084e9e823fc73e8064687ff39c7a13a87f7192b16a90a8e44"
+      },
+      {
+        "local_project_relative_path": "runs/formal_compact_paired_statistics.json",
+        "sha256": "d231e0220de0675ceb09dc397969343f9fa3d9a5c9614494147d1182cbd6b235"
+      },
+      {
+        "local_project_relative_path": "evidence/formal_compact_joint_verification_20261207.json",
+        "sha256": "651390a5947256452f3fcd22ec94abb1ea04f0a94d12154bc200814544ce6630"
+      }
+    ]
+  },
+  "frozen_design.json": {
+    "classification": "registered design and source decisions",
+    "units": "s, ms, J, \u00b0C, fractions, registered trial counts",
+    "scope": "The published parameter inventory reflects the sealed design and safe research configuration. Traffic fixtures are represented only by their provenance references.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/formal_compact_protocol.json",
+        "sha256": "a49c1d44201a2e8072786e2eab7ac7832c5f4401afe2f3186a13b19dbf3152c6"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_position_operating_rules.json",
+        "sha256": "9d7ab0bcff759366a325945f07af1e2293e752bfafa7e272db3f3257eb7b5973"
+      },
+      {
+        "local_project_relative_path": "evidence/formal_training_protocol.json",
+        "sha256": "005b3c5d4c449de2f96dfab2d51cd84fcc452f3a24faba53bc1168bc0291c195"
+      },
+      {
+        "local_project_relative_path": "evidence/COMPACT_FORMAL_RECOVERY_APPROVAL.md",
+        "sha256": "491439e3f4b1d50681faeea0712993d9c2ba28de875fcfcc6d502b290adc9db7"
+      }
+    ]
+  },
+  "detector_selection.json": {
+    "classification": "development model selection and frozen artifacts",
+    "units": "counts, F1 fraction, threshold, dimensions",
+    "scope": "Selection occurred on development data. File names and digests identify the models.",
+    "sources": [
+      {
+        "local_project_relative_path": "frozen_detectors/selection.json",
+        "sha256": "287b25075b350346b48e1b049a0a9ea467251a845a0ad55f2722665bc74449df"
+      },
+      {
+        "local_project_relative_path": "frozen_detectors/hashes.json",
+        "sha256": "2cb72b4ff8b0c27504ec59c3d0bcb89ac20677759c0708e677c782b4a2f8eb3c"
+      }
+    ]
+  },
+  "model_and_optimizer_parameters.json": {
+    "classification": "implementation and observed training budget",
+    "units": "dimensions, J, ms, \u00b0C, fractions and update counts",
+    "scope": "Read code for exact deterministic baselines, random streams, target and penalty schedules.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_compact/controller.py",
+        "sha256": "b1cc3f18eeb27915de5d2febf8dca320b4b00d0767dc9d3768045967f892c0f4"
+      },
+      {
+        "local_project_relative_path": "runtime_compact/engine.py",
+        "sha256": "b1fe4a33b4dcf2744d89f536b225ab7f05720610a24e1d2b2611596b00d6e999"
+      },
+      {
+        "local_project_relative_path": "runtime_compact/detectors.py",
+        "sha256": "dc99a27672ed8126f721885140a2f6bbd75c670cfef9c9a716ba02c3d89a6d88"
+      },
+      {
+        "local_project_relative_path": "evidence/formal_training_protocol.json",
+        "sha256": "005b3c5d4c449de2f96dfab2d51cd84fcc452f3a24faba53bc1168bc0291c195"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_training_control_audit.json",
+        "sha256": "3eec67c19b733e91ac0f97d8232a7086fce4178b22f8d9d397d9514410d51aa9"
+      }
+    ]
+  },
+  "training_checkpoint_index.json": {
+    "classification": "measured formal training, checkpoint metadata",
+    "units": "seconds and SHA-256",
+    "scope": "54 accepted groups. Referenced checkpoint files are retained locally; no tensors included.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/compact_training_control_audit.json",
+        "sha256": "3eec67c19b733e91ac0f97d8232a7086fce4178b22f8d9d397d9514410d51aa9"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_release_gate_model_and_controller.json",
+        "sha256": "9b801961bf2b513c353c2916745e0cf46d2b42a0fb591d36a1a36f2995488719"
+      }
+    ]
+  },
+  "training_attempts_not_accepted.json": {
+    "classification": "measured formal training disposition",
+    "units": "counts and SHA-256",
+    "scope": "Six unsuccessful attempts retained in the sealed original archive.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/compact_training_control_audit.json",
+        "sha256": "3eec67c19b733e91ac0f97d8232a7086fce4178b22f8d9d397d9514410d51aa9"
+      }
+    ]
+  },
+  "training_reward_feedback.csv": {
+    "classification": "measured training log with computed reward terms",
+    "units": "logical window indices, counts, unitless rewards",
+    "scope": "Causal feedback; device wall time, labels and network data are excluded. Blanks preserve undefined reward.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/compact_training_control_audit.json",
+        "sha256": "3eec67c19b733e91ac0f97d8232a7086fce4178b22f8d9d397d9514410d51aa9"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T113714_formal_training_101_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "4f64a6c5a01d3d44afcde87c7fea1fa11dc74e24936d7f0d930d6c3f71fca9f0"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T113714_formal_training_101_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "231e9cbbdb8d43822b6e09a7095dff77b691666d03859cf025bd3eebfa4d03f1"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T113714_formal_training_101_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "dc5a0b2f536c6bdf17dd8189f302008128f5d98753b00100995ce52506f08252"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114120_formal_training_101_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "2ca2777e09daccf8e62258518c110377054e6a160a72a7709c28fd7eedf88099"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114120_formal_training_101_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "091cc3886549e006c854b67b0039451c1e9eff292462bef7877663a0628378fe"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114120_formal_training_101_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "b94b283515da337699a2b81625cb449fb7e83a9aa500cb14b9beb3042118992d"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114525_formal_training_101_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "b475c682396255562a603cc587c247fe79aa33e9a2ab2bc6cea388c48fb9a265"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114525_formal_training_101_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "302150d51b9fe7e3aaef64d804cd392881623b229a21d4c92e666f6974aacc31"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114525_formal_training_101_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "71c268ab4855a5a7ba6e6d1cd9962a25347c0afa7516acdd33fbfd7171b7b0d4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114928_formal_training_101_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "b65342a6f147ed0d931289b7c3f95224d218ea1086703eaa99637c9e8feec1c4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114928_formal_training_101_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "b4b874ea75f86e3946c66a7e881a29c8f8f1d7ecf2aef862c8379a5ce1973a44"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114928_formal_training_101_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "c2b2de61584eb3399eb470e3ada0a6c6cec8be5e612b6110ea7122fe0bdb69a4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T115332_formal_training_101_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "9a0550e2cc72908b51d0e02ad17afc0b237ad846de59a76af58324b5fef533c2"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T115332_formal_training_101_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "8a5e897970457c1886e59efd4ab8dee9a2f83cfd6b1b45a4e23e295b2f5c3719"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T115332_formal_training_101_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "24022868127fcafdbc62402681131bbff8c28e4d2e4ca7de98c088c3674f6c91"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T115737_formal_training_101_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "43b46426417defbb95364ce98956939b6394572286282a29c72085f09e564348"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T115737_formal_training_101_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "b2128a17840c1e412a4650f331aabdb1b2df695d8b0eed194e81366b57d413b2"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T115737_formal_training_101_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "084d51d8c59a714f4e3bd05a273b841c43e56391978eb879827787f1f8d09434"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120141_formal_training_102_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "82d4c6120153c0e633e46e23fd4e8edc4620d9b021f68cc41fcfd7181b0a501b"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120141_formal_training_102_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "edb3c6caf35f6fb9b405a3339d26df5840604a0a664341a875ffcb7ae5bcdcf3"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120141_formal_training_102_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "95a18a0c4965eff8b7f5e3f96d44c6b91b998045b2fe1e7b93b967c4568d1196"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120546_formal_training_102_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "d35847e696c12fbad960866c1d7ab745b3a3a37e22915078772016bddd8c7c3f"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120546_formal_training_102_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "6ac7ed2da4e985e365b8def9c5eb406e107cc1127070892787e09b659f7ffd79"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120546_formal_training_102_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "ac4a7e292bf1265f0acfe1c941c1ed5b4dd46e70a74c7af718d3945f37a0a817"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120950_formal_training_102_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "62562179a3f1d4a4d8152238d00eabd62d49e7f65e6461bc05eaaf8f92f0dfe5"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120950_formal_training_102_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "92286d6d8281d9f8e30e241a04a504f4587893b3926c5bc79e5a33bd51154e1a"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120950_formal_training_102_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "18c4393f98300fd4bbb018db97ec7db65bfccbfdb3962d7c21359d31127bf493"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T122539_formal_training_102_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "8ad2c3ad01519e99adc15579e86b21cf5f32e011664948c37b06757eeebb32d2"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T122539_formal_training_102_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "d6fa26b5850422592070588f52d332278c03c130f137b1b9291e1119bff272a4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T122539_formal_training_102_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "5056092da80edf16f3fb670321e37b6790b6e55d86e7130f3e86769941678ad5"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T123552_formal_training_102_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "0128736a9b776c307b28a15006be9291f13e3ac4e52300c35be96f4932f56560"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T123552_formal_training_102_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "2ed20b85826a8a79213d90464d4d630cfbe4ea13558e36c5a3e36a0193678b71"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T123552_formal_training_102_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "b8bc97736f4f6eed69ff156e36b79bd3d7a0249b8dd98f54755adb5553a7fa6b"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T123957_formal_training_102_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "43eabdcdab5b997fe1b221e1b8b2ae32a035805d9ce1e752573aa1e3dbb1f1a1"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T123957_formal_training_102_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "f3d3e66786382ffbb0ee8e1ea22d89c14feaf83a60e42313a1fd3467074adede"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T123957_formal_training_102_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "70226219f753737cb8acdde4e7e09da70dcf46ef62a9176fd65d77aba8605236"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T124402_formal_training_103_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "a6ff65e2f8b72e13d35e48005db58f6afa2f3e3afaf81e73d9579d4af214a68a"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T124402_formal_training_103_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "2e91f27cbad3e821af3b2413536861be9699841a033edf887465e8e77c43f53d"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T124402_formal_training_103_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "f3b6760ea68fceb8354c106360b0d17a4e67282af0a2cd1039a54874659c0c4b"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T124807_formal_training_103_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "b9c23c83d2c67d9d451837f6188dfbffa3e96d200d9350803f9b2e6f3e6b1e85"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T124807_formal_training_103_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "d3d7bfac5cac28fda2bc2bb11900344be38e34596f3b356302ec452d25a40133"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T124807_formal_training_103_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "cea632a94f3c678cae65fcbf03c9f06202b6a119b123a77b6c3aa4c78a0826ec"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T125213_formal_training_103_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "05f3020ff2ca62f403797103f2d3a8e4e73381810e751ed27c29add9769bad63"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T125213_formal_training_103_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "5989e78333f6147a7d6af9e0e8c7bfec7f5a547fc7b0a4c26a01b86ed3f4bb54"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T125213_formal_training_103_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "5c9827f0a9c52315e6a8276082d5ad43aba4931013e3257f79c1b5925935ff9d"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T125618_formal_training_103_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "56e14bb2c7ca3975e83139f8e26739d587dfbc92c29dbffd5704ac9998c4426e"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T125618_formal_training_103_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "7b01f587bdfb2338cc5ee93dd6dba2010451908eec4dc42e9da43cc5a91a2118"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T125618_formal_training_103_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "87d44da806c5d57e54ccbbe277473d12c69ebf41b10fe7cb69e9349a3f653c5f"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130021_formal_training_103_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "1808c6008861b96255449c8ee1c0fce2fcf78b2c2072f02bc4279c804b6e72bb"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130021_formal_training_103_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "7a8177f0735dde0c6bb48f4adc32998c8aa233cca2f5864387b7502fe0be0e63"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130021_formal_training_103_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "8712a99a0c7608a60dbe2cc8ac8304f80dc35cac66d8259018ab9cd0b530d790"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130426_formal_training_103_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "842739661225db3f681e7be741c46b6f296aadc312af0e19f417455e734300bc"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130426_formal_training_103_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "08d4eee4caf563e1f1ed5293a96b09bedcf71c2776d50f409e1373655cd81a3c"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130426_formal_training_103_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "6e7a910b7fd279ca3912dba9cbaf14d2b31bbd9c59ae481174141b1e74d3be65"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130831_formal_training_104_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "d09f6eafcda972398333cf4476af7d7f2a036e706bfe7840267bc2975ee23bfc"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130831_formal_training_104_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "2ba0f0263f7f77e8bc7bdc49d08b9f9f0fe06f6e8af0de294aed534fe63acbd9"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130831_formal_training_104_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "f2b95c71ccbe7f5e0c56643a5253b39b4b13ca0a5e6e969ee6cd131ba92f4279"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T131237_formal_training_104_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "70309a56ae247a3bda42713f98bdc224cf89fef34b1d0179826c47c146eb18b2"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T131237_formal_training_104_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "14ec1556a24f1bb7d6a76ac68bbc158d58064f23f6437c03f8cc1ce0684235f4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T131237_formal_training_104_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "eacce9a266fc59b1e6f33444ba81e4c11e39cd385ffcaa024606d516fb086943"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T131642_formal_training_104_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "d22e2e426d4db27cd966761da219ecf15935ad757a2f06ff5eb95d3c744ca649"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T131642_formal_training_104_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "3f599b7d2eda86c1132ef6b1bcb9caae9b64ab6391018cc45c7b7d1ed563a10b"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T131642_formal_training_104_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "be370e9a602df76f53419476d450cd00e0bc88c4e746dadaeb0602f0d715e146"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132047_formal_training_104_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "405b402c1f4d6dc30b3a4e876f71a54c177d0cddc0bb081ef073e52628b30e9b"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132047_formal_training_104_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "78a741794483a0678fe08e0fcbcbdd9b7710e8769c6a147d73d7eb9bb4f65d1e"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132047_formal_training_104_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "2c92e7bfc052346e516b17f7d780d61abfce22e4fb969dbef8ca21cf9a303f78"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132452_formal_training_104_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "40353e0f167596806882c8536b2b1bae86142529eccab271f5b08b21d17619b0"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132452_formal_training_104_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "ae97ee4fff7b555e5742476e4eebd9360b9729ad4d62ecb8f472cdfc028a033e"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132452_formal_training_104_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "f5333dae7a7cf31fe1ae68c15f9127871f689918025bbbb944be01d3a1ba2871"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132923_formal_training_104_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "508028de80b8c4d8f6ab060b81a0e2a1410261eb53e65c5650694438310e1240"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132923_formal_training_104_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "6ebcd41d819da026eb7e0deae2eff27cc42b12a077422e428de4c25daaf132fd"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132923_formal_training_104_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "8e37813143bdf15786fe2609fda00facec25316f4f6af4dc2c7144f7de793419"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T133329_formal_training_105_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "072c28700adf97399f1e9b885b66e337b97311ce891af501189c6938072e71e4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T133329_formal_training_105_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "47518d55edcdba21216f5506f62e2c4296b1a030a8c16a1f545ad523cfe010fb"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T133329_formal_training_105_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "09dc87d2cdb846985615ef5367753bda52849c3b98c4e4f374ec4eaf8d43192a"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T133737_formal_training_105_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "245dcd4aa449a916680fa7e07b87d525997726f2f8974bedde512c0a13c49f4f"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T133737_formal_training_105_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "7d49b32aa7c8d1429506ed8d7564338693cf8098b7bc2cd720936273c8d44c00"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T133737_formal_training_105_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "e8bf3e12615789a7561b393a5eb021057325f07161942a3a2e440424700da5b4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134143_formal_training_105_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "57563f8d019ca28888e55b5f81fef8f88eeb237acdd8ca5e9c026a41ac6e1a88"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134143_formal_training_105_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "2a9530871dd48e26a9a379e17d551f1ab1defce3c07cd71f25ba34ff2464a0ce"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134143_formal_training_105_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "13d6fd98b45d9defd0365b3ba2127f9bcc7bfa1fc17349cb42fdbc4965478d0b"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134547_formal_training_105_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "d72c965cdac841911daa0afe3339f89e03387a2f07305b7d53d3fca3a8779390"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134547_formal_training_105_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "03e3948df885b095b7d2c7c7e5a7d1a3487cfd233a5dcb66517695d35b3cc076"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134547_formal_training_105_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "fba4798f7c179200016bd66a8b0eb299e1b00b9f62fe48a1c89f8077b48705d2"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134954_formal_training_105_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "314d458fb8ada92d243acd9da648177325237b8df1189772cb74c93b22327a7c"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134954_formal_training_105_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "70940724e6f575888d9272b78142bc04b435942cd6e22c8591393b1563db6bde"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134954_formal_training_105_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "a68aec2c48e5b7d414d854d075c351ee2630537bec09df543d21c5d0a825b8bc"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T135359_formal_training_105_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "b01cf379ff6d824ee8b8a1dd44c30fb212068633bf4bd2b9903d49f838ccaacb"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T135359_formal_training_105_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "6392ed60b894540f0983a461d7f1b751c605f506524cf8dfb17685dcb8944aba"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T135359_formal_training_105_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "ee0832e3ea87c641720197eb347dcd315a11a83298289494de24f0712a43c474"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T135803_formal_training_106_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "d4de9633dee1888d967de0881dab12f371f0a3bd90b2786f958004b1b9e3fdb7"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T135803_formal_training_106_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "5569aa6db0eed4ee71dbd3137864daff0d6e0f742227ff9379284787ed114268"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T135803_formal_training_106_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "6a5a107f47ed2d4e75fd7ab5a62d0b7a2212221bf220c2bbde4b412cbb1fbe1a"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T140208_formal_training_106_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "e6b7158dc3fe800d3dc9eb8943f43cb649d865c294bcf4f746c6e560aa397d02"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T140208_formal_training_106_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "d0f63a4d8f00484fff0b914016c258425dd69cf12d4c0de379974f5464315ea8"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T140208_formal_training_106_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "fdd3e21c32cb82fb3b97d3f156fb5e7efebbee7c0b81751b3c71c78676d3375f"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T140613_formal_training_106_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "af8316fcde9f8a6f4768020420e419a65c932cb32fad01d5dbee878321e55312"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T140613_formal_training_106_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "27242a523d4111088bf266536e380c4f0ee96a0ae01b8c5cfac695e1584f422c"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T140613_formal_training_106_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "0af1fc9f3f99c65a5dd8f4a8d1a703cb6960151610225364721589dd4e83723c"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141017_formal_training_106_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "895065550821ef581ba37c0f8813720c366c8be84c81fbb184df0932f5cb78ca"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141017_formal_training_106_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "ba48df9b5371131b9108e04d797776d10263a8f309f238b77ce8491f9ef1f9e3"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141017_formal_training_106_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "55eeaf197aec91c47c44ee265906ad029d0734b8845e6f885be69a81fd98c5d4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141421_formal_training_106_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "6767fb411d9c2d612e67f670573f322902e1a1150c56a3c8bd293b1430e419d8"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141421_formal_training_106_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "fefa3a051234bb604d8a876e22e25d8dabf8126a55aa1e915a732a076498d965"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141421_formal_training_106_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "b4354374b90ad61c4f34dc53af71634f90c00164c7739413fd6da6083b487d72"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141826_formal_training_106_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "248eddbc19b4c2205a16dd7887442993f541ef69c1c6a0e3806fee1014f50cb4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141826_formal_training_106_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "48e402e5f30c3043f3a475c861aa9d50e7e88f46618afb9a7b0bee8189e99c40"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141826_formal_training_106_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "2ca8c7436b198ebba5ec342fdb45775c3eac7a0f06bd1e00d9dcc789c09c3b13"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T142230_formal_training_107_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "d9b6a135fb1902fa30f83d5af1adc41832bcd638dc280d718655a7f6b7a326e5"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T142230_formal_training_107_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "8c44477df2bb0c209b63d313a180c3881c36d9c7910ee8383de1346871c9935e"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T142230_formal_training_107_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "f616d0428e68ddbd4eb7fae79eb84839ff74a8180bc33b6026c9ed46abce4415"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T142635_formal_training_107_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "4c94872859c5a6a130de04ccbb5ec2e6b646c1ff6212e7537c9c9aaff888e1c5"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T142635_formal_training_107_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "b8c0e36523de1ce8a604e888785475150fb98753ff483ee62b6cdb4f86657973"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T142635_formal_training_107_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "89dff69a69d675749305e4b73c8f5bdcfd87700c2094fd598ac7214e833fdfac"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T143040_formal_training_107_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "54d96864b5ce34272883b2e9fd6746b543380a193d4f5636e4143e1dae15f8c5"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T143040_formal_training_107_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "f8a9ab5844b4f31404c77f489dfee56163686d0d7120d40b546efec4925064f9"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T143040_formal_training_107_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "707f98f9488c7296ae36fbc53e417385baf609831c8a0ba435b6d9d567a12452"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T143656_formal_training_107_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "635ff230042ea0db662697d6282b6715149815b37399485c5da0754dd279290f"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T143656_formal_training_107_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "d2fb3c9eb5a78c6129791cc59bf200096aa93d87994cace80ef12fa7fab7610b"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T143656_formal_training_107_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "1c1a06ebe808889a6d7d284adc29704364b7e19a6e42af18036ec572b45ca65e"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144100_formal_training_107_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "fe3905ff860904a4ac0e615ae7cdfd00f0838ab1fed183d476b7e7b60e168d11"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144100_formal_training_107_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "fef50b09ded50beb9cdb3753002c136255dcef3b0b1031a929d0dfa6e253ec31"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144100_formal_training_107_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "ccfe61dec91a893af03ae2484b5206fc9763a9d0b81a46745dc6d93210c02d46"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144505_formal_training_107_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "58f90454877ec18dd54c77b6f841a3513ac49eb25a34f9d84242fd96184e597a"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144505_formal_training_107_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "d3f27f840f1854b46b77105e6008802ab35c7e2ba6357912a4b127042de29a51"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144505_formal_training_107_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "cafc6b65a0f6c4f214621010adf928e5893febd48234c15e67289efe0ced1272"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144911_formal_training_108_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "33cf9375bddef5dfe154678b735881d14abae6e3911dc7c3332419048de851fb"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144911_formal_training_108_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "60b8ce395b34fe0ac494c6b468be2b32bc1f5240227b49777dfb0040d7d6b754"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144911_formal_training_108_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "4ef64709e290b4a72b348b8402180318dab2bccc49154d9d262ba014a3cbd610"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T145316_formal_training_108_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "8745c4efdf9e1894d42b3d4ed0ea4744d13ea2a1953398cda3155f5e051ad035"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T145316_formal_training_108_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "96b45ec86d16fd4279afb21e767bf0a5445b1ab91ace1ef1e66a81ed26293650"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T145316_formal_training_108_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "755cda3c7dea16ff121ebcc4ca66cbd50f0ef083b67b405405e88f2bf6f96b2e"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T145721_formal_training_108_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "45bad81fc85282b24c80849224f58d6d902e4c9d43b0b7ab18bb794675d2ac43"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T145721_formal_training_108_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "c43f86345469a2bb36ea815bc6005ffc3b5c1c106057e3590147d22bf6839180"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T145721_formal_training_108_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "96275124f871791b00faccf13e47c64e738ff53908ae0a2b8503e329143bc5a1"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T163232_formal_training_108_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "3fbe5c32152942791da663e6869aee94c7744b3e178bba5b3f8652b16e35aa07"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T163232_formal_training_108_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "e3afbb2c4ad3e24a935e6f25099fa4a1b83e2922044b614f4594e85c55aad381"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T163232_formal_training_108_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "3e68e8c7b150951101930ceeed595e7b264f9549c280ba5b2b34c17c585098bc"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T163638_formal_training_108_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "4844bca9a10784f9d9166bc8da96923ddc5ebe197917c97fbeff01cec53b8ef6"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T163638_formal_training_108_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "4612aeece94603627677b7eb397827fcb62f9c3900a79fcc7b9d4343d38d5405"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T163638_formal_training_108_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "0c162ed43d41c9824f055aae5915461e629b1e2e3faeb090bf68d2150a816007"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164043_formal_training_108_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "c260789951c006d149414286fa853b492fc3b70ac49b3a896c2b59afaccae358"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164043_formal_training_108_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "7d45aecd79e203a7faa52c018c35889d995d6c57a84ec10c76483368f0a2f957"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164043_formal_training_108_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "56c2ed1d240169e15a0167626f927a95d631a637d98de7c0e4348e5cf1ebfcfb"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164448_formal_training_109_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "ed93745e735d9a932e7317ff3de3644697f3942b6e4f09386f6808daca070cef"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164448_formal_training_109_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "a1a355d9722b50c8fea25c17caf9831f979af09608d6b051fb54fb3f4f196f17"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164448_formal_training_109_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "8e8559912ca3606ab8d2dc27e869bab672daa5433b3f6b7ba733ec639ba659f0"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164852_formal_training_109_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "2fa5e69b89a16ef2d89d6584993cf9ecbf5f932701d4466c0085486ba4cae5e2"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164852_formal_training_109_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "561df224578ca144d44d0e668c177974805bc3e5b0257c46f978aca726273aa9"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164852_formal_training_109_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "55216d8e5074b9061718d3aa342846db43ff64f1e66fdbc26406a076d01560e5"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T165829_formal_training_109_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "6413ef88044e68a43525832caa26779b27548471e21d04e68fdbf9e2b5076a15"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T165829_formal_training_109_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "bbf2dafcd035cac444e52e52e96ab5437d025b070dd619be802644c2cf628960"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T165829_formal_training_109_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "d059514fcf848fc628f3c6136d87572b515580d5ab869c874158ab2736ee636e"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T170232_formal_training_109_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "8f07f3cd14655c39c004882ba3f6c2e4e3d955c0405a95b4f839fc16bb72400e"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T170232_formal_training_109_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "5c20ba42b2097e4d6d59e34705cb333e45e53786d37a7156500fca28fd455c4b"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T170232_formal_training_109_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "ba9402f2cf24f757446843536803b0b96f7f06e39c30101fa7dc06b76950e7a9"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T170636_formal_training_109_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "86ab1d37daea10d5409368a1352fb46a5d6fb45ae28846c7fc76c3432f3d8574"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T170636_formal_training_109_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "71dc91afef2c8f4cacec7d420b37f78f6b05533fe717290ea2428cd1f9100bd3"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T170636_formal_training_109_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "1d6203d94b54e6f410f26473b98349caaff31ed44b9fe75e5fbf4bccb9a28e5d"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T171040_formal_training_109_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "4cbf38afe452d7469775ab675311bef9abf8dd940849700c4f3db14fd7426081"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T171040_formal_training_109_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "4637c06e81369216d04b09540e7d1293f70e8dd812aecaaebdb8215af531ef85"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T171040_formal_training_109_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "e47447b251ed2ce0986d25155f69f03fc02d4b7ddebd41041393f8b316aaf47b"
+      }
+    ]
+  },
+  "training_action_counts.csv": {
+    "classification": "measured formal training",
+    "units": "windows",
+    "scope": "Four executed actions and logged shield counters by client.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/compact_training_control_audit.json",
+        "sha256": "3eec67c19b733e91ac0f97d8232a7086fce4178b22f8d9d397d9514410d51aa9"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T113714_formal_training_101_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "4f64a6c5a01d3d44afcde87c7fea1fa11dc74e24936d7f0d930d6c3f71fca9f0"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T113714_formal_training_101_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "231e9cbbdb8d43822b6e09a7095dff77b691666d03859cf025bd3eebfa4d03f1"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T113714_formal_training_101_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "dc5a0b2f536c6bdf17dd8189f302008128f5d98753b00100995ce52506f08252"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114120_formal_training_101_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "2ca2777e09daccf8e62258518c110377054e6a160a72a7709c28fd7eedf88099"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114120_formal_training_101_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "091cc3886549e006c854b67b0039451c1e9eff292462bef7877663a0628378fe"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114120_formal_training_101_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "b94b283515da337699a2b81625cb449fb7e83a9aa500cb14b9beb3042118992d"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114525_formal_training_101_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "b475c682396255562a603cc587c247fe79aa33e9a2ab2bc6cea388c48fb9a265"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114525_formal_training_101_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "302150d51b9fe7e3aaef64d804cd392881623b229a21d4c92e666f6974aacc31"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114525_formal_training_101_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "71c268ab4855a5a7ba6e6d1cd9962a25347c0afa7516acdd33fbfd7171b7b0d4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114928_formal_training_101_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "b65342a6f147ed0d931289b7c3f95224d218ea1086703eaa99637c9e8feec1c4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114928_formal_training_101_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "b4b874ea75f86e3946c66a7e881a29c8f8f1d7ecf2aef862c8379a5ce1973a44"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T114928_formal_training_101_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "c2b2de61584eb3399eb470e3ada0a6c6cec8be5e612b6110ea7122fe0bdb69a4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T115332_formal_training_101_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "9a0550e2cc72908b51d0e02ad17afc0b237ad846de59a76af58324b5fef533c2"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T115332_formal_training_101_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "8a5e897970457c1886e59efd4ab8dee9a2f83cfd6b1b45a4e23e295b2f5c3719"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T115332_formal_training_101_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "24022868127fcafdbc62402681131bbff8c28e4d2e4ca7de98c088c3674f6c91"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T115737_formal_training_101_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "43b46426417defbb95364ce98956939b6394572286282a29c72085f09e564348"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T115737_formal_training_101_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "b2128a17840c1e412a4650f331aabdb1b2df695d8b0eed194e81366b57d413b2"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T115737_formal_training_101_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "084d51d8c59a714f4e3bd05a273b841c43e56391978eb879827787f1f8d09434"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120141_formal_training_102_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "82d4c6120153c0e633e46e23fd4e8edc4620d9b021f68cc41fcfd7181b0a501b"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120141_formal_training_102_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "edb3c6caf35f6fb9b405a3339d26df5840604a0a664341a875ffcb7ae5bcdcf3"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120141_formal_training_102_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "95a18a0c4965eff8b7f5e3f96d44c6b91b998045b2fe1e7b93b967c4568d1196"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120546_formal_training_102_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "d35847e696c12fbad960866c1d7ab745b3a3a37e22915078772016bddd8c7c3f"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120546_formal_training_102_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "6ac7ed2da4e985e365b8def9c5eb406e107cc1127070892787e09b659f7ffd79"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120546_formal_training_102_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "ac4a7e292bf1265f0acfe1c941c1ed5b4dd46e70a74c7af718d3945f37a0a817"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120950_formal_training_102_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "62562179a3f1d4a4d8152238d00eabd62d49e7f65e6461bc05eaaf8f92f0dfe5"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120950_formal_training_102_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "92286d6d8281d9f8e30e241a04a504f4587893b3926c5bc79e5a33bd51154e1a"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T120950_formal_training_102_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "18c4393f98300fd4bbb018db97ec7db65bfccbfdb3962d7c21359d31127bf493"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T122539_formal_training_102_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "8ad2c3ad01519e99adc15579e86b21cf5f32e011664948c37b06757eeebb32d2"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T122539_formal_training_102_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "d6fa26b5850422592070588f52d332278c03c130f137b1b9291e1119bff272a4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T122539_formal_training_102_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "5056092da80edf16f3fb670321e37b6790b6e55d86e7130f3e86769941678ad5"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T123552_formal_training_102_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "0128736a9b776c307b28a15006be9291f13e3ac4e52300c35be96f4932f56560"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T123552_formal_training_102_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "2ed20b85826a8a79213d90464d4d630cfbe4ea13558e36c5a3e36a0193678b71"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T123552_formal_training_102_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "b8bc97736f4f6eed69ff156e36b79bd3d7a0249b8dd98f54755adb5553a7fa6b"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T123957_formal_training_102_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "43eabdcdab5b997fe1b221e1b8b2ae32a035805d9ce1e752573aa1e3dbb1f1a1"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T123957_formal_training_102_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "f3d3e66786382ffbb0ee8e1ea22d89c14feaf83a60e42313a1fd3467074adede"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T123957_formal_training_102_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "70226219f753737cb8acdde4e7e09da70dcf46ef62a9176fd65d77aba8605236"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T124402_formal_training_103_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "a6ff65e2f8b72e13d35e48005db58f6afa2f3e3afaf81e73d9579d4af214a68a"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T124402_formal_training_103_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "2e91f27cbad3e821af3b2413536861be9699841a033edf887465e8e77c43f53d"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T124402_formal_training_103_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "f3b6760ea68fceb8354c106360b0d17a4e67282af0a2cd1039a54874659c0c4b"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T124807_formal_training_103_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "b9c23c83d2c67d9d451837f6188dfbffa3e96d200d9350803f9b2e6f3e6b1e85"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T124807_formal_training_103_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "d3d7bfac5cac28fda2bc2bb11900344be38e34596f3b356302ec452d25a40133"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T124807_formal_training_103_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "cea632a94f3c678cae65fcbf03c9f06202b6a119b123a77b6c3aa4c78a0826ec"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T125213_formal_training_103_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "05f3020ff2ca62f403797103f2d3a8e4e73381810e751ed27c29add9769bad63"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T125213_formal_training_103_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "5989e78333f6147a7d6af9e0e8c7bfec7f5a547fc7b0a4c26a01b86ed3f4bb54"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T125213_formal_training_103_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "5c9827f0a9c52315e6a8276082d5ad43aba4931013e3257f79c1b5925935ff9d"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T125618_formal_training_103_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "56e14bb2c7ca3975e83139f8e26739d587dfbc92c29dbffd5704ac9998c4426e"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T125618_formal_training_103_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "7b01f587bdfb2338cc5ee93dd6dba2010451908eec4dc42e9da43cc5a91a2118"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T125618_formal_training_103_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "87d44da806c5d57e54ccbbe277473d12c69ebf41b10fe7cb69e9349a3f653c5f"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130021_formal_training_103_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "1808c6008861b96255449c8ee1c0fce2fcf78b2c2072f02bc4279c804b6e72bb"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130021_formal_training_103_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "7a8177f0735dde0c6bb48f4adc32998c8aa233cca2f5864387b7502fe0be0e63"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130021_formal_training_103_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "8712a99a0c7608a60dbe2cc8ac8304f80dc35cac66d8259018ab9cd0b530d790"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130426_formal_training_103_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "842739661225db3f681e7be741c46b6f296aadc312af0e19f417455e734300bc"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130426_formal_training_103_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "08d4eee4caf563e1f1ed5293a96b09bedcf71c2776d50f409e1373655cd81a3c"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130426_formal_training_103_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "6e7a910b7fd279ca3912dba9cbaf14d2b31bbd9c59ae481174141b1e74d3be65"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130831_formal_training_104_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "d09f6eafcda972398333cf4476af7d7f2a036e706bfe7840267bc2975ee23bfc"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130831_formal_training_104_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "2ba0f0263f7f77e8bc7bdc49d08b9f9f0fe06f6e8af0de294aed534fe63acbd9"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T130831_formal_training_104_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "f2b95c71ccbe7f5e0c56643a5253b39b4b13ca0a5e6e969ee6cd131ba92f4279"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T131237_formal_training_104_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "70309a56ae247a3bda42713f98bdc224cf89fef34b1d0179826c47c146eb18b2"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T131237_formal_training_104_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "14ec1556a24f1bb7d6a76ac68bbc158d58064f23f6437c03f8cc1ce0684235f4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T131237_formal_training_104_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "eacce9a266fc59b1e6f33444ba81e4c11e39cd385ffcaa024606d516fb086943"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T131642_formal_training_104_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "d22e2e426d4db27cd966761da219ecf15935ad757a2f06ff5eb95d3c744ca649"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T131642_formal_training_104_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "3f599b7d2eda86c1132ef6b1bcb9caae9b64ab6391018cc45c7b7d1ed563a10b"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T131642_formal_training_104_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "be370e9a602df76f53419476d450cd00e0bc88c4e746dadaeb0602f0d715e146"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132047_formal_training_104_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "405b402c1f4d6dc30b3a4e876f71a54c177d0cddc0bb081ef073e52628b30e9b"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132047_formal_training_104_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "78a741794483a0678fe08e0fcbcbdd9b7710e8769c6a147d73d7eb9bb4f65d1e"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132047_formal_training_104_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "2c92e7bfc052346e516b17f7d780d61abfce22e4fb969dbef8ca21cf9a303f78"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132452_formal_training_104_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "40353e0f167596806882c8536b2b1bae86142529eccab271f5b08b21d17619b0"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132452_formal_training_104_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "ae97ee4fff7b555e5742476e4eebd9360b9729ad4d62ecb8f472cdfc028a033e"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132452_formal_training_104_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "f5333dae7a7cf31fe1ae68c15f9127871f689918025bbbb944be01d3a1ba2871"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132923_formal_training_104_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "508028de80b8c4d8f6ab060b81a0e2a1410261eb53e65c5650694438310e1240"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132923_formal_training_104_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "6ebcd41d819da026eb7e0deae2eff27cc42b12a077422e428de4c25daaf132fd"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T132923_formal_training_104_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "8e37813143bdf15786fe2609fda00facec25316f4f6af4dc2c7144f7de793419"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T133329_formal_training_105_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "072c28700adf97399f1e9b885b66e337b97311ce891af501189c6938072e71e4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T133329_formal_training_105_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "47518d55edcdba21216f5506f62e2c4296b1a030a8c16a1f545ad523cfe010fb"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T133329_formal_training_105_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "09dc87d2cdb846985615ef5367753bda52849c3b98c4e4f374ec4eaf8d43192a"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T133737_formal_training_105_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "245dcd4aa449a916680fa7e07b87d525997726f2f8974bedde512c0a13c49f4f"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T133737_formal_training_105_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "7d49b32aa7c8d1429506ed8d7564338693cf8098b7bc2cd720936273c8d44c00"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T133737_formal_training_105_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "e8bf3e12615789a7561b393a5eb021057325f07161942a3a2e440424700da5b4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134143_formal_training_105_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "57563f8d019ca28888e55b5f81fef8f88eeb237acdd8ca5e9c026a41ac6e1a88"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134143_formal_training_105_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "2a9530871dd48e26a9a379e17d551f1ab1defce3c07cd71f25ba34ff2464a0ce"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134143_formal_training_105_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "13d6fd98b45d9defd0365b3ba2127f9bcc7bfa1fc17349cb42fdbc4965478d0b"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134547_formal_training_105_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "d72c965cdac841911daa0afe3339f89e03387a2f07305b7d53d3fca3a8779390"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134547_formal_training_105_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "03e3948df885b095b7d2c7c7e5a7d1a3487cfd233a5dcb66517695d35b3cc076"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134547_formal_training_105_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "fba4798f7c179200016bd66a8b0eb299e1b00b9f62fe48a1c89f8077b48705d2"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134954_formal_training_105_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "314d458fb8ada92d243acd9da648177325237b8df1189772cb74c93b22327a7c"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134954_formal_training_105_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "70940724e6f575888d9272b78142bc04b435942cd6e22c8591393b1563db6bde"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T134954_formal_training_105_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "a68aec2c48e5b7d414d854d075c351ee2630537bec09df543d21c5d0a825b8bc"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T135359_formal_training_105_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "b01cf379ff6d824ee8b8a1dd44c30fb212068633bf4bd2b9903d49f838ccaacb"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T135359_formal_training_105_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "6392ed60b894540f0983a461d7f1b751c605f506524cf8dfb17685dcb8944aba"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T135359_formal_training_105_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "ee0832e3ea87c641720197eb347dcd315a11a83298289494de24f0712a43c474"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T135803_formal_training_106_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "d4de9633dee1888d967de0881dab12f371f0a3bd90b2786f958004b1b9e3fdb7"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T135803_formal_training_106_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "5569aa6db0eed4ee71dbd3137864daff0d6e0f742227ff9379284787ed114268"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T135803_formal_training_106_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "6a5a107f47ed2d4e75fd7ab5a62d0b7a2212221bf220c2bbde4b412cbb1fbe1a"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T140208_formal_training_106_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "e6b7158dc3fe800d3dc9eb8943f43cb649d865c294bcf4f746c6e560aa397d02"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T140208_formal_training_106_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "d0f63a4d8f00484fff0b914016c258425dd69cf12d4c0de379974f5464315ea8"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T140208_formal_training_106_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "fdd3e21c32cb82fb3b97d3f156fb5e7efebbee7c0b81751b3c71c78676d3375f"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T140613_formal_training_106_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "af8316fcde9f8a6f4768020420e419a65c932cb32fad01d5dbee878321e55312"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T140613_formal_training_106_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "27242a523d4111088bf266536e380c4f0ee96a0ae01b8c5cfac695e1584f422c"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T140613_formal_training_106_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "0af1fc9f3f99c65a5dd8f4a8d1a703cb6960151610225364721589dd4e83723c"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141017_formal_training_106_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "895065550821ef581ba37c0f8813720c366c8be84c81fbb184df0932f5cb78ca"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141017_formal_training_106_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "ba48df9b5371131b9108e04d797776d10263a8f309f238b77ce8491f9ef1f9e3"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141017_formal_training_106_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "55eeaf197aec91c47c44ee265906ad029d0734b8845e6f885be69a81fd98c5d4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141421_formal_training_106_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "6767fb411d9c2d612e67f670573f322902e1a1150c56a3c8bd293b1430e419d8"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141421_formal_training_106_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "fefa3a051234bb604d8a876e22e25d8dabf8126a55aa1e915a732a076498d965"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141421_formal_training_106_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "b4354374b90ad61c4f34dc53af71634f90c00164c7739413fd6da6083b487d72"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141826_formal_training_106_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "248eddbc19b4c2205a16dd7887442993f541ef69c1c6a0e3806fee1014f50cb4"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141826_formal_training_106_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "48e402e5f30c3043f3a475c861aa9d50e7e88f46618afb9a7b0bee8189e99c40"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T141826_formal_training_106_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "2ca8c7436b198ebba5ec342fdb45775c3eac7a0f06bd1e00d9dcc789c09c3b13"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T142230_formal_training_107_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "d9b6a135fb1902fa30f83d5af1adc41832bcd638dc280d718655a7f6b7a326e5"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T142230_formal_training_107_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "8c44477df2bb0c209b63d313a180c3881c36d9c7910ee8383de1346871c9935e"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T142230_formal_training_107_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "f616d0428e68ddbd4eb7fae79eb84839ff74a8180bc33b6026c9ed46abce4415"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T142635_formal_training_107_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "4c94872859c5a6a130de04ccbb5ec2e6b646c1ff6212e7537c9c9aaff888e1c5"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T142635_formal_training_107_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "b8c0e36523de1ce8a604e888785475150fb98753ff483ee62b6cdb4f86657973"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T142635_formal_training_107_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "89dff69a69d675749305e4b73c8f5bdcfd87700c2094fd598ac7214e833fdfac"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T143040_formal_training_107_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "54d96864b5ce34272883b2e9fd6746b543380a193d4f5636e4143e1dae15f8c5"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T143040_formal_training_107_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "f8a9ab5844b4f31404c77f489dfee56163686d0d7120d40b546efec4925064f9"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T143040_formal_training_107_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "707f98f9488c7296ae36fbc53e417385baf609831c8a0ba435b6d9d567a12452"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T143656_formal_training_107_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "635ff230042ea0db662697d6282b6715149815b37399485c5da0754dd279290f"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T143656_formal_training_107_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "d2fb3c9eb5a78c6129791cc59bf200096aa93d87994cace80ef12fa7fab7610b"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T143656_formal_training_107_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "1c1a06ebe808889a6d7d284adc29704364b7e19a6e42af18036ec572b45ca65e"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144100_formal_training_107_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "fe3905ff860904a4ac0e615ae7cdfd00f0838ab1fed183d476b7e7b60e168d11"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144100_formal_training_107_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "fef50b09ded50beb9cdb3753002c136255dcef3b0b1031a929d0dfa6e253ec31"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144100_formal_training_107_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "ccfe61dec91a893af03ae2484b5206fc9763a9d0b81a46745dc6d93210c02d46"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144505_formal_training_107_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "58f90454877ec18dd54c77b6f841a3513ac49eb25a34f9d84242fd96184e597a"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144505_formal_training_107_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "d3f27f840f1854b46b77105e6008802ab35c7e2ba6357912a4b127042de29a51"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144505_formal_training_107_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "cafc6b65a0f6c4f214621010adf928e5893febd48234c15e67289efe0ced1272"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144911_formal_training_108_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "33cf9375bddef5dfe154678b735881d14abae6e3911dc7c3332419048de851fb"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144911_formal_training_108_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "60b8ce395b34fe0ac494c6b468be2b32bc1f5240227b49777dfb0040d7d6b754"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T144911_formal_training_108_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "4ef64709e290b4a72b348b8402180318dab2bccc49154d9d262ba014a3cbd610"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T145316_formal_training_108_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "8745c4efdf9e1894d42b3d4ed0ea4744d13ea2a1953398cda3155f5e051ad035"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T145316_formal_training_108_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "96b45ec86d16fd4279afb21e767bf0a5445b1ab91ace1ef1e66a81ed26293650"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T145316_formal_training_108_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "755cda3c7dea16ff121ebcc4ca66cbd50f0ef083b67b405405e88f2bf6f96b2e"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T145721_formal_training_108_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "45bad81fc85282b24c80849224f58d6d902e4c9d43b0b7ab18bb794675d2ac43"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T145721_formal_training_108_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "c43f86345469a2bb36ea815bc6005ffc3b5c1c106057e3590147d22bf6839180"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T145721_formal_training_108_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "96275124f871791b00faccf13e47c64e738ff53908ae0a2b8503e329143bc5a1"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T163232_formal_training_108_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "3fbe5c32152942791da663e6869aee94c7744b3e178bba5b3f8652b16e35aa07"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T163232_formal_training_108_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "e3afbb2c4ad3e24a935e6f25099fa4a1b83e2922044b614f4594e85c55aad381"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T163232_formal_training_108_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "3e68e8c7b150951101930ceeed595e7b264f9549c280ba5b2b34c17c585098bc"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T163638_formal_training_108_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "4844bca9a10784f9d9166bc8da96923ddc5ebe197917c97fbeff01cec53b8ef6"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T163638_formal_training_108_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "4612aeece94603627677b7eb397827fcb62f9c3900a79fcc7b9d4343d38d5405"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T163638_formal_training_108_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "0c162ed43d41c9824f055aae5915461e629b1e2e3faeb090bf68d2150a816007"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164043_formal_training_108_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "c260789951c006d149414286fa853b492fc3b70ac49b3a896c2b59afaccae358"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164043_formal_training_108_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "7d45aecd79e203a7faa52c018c35889d995d6c57a84ec10c76483368f0a2f957"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164043_formal_training_108_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "56c2ed1d240169e15a0167626f927a95d631a637d98de7c0e4348e5cf1ebfcfb"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164448_formal_training_109_fmaqs_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "ed93745e735d9a932e7317ff3de3644697f3942b6e4f09386f6808daca070cef"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164448_formal_training_109_fmaqs_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "a1a355d9722b50c8fea25c17caf9831f979af09608d6b051fb54fb3f4f196f17"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164448_formal_training_109_fmaqs_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "8e8559912ca3606ab8d2dc27e869bab672daa5433b3f6b7ba733ec639ba659f0"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164852_formal_training_109_matched_fedavg_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "2fa5e69b89a16ef2d89d6584993cf9ecbf5f932701d4466c0085486ba4cae5e2"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164852_formal_training_109_matched_fedavg_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "561df224578ca144d44d0e668c177974805bc3e5b0257c46f978aca726273aa9"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T164852_formal_training_109_matched_fedavg_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "55216d8e5074b9061718d3aa342846db43ff64f1e66fdbc26406a076d01560e5"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T165829_formal_training_109_local_rl_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "6413ef88044e68a43525832caa26779b27548471e21d04e68fdbf9e2b5076a15"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T165829_formal_training_109_local_rl_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "bbf2dafcd035cac444e52e52e96ab5437d025b070dd619be802644c2cf628960"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T165829_formal_training_109_local_rl_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "d059514fcf848fc628f3c6136d87572b515580d5ab869c874158ab2736ee636e"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T170232_formal_training_109_local_rl_no_algorithm_shield_resource_fair/pi4b/events.jsonl",
+        "sha256": "8f07f3cd14655c39c004882ba3f6c2e4e3d955c0405a95b4f839fc16bb72400e"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T170232_formal_training_109_local_rl_no_algorithm_shield_resource_fair/pi4b8g/events.jsonl",
+        "sha256": "5c20ba42b2097e4d6d59e34705cb333e45e53786d37a7156500fca28fd455c4b"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T170232_formal_training_109_local_rl_no_algorithm_shield_resource_fair/pi5/events.jsonl",
+        "sha256": "ba9402f2cf24f757446843536803b0b96f7f06e39c30101fa7dc06b76950e7a9"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T170636_formal_training_109_fmaqs_shield_resource_no_history/pi4b/events.jsonl",
+        "sha256": "86ab1d37daea10d5409368a1352fb46a5d6fb45ae28846c7fc76c3432f3d8574"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T170636_formal_training_109_fmaqs_shield_resource_no_history/pi4b8g/events.jsonl",
+        "sha256": "71dc91afef2c8f4cacec7d420b37f78f6b05533fe717290ea2428cd1f9100bd3"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T170636_formal_training_109_fmaqs_shield_resource_no_history/pi5/events.jsonl",
+        "sha256": "1d6203d94b54e6f410f26473b98349caaff31ed44b9fe75e5fbf4bccb9a28e5d"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T171040_formal_training_109_fmaqs_shield_uniform/pi4b/events.jsonl",
+        "sha256": "4cbf38afe452d7469775ab675311bef9abf8dd940849700c4f3db14fd7426081"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T171040_formal_training_109_fmaqs_shield_uniform/pi4b8g/events.jsonl",
+        "sha256": "4637c06e81369216d04b09540e7d1293f70e8dd812aecaaebdb8215af531ef85"
+      },
+      {
+        "local_project_relative_path": "runs/20261204T171040_formal_training_109_fmaqs_shield_uniform/pi5/events.jsonl",
+        "sha256": "e47447b251ed2ce0986d25155f69f03fc02d4b7ddebd41041393f8b316aaf47b"
+      }
+    ]
+  },
+  "physical_dispositions.json": {
+    "classification": "measured formal resource trial dispositions",
+    "units": "trial counts, J, \u00b0C, sample counts",
+    "scope": "Nine registered exclusions and six discontinued runs. Missing complete energy remains null. Original outcome and approval hashes, where present.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b_recomputed.json",
+        "sha256": "edcbd129825e25d22ef3ef548711950072d86f7121b59f0dc283459253aab63c"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b8g_recomputed.json",
+        "sha256": "74ce28c9f61c44e6c70501d7c1cf8d440d3410bc8dce56fcbf9ae90e92e9c07d"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi5_recomputed.json",
+        "sha256": "5a74502178636e03648419e2a5f5f2733a2e0ea43f02138308d1aeadf101700e"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi5_slot29_approval.json",
+        "sha256": "467f2806ecd247505848ee6623e75fcddbcaceb582113d253d66c8ed7f3bf537"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi5_slot173_approval.json",
+        "sha256": "e0810a17f26acd2bb7eafc08a0edc6ce882b0a45942d849b84fa7009d4242597"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi5_slot174_approval.json",
+        "sha256": "5843475356f1d5f8e0917a287f3ea144e072e3a6a83f0839b0537260fc5b24cc"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi4b_slot02_approval.json",
+        "sha256": "f5598c2803c8defd722f909c41e26f549d97051a2ec9c85016bcff079b0e3c03"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi4b_slot03_disposition.json",
+        "sha256": "b177ee799a613d582a4c8b07dac3f31932bb249800721003c78c2dbd817aab3c"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi4b_slot84_approval.json",
+        "sha256": "de70f9601d0e68062a6bd8ce83fb8e516c996f57aa9481e66edb6c40376f8a5b"
+      }
+    ]
+  },
+  "physical_action_counts.csv": {
+    "classification": "measured formal resource experiment",
+    "units": "window counts",
+    "scope": "Executed counts come from scored windows; shield counters include warm-up. No thermal-direction inference from missing logs.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b_recomputed.json",
+        "sha256": "edcbd129825e25d22ef3ef548711950072d86f7121b59f0dc283459253aab63c"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b8g_recomputed.json",
+        "sha256": "74ce28c9f61c44e6c70501d7c1cf8d440d3410bc8dce56fcbf9ae90e92e9c07d"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi5_recomputed.json",
+        "sha256": "5a74502178636e03648419e2a5f5f2733a2e0ea43f02138308d1aeadf101700e"
+      }
+    ]
+  },
+  "physical_feedback_audit.csv": {
+    "classification": "measured formal resource experiment",
+    "units": "logical window indices and counts",
+    "scope": "Evaluation remains frozen. Per-trial board log digest is pinned by the position result.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b_recomputed.json",
+        "sha256": "edcbd129825e25d22ef3ef548711950072d86f7121b59f0dc283459253aab63c"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b8g_recomputed.json",
+        "sha256": "74ce28c9f61c44e6c70501d7c1cf8d440d3410bc8dce56fcbf9ae90e92e9c07d"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi5_recomputed.json",
+        "sha256": "5a74502178636e03648419e2a5f5f2733a2e0ea43f02138308d1aeadf101700e"
+      }
+    ]
+  },
+  "offline_detection_rows.csv.gz": {
+    "classification": "whole-view offline detector inference",
+    "units": "row counts, label codes, score fractions",
+    "scope": "162,823 derived rows. Labels are 0 normal, 1 attack, -1 unknown. Four classifier scores per prefix; row and view codes replace original capture keys.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/whole_detector_predictions.npz",
+        "sha256": "9c8af948bf909c1c8f6fde478e7c7adf8f729d59714be50fa4c033cbc4995ef6"
+      },
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/full_offline_static_detection.json",
+        "sha256": "1cf988df674c1ac139d4a78f3da1843942f40bbe8b7ec115169878e39faf1424"
+      },
+      {
+        "local_project_relative_path": "evidence/gotham_formal_whole_view_plan.json",
+        "sha256": "b7f050a468854894489708db54a1d389c756829ec2089a467e23d7875d15162c"
+      },
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/dual_copy_sha256.json",
+        "sha256": "720c7b2b6cc44e47474a112286e1968a89dee352d9fa64b5b9d32fd3cc4d027a"
+      }
+    ]
+  },
+  "simulation_full_records.json": {
+    "classification": "full-case policy simulation",
+    "units": "score fractions, estimated J, admission and action counts",
+    "scope": "All 729 records. Modeled joules use a resource proxy and do not have an independent physical meter.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/full_case_policy_simulation.jsonl",
+        "sha256": "9f206e266876bfd9d39de06d223eaf01c6107a53766fb81f7981bda0995c33b2"
+      }
+    ]
+  },
+  "federated_rounds.json": {
+    "classification": "measured formal training",
+    "units": "counts, application bytes, normalized scores and SHA-256",
+    "scope": "36 federated training groups with two rounds each. Model deltas represented by hashes and counts.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/compact_mechanism_results.json",
+        "sha256": "9139079c5ada4e50dd889ff91e874b7006bc666e7fe9c9d087258beb27315298"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_training_control_audit.json",
+        "sha256": "3eec67c19b733e91ac0f97d8232a7086fce4178b22f8d9d397d9514410d51aa9"
+      }
+    ]
+  },
+  "modeled_dropout_records.json": {
+    "classification": "modeled diagnostic",
+    "units": "round index, counts and booleans",
+    "scope": "Scripted omission outcomes from sealed evidence. No actual outage data.",
+    "sources": [
+      {
+        "local_project_relative_path": "runs/compact_mechanism_results.json",
+        "sha256": "9139079c5ada4e50dd889ff91e874b7006bc666e7fe9c9d087258beb27315298"
+      }
+    ]
+  },
+  "hardware_and_action_costs.json": {
+    "classification": "hardware identities at model-class level and development calibration applied to formal configurations",
+    "units": "GB, J per nominal window, ms, \u00b0C, fractions, counts",
+    "scope": "No direct measurement of other boards\u2019 concurrent energy. Hardware serials and live network configuration are excluded.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/compact_release_gate_resource_binding.json",
+        "sha256": "e034cfbdf481642457505aa5534eef028b7170161e01731500a3dc84f80ba49d"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_benign_pi4b_resource.json",
+        "sha256": "c9573734cb0256d8d6c3706f5b0f1ee41e626368e822b11bedc9e9b1a7a55f3d"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_benign_pi4b8g_resource.json",
+        "sha256": "05cadb6d7522b918c05f36d4473cf54c45b67e93d5569c2e9ff016df837fffd3"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_benign_pi5_resource.json",
+        "sha256": "10e69a94dd28874d9f4c307090db1a2978fa6dcfd43728951af6eac4a25e0194"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_merlin_pi4b_resource.json",
+        "sha256": "70b7d3367b430e196a728fc1bbafee51f5959bd9737d01d7fde17042b742ebe7"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_merlin_pi4b8g_resource.json",
+        "sha256": "4cabf1cd4fda3ed86f3871b4ae5078f251e9bcb82c3109bf902ebec4477b4f06"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_merlin_pi5_resource.json",
+        "sha256": "0cec622caa136c884eed4cfb4246b2807e2bfcd89a981b01a56f21eecbb1ae71"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_mirai-infection_pi4b_resource.json",
+        "sha256": "70b7d3367b430e196a728fc1bbafee51f5959bd9737d01d7fde17042b742ebe7"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_mirai-infection_pi4b8g_resource.json",
+        "sha256": "4cabf1cd4fda3ed86f3871b4ae5078f251e9bcb82c3109bf902ebec4477b4f06"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_mirai-infection_pi5_resource.json",
+        "sha256": "0cec622caa136c884eed4cfb4246b2807e2bfcd89a981b01a56f21eecbb1ae71"
+      },
+      {
+        "local_project_relative_path": "evidence/thermal_domain.md",
+        "sha256": "f1673ef2e3810a319dce82a9b98a200bfaeba2af8f85dc0a8c20578942797729"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_release_gate_thermal_scope.json",
+        "sha256": "0dbef0daea656c2d5743524d8a93222ae5920c04c53402b91585c5f2a244b3e1"
+      },
+      {
+        "local_project_relative_path": "evidence/PI5_THERMAL_CANDIDATE_OFFLINE_EVALUATION_20261205.md",
+        "sha256": "47c95039aaf2e7b4cbf5642ea2afd263666f7e3afcfe84517d7817f89ec26eda"
+      },
+      {
+        "local_project_relative_path": "evidence/TDSC-REL-20261207-0734.json",
+        "sha256": "fc1dc1e852b4682f27a14c6ae8f36492de68b6e41e3cdca2dae4ab53ec2313ab"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi4b_timing.json",
+        "sha256": "0e6f4ca156130c875cdf1e3b58b87c3e396affd22683ce9bf5120caf0d199dfc"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi4b8g_timing.json",
+        "sha256": "261c5113449718f7cc26bfdd5ecaded4d69eec4130a4f1bbd4d93851d86ead8a"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi5_timing.json",
+        "sha256": "7b8557058bb0167b92988831114a98199d08665e25f007137a8e6c3d422d32d2"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi4b8g_live_boots_20261206T183241.json",
+        "sha256": "f4a3566db21c7dcf6559350470f9b162ed0486bd04779221a5a7e784aba3e41d"
+      },
+      {
+        "local_project_relative_path": "evidence/pi4b_thermal_frozen.json",
+        "sha256": "6d0cc2e4867e5fda05aa44f5917355b0d0fe2545382cc0089b12075dd1004618"
+      },
+      {
+        "local_project_relative_path": "evidence/pi4b8g_thermal_frozen.json",
+        "sha256": "22e307261c972a70dcce2c57f4763d915ef52e9ab530098c8ceeaf0888423017"
+      },
+      {
+        "local_project_relative_path": "evidence/pi5_new_pool_thermal_frozen.json",
+        "sha256": "dce4d8a0abe91748abb65a1199978ab946d05dfa403d028898c288c6ba9f1dfa"
+      }
+    ]
+  },
+  "pi5_thermal_candidate_diagnostics.csv": {
+    "classification": "development trajectory comparisons",
+    "units": "\u00b0C and counts",
+    "scope": "Four prediction alternatives assessed on one development verification trajectory. The later independent validation failure stays separate.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/thermal_domain.md",
+        "sha256": "f1673ef2e3810a319dce82a9b98a200bfaeba2af8f85dc0a8c20578942797729"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_release_gate_thermal_scope.json",
+        "sha256": "0dbef0daea656c2d5743524d8a93222ae5920c04c53402b91585c5f2a244b3e1"
+      },
+      {
+        "local_project_relative_path": "evidence/PI5_THERMAL_CANDIDATE_OFFLINE_EVALUATION_20261205.md",
+        "sha256": "47c95039aaf2e7b4cbf5642ea2afd263666f7e3afcfe84517d7817f89ec26eda"
+      }
+    ]
+  },
+  "data_provenance.json": {
+    "classification": "dataset provenance and exposure audit",
+    "units": "counts, coverage fractions, SHA-256",
+    "scope": "Three Gotham acquisitions only; source files and label identities remain in the lab. Absent training history does not clear previous holdouts.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/formal_data_release.json",
+        "sha256": "9290ca9dd0d9717e726c40c5d25e325d16dd49591433049ce61462b49432875c"
+      },
+      {
+        "local_project_relative_path": "evidence/gotham_approved_case_enrollment.json",
+        "sha256": "614c84a2b8e8e77e70f2aba6903786513d4bf0ea85cd48d0058bbb1de66debcc"
+      },
+      {
+        "local_project_relative_path": "evidence/gotham_source_catalog.json",
+        "sha256": "bb511475e7209b14407bfc024a20da78614cecb997bd976c1690be80a9923105"
+      },
+      {
+        "local_project_relative_path": "evidence/gotham_formal_whole_view_plan.json",
+        "sha256": "b7f050a468854894489708db54a1d389c756829ec2089a467e23d7875d15162c"
+      },
+      {
+        "local_project_relative_path": "evidence/formal_training_protocol.json",
+        "sha256": "005b3c5d4c449de2f96dfab2d51cd84fcc452f3a24faba53bc1168bc0291c195"
+      },
+      {
+        "local_project_relative_path": "../formal_readiness_20261203/evidence/data_split_manifest.json",
+        "sha256": "cd72512d99e334ba25ad6bb84a4b553640e77c55a3e926f78b0efcc9bdad9ee9"
+      }
+    ]
+  },
+  "code/training/controller.py": {
+    "classification": "offline implementation source",
+    "units": "Python implementation",
+    "scope": "Unmodified, selected scientific core or numerical statistics.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_train/controller.py",
+        "sha256": "b1cc3f18eeb27915de5d2febf8dca320b4b00d0767dc9d3768045967f892c0f4"
+      }
+    ]
+  },
+  "code/training/engine.py": {
+    "classification": "offline implementation source",
+    "units": "Python implementation",
+    "scope": "Unmodified, selected scientific core or numerical statistics.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_train/engine.py",
+        "sha256": "d7a264cb9dcde5b70cfef16c79a064063d795ccec5bb08c598220629d95357c3"
+      }
+    ]
+  },
+  "code/training/detectors.py": {
+    "classification": "offline implementation source",
+    "units": "Python implementation",
+    "scope": "Unmodified, selected scientific core or numerical statistics.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_train/detectors.py",
+        "sha256": "dc99a27672ed8126f721885140a2f6bbd75c670cfef9c9a716ba02c3d89a6d88"
+      }
+    ]
+  },
+  "code/training/resource_budget.py": {
+    "classification": "offline implementation source",
+    "units": "Python implementation",
+    "scope": "Unmodified, selected scientific core or numerical statistics.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_train/resource_budget.py",
+        "sha256": "41d85c3afcb4900a2205f3194979572364d54c1c9a540edc305e2e8d5ad98ca1"
+      }
+    ]
+  },
+  "code/training/federation.py": {
+    "classification": "offline implementation source",
+    "units": "Python implementation",
+    "scope": "Unmodified, selected scientific core or numerical statistics.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_train/federation.py",
+        "sha256": "0e218b2df7ba1d5ed65e0a9471246c6ec8f7f2e52a60beb93719ac571adec3b2"
+      }
+    ]
+  },
+  "code/frozen_policy/controller.py": {
+    "classification": "offline implementation source",
+    "units": "Python implementation",
+    "scope": "Unmodified, selected scientific core or numerical statistics.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_compact/controller.py",
+        "sha256": "b1cc3f18eeb27915de5d2febf8dca320b4b00d0767dc9d3768045967f892c0f4"
+      }
+    ]
+  },
+  "code/frozen_policy/engine.py": {
+    "classification": "offline implementation source",
+    "units": "Python implementation",
+    "scope": "Unmodified, selected scientific core or numerical statistics.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_compact/engine.py",
+        "sha256": "b1fe4a33b4dcf2744d89f536b225ab7f05720610a24e1d2b2611596b00d6e999"
+      }
+    ]
+  },
+  "code/frozen_policy/detectors.py": {
+    "classification": "offline implementation source",
+    "units": "Python implementation",
+    "scope": "Unmodified, selected scientific core or numerical statistics.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_compact/detectors.py",
+        "sha256": "dc99a27672ed8126f721885140a2f6bbd75c670cfef9c9a716ba02c3d89a6d88"
+      }
+    ]
+  },
+  "code/frozen_policy/frozen_critic.py": {
+    "classification": "offline implementation source",
+    "units": "Python implementation",
+    "scope": "Unmodified, selected scientific core or numerical statistics.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_compact/frozen_critic.py",
+        "sha256": "8a5d717e571deed5618ffd24d8427d75827362d3cc9edd9fa190706572ea9f85"
+      }
+    ]
+  },
+  "code/frozen_policy/methods.py": {
+    "classification": "offline implementation source",
+    "units": "Python implementation",
+    "scope": "Unmodified, selected scientific core or numerical statistics.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_compact/methods.py",
+        "sha256": "d91654fa1ee315c078893fc8061b9c506e78b7d5b913d458234ddb3e50b6afcf"
+      }
+    ]
+  },
+  "code/frozen_policy/resource_budget.py": {
+    "classification": "offline implementation source",
+    "units": "Python implementation",
+    "scope": "Unmodified, selected scientific core or numerical statistics.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_compact/resource_budget.py",
+        "sha256": "41d85c3afcb4900a2205f3194979572364d54c1c9a540edc305e2e8d5ad98ca1"
+      }
+    ]
+  },
+  "code/frozen_policy/federation.py": {
+    "classification": "offline implementation source",
+    "units": "Python implementation",
+    "scope": "Unmodified, selected scientific core or numerical statistics.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_compact/federation.py",
+        "sha256": "0e218b2df7ba1d5ed65e0a9471246c6ec8f7f2e52a60beb93719ac571adec3b2"
+      }
+    ]
+  },
+  "code/statistics/formal_paired_statistics.py": {
+    "classification": "offline implementation source",
+    "units": "Python implementation",
+    "scope": "Unmodified, selected scientific core or numerical statistics.",
+    "sources": [
+      {
+        "local_project_relative_path": "postprocessing/formal_paired_statistics.py",
+        "sha256": "db8bdbf1fd8a0565e258482168dd87da344d4220d31b23939e9eb1e85fc9c449"
+      }
+    ]
+  },
+  "operational_source_index.json": {
+    "classification": "existing frozen experiment source provenance",
+    "units": "SHA-256",
+    "scope": "Source location references only for field orchestration, traffic handling and gated experiments. The runnable entry in this distribution is the offline verifier.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/formal_compact_protocol.json",
+        "sha256": "a49c1d44201a2e8072786e2eab7ac7832c5f4401afe2f3186a13b19dbf3152c6"
+      },
+      {
+        "local_project_relative_path": "evidence/formal_training_protocol.json",
+        "sha256": "005b3c5d4c449de2f96dfab2d51cd84fcc452f3a24faba53bc1168bc0291c195"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_position_operating_rules.json",
+        "sha256": "9d7ab0bcff759366a325945f07af1e2293e752bfafa7e272db3f3257eb7b5973"
+      },
+      {
+        "local_project_relative_path": "runtime_compact/closed_loop_runtime.py",
+        "sha256": "5d65d2d8787338a48cf4c43139ce50d972e259a733133894f8e908f7c39c9a10"
+      },
+      {
+        "local_project_relative_path": "runtime_train/closed_loop_runtime.py",
+        "sha256": "a07f96ab641b2fe58e6269a21c2feef2ad3e17352d8f4903b9c9752a627281dd"
+      },
+      {
+        "local_project_relative_path": "runtime/wifi_methods.py",
+        "sha256": "614b05fa95e9ec5848dc4c8bf87a3467d200384e420e8a2007fdf4f8813dd033"
+      },
+      {
+        "local_project_relative_path": "run_compact_offline.py",
+        "sha256": "4361a0046b1811d1f4511bad27a7b108ac772d4246ecf50d29b3db17f43a559b"
+      },
+      {
+        "local_project_relative_path": "run_compact_resource_batch.py",
+        "sha256": "8b347445433c92efa094df697e4121b7fcea64c77889ff3e3b40f183710ef17a"
+      },
+      {
+        "local_project_relative_path": "run_registered_training_batch.sh",
+        "sha256": "6bcf40a2cbfa9e9e64f66be6e83e71680a6cd9f8a98febcd10c97720368285c7"
+      },
+      {
+        "local_project_relative_path": "verify_compact_prescore.py",
+        "sha256": "9b7ecddb59202b23c7ae32bb7b700f2d4e3deddcb62eea3a0bc8cf05664c34cf"
+      },
+      {
+        "local_project_relative_path": "audit_registered_training.py",
+        "sha256": "3fc083a8762e88d57e5697d8e7048f0c4a348a343957def39c579fbea4daca05"
+      },
+      {
+        "local_project_relative_path": "compact_position_audit.py",
+        "sha256": "fcc981782799c624fc564e573d8a930cb1b350b108f97cf43cd8e2bcf895f0f8"
+      },
+      {
+        "local_project_relative_path": "run_compact_mechanisms.py",
+        "sha256": "2487964dfdeb036db6a0a53f4dd80b2197e475fbc40b97f83db8bc225c90a555"
+      },
+      {
+        "local_project_relative_path": "prepare_compact_workers.py",
+        "sha256": "f78b103755c774a0692c3329aa0be209b676b6fe311e3933cb8d5d4f4394d47b"
+      }
+    ]
+  },
+  "code/training/methods.py": {
+    "classification": "offline algorithm implementation",
+    "units": "Python source",
+    "scope": "Unmodified locally archived implementation. Feature parser reads bytes as input and does not transmit them.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_train/methods.py",
+        "sha256": "d91654fa1ee315c078893fc8061b9c506e78b7d5b913d458234ddb3e50b6afcf"
+      }
+    ]
+  },
+  "code/training_pi4b/controller.py": {
+    "classification": "offline algorithm implementation",
+    "units": "Python source",
+    "scope": "Unmodified locally archived implementation. Feature parser reads bytes as input and does not transmit them.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_train_pi4b_v2/controller.py",
+        "sha256": "aad48dd61389573cc4974eab30e539e8c349c5596ba0e0ccad28a2753eb514d1"
+      }
+    ]
+  },
+  "code/training_pi4b/methods.py": {
+    "classification": "offline algorithm implementation",
+    "units": "Python source",
+    "scope": "Unmodified locally archived implementation. Feature parser reads bytes as input and does not transmit them.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_train_pi4b_v2/methods.py",
+        "sha256": "d91654fa1ee315c078893fc8061b9c506e78b7d5b913d458234ddb3e50b6afcf"
+      }
+    ]
+  },
+  "code/training_pi4b/engine.py": {
+    "classification": "offline algorithm implementation",
+    "units": "Python source",
+    "scope": "Unmodified locally archived implementation. Feature parser reads bytes as input and does not transmit them.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_train_pi4b_v2/engine.py",
+        "sha256": "d124721d794aa5a27797fbb38f6ee32d417d65f06fd08c48cef47f2899e7e5f8"
+      }
+    ]
+  },
+  "code/training_pi4b/federation.py": {
+    "classification": "offline algorithm implementation",
+    "units": "Python source",
+    "scope": "Unmodified locally archived implementation. Feature parser reads bytes as input and does not transmit them.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_train_pi4b_v2/federation.py",
+        "sha256": "0e218b2df7ba1d5ed65e0a9471246c6ec8f7f2e52a60beb93719ac571adec3b2"
+      }
+    ]
+  },
+  "code/training_pi4b/resource_budget.py": {
+    "classification": "offline algorithm implementation",
+    "units": "Python source",
+    "scope": "Unmodified locally archived implementation. Feature parser reads bytes as input and does not transmit them.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_train_pi4b_v2/resource_budget.py",
+        "sha256": "41d85c3afcb4900a2205f3194979572364d54c1c9a540edc305e2e8d5ad98ca1"
+      }
+    ]
+  },
+  "code/training_pi4b/detectors.py": {
+    "classification": "offline algorithm implementation",
+    "units": "Python source",
+    "scope": "Unmodified locally archived implementation. Feature parser reads bytes as input and does not transmit them.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_train_pi4b_v2/detectors.py",
+        "sha256": "dc99a27672ed8126f721885140a2f6bbd75c670cfef9c9a716ba02c3d89a6d88"
+      }
+    ]
+  },
+  "code/frozen_policy/features.py": {
+    "classification": "offline algorithm implementation",
+    "units": "Python source",
+    "scope": "Unmodified locally archived implementation. Feature parser reads bytes as input and does not transmit them.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_compact/features.py",
+        "sha256": "79581ce7fcd79992f6421447b2c7ffda75fda90ff4393f7a296c2978c14d2b69"
+      }
+    ]
+  },
+  "code/frozen_policy/prefix_features.py": {
+    "classification": "offline algorithm implementation",
+    "units": "Python source",
+    "scope": "Unmodified locally archived implementation. Feature parser reads bytes as input and does not transmit them.",
+    "sources": [
+      {
+        "local_project_relative_path": "runtime_compact/prefix_features.py",
+        "sha256": "ccb783f24f715b6836ac594357827257aba025da03900f9e6789d85a4731042d"
+      }
+    ]
+  },
+  "device_deployed_module_hashes.json": {
+    "classification": "deployment provenance",
+    "units": "SHA-256",
+    "scope": "Registered deployed source digests by board. Board-specific code that differs from the supplied core source retains its own digest.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/compact_pi4b_deployment.json",
+        "sha256": "581ff6561ffeda731b8475f56b4093e1b433985dc4c47229d718f58028e7da61"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi4b8g_deployment.json",
+        "sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi5_deployment.json",
+        "sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7"
+      }
+    ]
+  },
+  "code_and_repository_verification.json": {
+    "classification": "code and provenance verification",
+    "units": "Python dependencies and SHA-256",
+    "scope": "No confirmed author repository or commit. The sealed source and verified result files identify the tested implementation.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/compact_pi4b_deployment.json",
+        "sha256": "581ff6561ffeda731b8475f56b4093e1b433985dc4c47229d718f58028e7da61"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi4b8g_deployment.json",
+        "sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi5_deployment.json",
+        "sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7"
+      }
+    ]
+  },
+  "missing_and_limited_evidence.json": {
+    "classification": "availability and interpretation audit",
+    "units": "scope-dependent",
+    "scope": "Unknowns and restricted local assets are distinct from numerical zero.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/formal_compact_joint_verification_20261207.json",
+        "sha256": "651390a5947256452f3fcd22ec94abb1ea04f0a94d12154bc200814544ce6630"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_position_operating_rules.json",
+        "sha256": "9d7ab0bcff759366a325945f07af1e2293e752bfafa7e272db3f3257eb7b5973"
+      },
+      {
+        "local_project_relative_path": "runs/compact_mechanism_results.json",
+        "sha256": "9139079c5ada4e50dd889ff91e874b7006bc666e7fe9c9d087258beb27315298"
+      },
+      {
+        "local_project_relative_path": "evidence/PI5_THERMAL_CANDIDATE_OFFLINE_EVALUATION_20261205.md",
+        "sha256": "47c95039aaf2e7b4cbf5642ea2afd263666f7e3afcfe84517d7817f89ec26eda"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi4b_deployment.json",
+        "sha256": "581ff6561ffeda731b8475f56b4093e1b433985dc4c47229d718f58028e7da61"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi4b8g_deployment.json",
+        "sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi5_deployment.json",
+        "sha256": "5e5913af9ec8957c7775171db2d3feecbebb7768d10605bbb36fdb805f4db3c7"
+      }
+    ]
+  },
+  "README.md": {
+    "classification": "research support",
+    "units": "see data dictionary and underlying units",
+    "scope": "Evidence and field guide.",
+    "sources": [
+      {
+        "local_project_relative_path": "evidence/formal_compact_protocol.json",
+        "sha256": "a49c1d44201a2e8072786e2eab7ac7832c5f4401afe2f3186a13b19dbf3152c6"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_position_operating_rules.json",
+        "sha256": "9d7ab0bcff759366a325945f07af1e2293e752bfafa7e272db3f3257eb7b5973"
+      },
+      {
+        "local_project_relative_path": "evidence/formal_training_protocol.json",
+        "sha256": "005b3c5d4c449de2f96dfab2d51cd84fcc452f3a24faba53bc1168bc0291c195"
+      },
+      {
+        "local_project_relative_path": "evidence/COMPACT_FORMAL_RECOVERY_APPROVAL.md",
+        "sha256": "491439e3f4b1d50681faeea0712993d9c2ba28de875fcfcc6d502b290adc9db7"
+      },
+      {
+        "local_project_relative_path": "runs/formal_compact_paired_statistics.json",
+        "sha256": "d231e0220de0675ceb09dc397969343f9fa3d9a5c9614494147d1182cbd6b235"
+      },
+      {
+        "local_project_relative_path": "evidence/formal_compact_joint_verification_20261207.json",
+        "sha256": "651390a5947256452f3fcd22ec94abb1ea04f0a94d12154bc200814544ce6630"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_training_control_audit.json",
+        "sha256": "3eec67c19b733e91ac0f97d8232a7086fce4178b22f8d9d397d9514410d51aa9"
+      },
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/full_offline_static_detection.json",
+        "sha256": "1cf988df674c1ac139d4a78f3da1843942f40bbe8b7ec115169878e39faf1424"
+      },
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/full_case_policy_simulation.jsonl",
+        "sha256": "9f206e266876bfd9d39de06d223eaf01c6107a53766fb81f7981bda0995c33b2"
+      }
+    ]
+  },
+  "verify_full.py": {
+    "classification": "research support",
+    "units": "see data dictionary and underlying units",
+    "scope": "Standalone numeric integrity and reproducibility check.",
+    "sources": [
+      {
+        "local_project_relative_path": "manuscript_rebuild/submission_20261207_r2/reproduction/verify.py",
+        "sha256": "c145c1c2eea2fcc02bb2fd5ebf2e4c50f5392dd977eab1c730e39322eeb35340"
+      },
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/whole_detector_predictions.npz",
+        "sha256": "9c8af948bf909c1c8f6fde478e7c7adf8f729d59714be50fa4c033cbc4995ef6"
+      },
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/full_offline_static_detection.json",
+        "sha256": "1cf988df674c1ac139d4a78f3da1843942f40bbe8b7ec115169878e39faf1424"
+      },
+      {
+        "local_project_relative_path": "evidence/gotham_formal_whole_view_plan.json",
+        "sha256": "b7f050a468854894489708db54a1d389c756829ec2089a467e23d7875d15162c"
+      },
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/dual_copy_sha256.json",
+        "sha256": "720c7b2b6cc44e47474a112286e1968a89dee352d9fa64b5b9d32fd3cc4d027a"
+      },
+      {
+        "local_project_relative_path": "runs/formal_compact_offline/full_case_policy_simulation.jsonl",
+        "sha256": "9f206e266876bfd9d39de06d223eaf01c6107a53766fb81f7981bda0995c33b2"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_training_control_audit.json",
+        "sha256": "3eec67c19b733e91ac0f97d8232a7086fce4178b22f8d9d397d9514410d51aa9"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_release_gate_model_and_controller.json",
+        "sha256": "9b801961bf2b513c353c2916745e0cf46d2b42a0fb591d36a1a36f2995488719"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b_recomputed.json",
+        "sha256": "edcbd129825e25d22ef3ef548711950072d86f7121b59f0dc283459253aab63c"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi4b8g_recomputed.json",
+        "sha256": "74ce28c9f61c44e6c70501d7c1cf8d440d3410bc8dce56fcbf9ae90e92e9c07d"
+      },
+      {
+        "local_project_relative_path": "runs/compact_resource_pi5_recomputed.json",
+        "sha256": "5a74502178636e03648419e2a5f5f2733a2e0ea43f02138308d1aeadf101700e"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi5_slot29_approval.json",
+        "sha256": "467f2806ecd247505848ee6623e75fcddbcaceb582113d253d66c8ed7f3bf537"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi5_slot173_approval.json",
+        "sha256": "e0810a17f26acd2bb7eafc08a0edc6ce882b0a45942d849b84fa7009d4242597"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi5_slot174_approval.json",
+        "sha256": "5843475356f1d5f8e0917a287f3ea144e072e3a6a83f0839b0537260fc5b24cc"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi4b_slot02_approval.json",
+        "sha256": "f5598c2803c8defd722f909c41e26f549d97051a2ec9c85016bcff079b0e3c03"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi4b_slot03_disposition.json",
+        "sha256": "b177ee799a613d582a4c8b07dac3f31932bb249800721003c78c2dbd817aab3c"
+      },
+      {
+        "local_project_relative_path": "evidence/compact_pi4b_slot84_approval.json",
+        "sha256": "de70f9601d0e68062a6bd8ce83fb8e516c996f57aa9481e66edb6c40376f8a5b"
+      }
+    ]
+  }
+}

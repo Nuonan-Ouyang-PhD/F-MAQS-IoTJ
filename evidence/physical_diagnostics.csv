@@ -1,0 +1,4 @@
+board,packets,packet_over_25ms,scored_windows,controller_over_2ms,switches_inside_scored_block,windows,any_action_masked,empty_mask,confidence_fallback_recorded,fallback_changed_action,unmasked_q_argmax_removed,shield_method_windows,median_episode_p99_ms,max_episode_p99_ms,max_controller_ms
+pi4b,1941824,628,32451,0,610,36831,0,0,0,0,0,21423,7.479375310000002,25.94110407,1.725157
+pi4b8g,1941824,658,32451,0,623,36831,0,0,0,0,0,21423,7.59369857,26.37678959,1.979931
+pi5,1941824,0,32451,0,691,36831,0,0,0,0,0,21423,1.7103038100000036,4.8327395200000005,0.526033

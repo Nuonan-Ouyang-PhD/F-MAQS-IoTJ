@@ -1,0 +1,53 @@
+{
+  "pi4b": {
+    "closed_loop_runtime.py": "b156bcc2fd0f8883c2eba7272c5717e1ce2d27ec8e7b97befefcac332e527063",
+    "pipeline_worker.py": "9b8e9e518cb3af1c060f3966b0b9930ad12c49e1c9e22efddcf1f02cb719ffc8",
+    "capture.py": "1f7f5344e355b61d9211be4b184b62a6db145e6abd1a6d0c4b0cd3334cf2c606",
+    "features.py": "79581ce7fcd79992f6421447b2c7ffda75fda90ff4393f7a296c2978c14d2b69",
+    "prefix_features.py": "ccb783f24f715b6836ac594357827257aba025da03900f9e6789d85a4731042d",
+    "detectors.py": "dc99a27672ed8126f721885140a2f6bbd75c670cfef9c9a716ba02c3d89a6d88",
+    "controller.py": "9145d291e9f55775bbe20e4789f1fdde998cb18662679d08cd92db5ca7865da7",
+    "engine.py": "aeac41441bda03c400787aa3c4924cf7380b9fb633dc3b816f9ba888f8a94c1d",
+    "methods.py": "d91654fa1ee315c078893fc8061b9c506e78b7d5b913d458234ddb3e50b6afcf",
+    "federation.py": "0e218b2df7ba1d5ed65e0a9471246c6ec8f7f2e52a60beb93719ac571adec3b2",
+    "federated_round.py": "acb94d8413a6b3dae84923d0cdd036548c73d5cc661813f74ec9dff7126054fe",
+    "transport.py": "90276182599e824bbbbd8ee3976fcc9b906728b7dd3ade1881f9d6ef40df190a",
+    "resource_budget.py": "41d85c3afcb4900a2205f3194979572364d54c1c9a540edc305e2e8d5ad98ca1",
+    "frozen_critic.py": "8a5d717e571deed5618ffd24d8427d75827362d3cc9edd9fa190706572ea9f85",
+    "checkpoint.py": "7592cb09e7231b58ad50ecf722a400cccbbacf1a8fd7774963b2f69f6db11673"
+  },
+  "pi4b8g": {
+    "closed_loop_runtime.py": "5d65d2d8787338a48cf4c43139ce50d972e259a733133894f8e908f7c39c9a10",
+    "pipeline_worker.py": "9b8e9e518cb3af1c060f3966b0b9930ad12c49e1c9e22efddcf1f02cb719ffc8",
+    "capture.py": "1f7f5344e355b61d9211be4b184b62a6db145e6abd1a6d0c4b0cd3334cf2c606",
+    "features.py": "79581ce7fcd79992f6421447b2c7ffda75fda90ff4393f7a296c2978c14d2b69",
+    "prefix_features.py": "ccb783f24f715b6836ac594357827257aba025da03900f9e6789d85a4731042d",
+    "detectors.py": "dc99a27672ed8126f721885140a2f6bbd75c670cfef9c9a716ba02c3d89a6d88",
+    "controller.py": "b1cc3f18eeb27915de5d2febf8dca320b4b00d0767dc9d3768045967f892c0f4",
+    "engine.py": "b1fe4a33b4dcf2744d89f536b225ab7f05720610a24e1d2b2611596b00d6e999",
+    "methods.py": "d91654fa1ee315c078893fc8061b9c506e78b7d5b913d458234ddb3e50b6afcf",
+    "federation.py": "0e218b2df7ba1d5ed65e0a9471246c6ec8f7f2e52a60beb93719ac571adec3b2",
+    "federated_round.py": "acb94d8413a6b3dae84923d0cdd036548c73d5cc661813f74ec9dff7126054fe",
+    "transport.py": "90276182599e824bbbbd8ee3976fcc9b906728b7dd3ade1881f9d6ef40df190a",
+    "resource_budget.py": "41d85c3afcb4900a2205f3194979572364d54c1c9a540edc305e2e8d5ad98ca1",
+    "frozen_critic.py": "8a5d717e571deed5618ffd24d8427d75827362d3cc9edd9fa190706572ea9f85",
+    "checkpoint.py": "7592cb09e7231b58ad50ecf722a400cccbbacf1a8fd7774963b2f69f6db11673"
+  },
+  "pi5": {
+    "closed_loop_runtime.py": "5d65d2d8787338a48cf4c43139ce50d972e259a733133894f8e908f7c39c9a10",
+    "pipeline_worker.py": "9b8e9e518cb3af1c060f3966b0b9930ad12c49e1c9e22efddcf1f02cb719ffc8",
+    "capture.py": "1f7f5344e355b61d9211be4b184b62a6db145e6abd1a6d0c4b0cd3334cf2c606",
+    "features.py": "79581ce7fcd79992f6421447b2c7ffda75fda90ff4393f7a296c2978c14d2b69",
+    "prefix_features.py": "ccb783f24f715b6836ac594357827257aba025da03900f9e6789d85a4731042d",
+    "detectors.py": "dc99a27672ed8126f721885140a2f6bbd75c670cfef9c9a716ba02c3d89a6d88",
+    "controller.py": "b1cc3f18eeb27915de5d2febf8dca320b4b00d0767dc9d3768045967f892c0f4",
+    "engine.py": "b1fe4a33b4dcf2744d89f536b225ab7f05720610a24e1d2b2611596b00d6e999",
+    "methods.py": "d91654fa1ee315c078893fc8061b9c506e78b7d5b913d458234ddb3e50b6afcf",
+    "federation.py": "0e218b2df7ba1d5ed65e0a9471246c6ec8f7f2e52a60beb93719ac571adec3b2",
+    "federated_round.py": "acb94d8413a6b3dae84923d0cdd036548c73d5cc661813f74ec9dff7126054fe",
+    "transport.py": "90276182599e824bbbbd8ee3976fcc9b906728b7dd3ade1881f9d6ef40df190a",
+    "resource_budget.py": "41d85c3afcb4900a2205f3194979572364d54c1c9a540edc305e2e8d5ad98ca1",
+    "frozen_critic.py": "8a5d717e571deed5618ffd24d8427d75827362d3cc9edd9fa190706572ea9f85",
+    "checkpoint.py": "7592cb09e7231b58ad50ecf722a400cccbbacf1a8fd7774963b2f69f6db11673"
+  }
+}

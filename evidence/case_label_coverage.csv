@@ -1,0 +1,4 @@
+case,eligible,matched,positives,negatives,unknown,matched_fraction
+benign,1952,1946,0,1946,6,0.9969262295081968
+merlin,25342,25342,25000,342,0,1.0
+mirai-infection,135529,134179,133845,334,1350,0.9900390322366431

@@ -1,0 +1,61 @@
+{
+  "training": {
+    "accepted": 54,
+    "registered_attempts": 60,
+    "unsuccessful_attempts": 6,
+    "client_records": 162
+  },
+  "physical_status_counts": {
+    "VALID": 552,
+    "ABORTED_AUTHOR_DECISION": 5,
+    "EXCLUDED": 9,
+    "ABORTED_ORIGINAL_PROTOCOL": 1
+  },
+  "physical_position_counts": {
+    "pi4b": {
+      "VALID": 183,
+      "ABORTED_AUTHOR_DECISION": 3,
+      "EXCLUDED": 3
+    },
+    "pi4b8g": {
+      "VALID": 187,
+      "EXCLUDED": 2
+    },
+    "pi5": {
+      "VALID": 182,
+      "ABORTED_ORIGINAL_PROTOCOL": 1,
+      "EXCLUDED": 4,
+      "ABORTED_AUTHOR_DECISION": 2
+    }
+  },
+  "physical_valid_energy_pairs_by_count": {
+    "9": 38,
+    "8": 12,
+    "7": 4
+  },
+  "full_view": {
+    "eligible_prefix_rows": 162823,
+    "static_detector_rows": 12,
+    "simulation_rows": 729,
+    "registered_core_simulation_rows": 567,
+    "selector_control_rows": 162
+  },
+  "inference": {
+    "contrasts": 108,
+    "holm_families": 18,
+    "significant_under_0_05": {
+      "whole_board_dc_j": 5,
+      "modeled_fpr": 3,
+      "modeled_f1": 6
+    },
+    "matched_fedavg_contrasts": 18,
+    "matched_fedavg_significant": 0
+  },
+  "final_8gb_recompute": {
+    "recomputed": 187,
+    "excluded": 2,
+    "phases": 561,
+    "max_energy_difference_j": 0.0,
+    "digest_checks": 12816
+  }
+}

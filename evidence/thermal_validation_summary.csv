@@ -1,0 +1,7 @@
+board,scope,observed_lo_c,observed_hi_c,final_slope_c_min,late_mean_difference_c,forecast_endpoint_mae_c,max_within_horizon_under_c,acceptance
+pi4b,initial_independent_low_temperature_trace,35.537,39.433,,,0.6168666666666655,2.922000000000004,PASS_SCOPED_ONLINE_THERMAL
+pi4b8g,initial_independent_low_temperature_trace,36.511,41.381,,,0.698033333333333,2.4350000000000023,PASS_SCOPED_ONLINE_THERMAL
+pi5,initial_independent_low_temperature_trace,45.75,50.7,,,0.9716666666666669,2.75,PASS_SCOPED_ONLINE_THERMAL
+pi4b,later_sustained_45min_measured_trace_with_synthetic_workload,36.998,41.868,0.01211,0.03896,0.61919,2.922,PASS
+pi4b8g,later_sustained_45min_measured_trace_with_synthetic_workload,35.537,39.92,0.01126,0.01299,0.5685,2.922,PASS
+pi5,later_sustained_45min_measured_trace_with_synthetic_workload,45.2,50.7,0.14873,0.8195,0.8048,3.3,FAILED_CRITERIA

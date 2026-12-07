@@ -1,0 +1,7 @@
+method,selector,accepted_groups,client_windows_per_group,endpoint_optimizer_steps_per_group,uplink_bytes_min,uplink_bytes_max,weight_downlink_bytes_min,weight_downlink_bytes_max,mean_metered_pi5_training_replay_j
+fmaqs_shield,resource_fair,9,216,33,28295,28295,627552,627552,611.4007276629479
+fmaqs_shield,resource_no_history,9,216,33,28294,28294,627552,627552,614.5371789788993
+fmaqs_shield,uniform,9,216,33,28290,28296,627552,627552,618.4701644747211
+local_rl_no_algorithm_shield,resource_fair,9,216,33,0,0,0,0,621.6069389808287
+local_rl_shield,resource_fair,9,216,33,0,0,0,0,624.6360648650159
+matched_fedavg_shield,resource_fair,9,216,33,28290,28296,627552,627552,618.0893896681424

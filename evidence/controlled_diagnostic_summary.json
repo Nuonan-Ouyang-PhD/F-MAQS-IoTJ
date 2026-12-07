@@ -1,0 +1,47 @@
+{
+  "synthetic_visible_update_check": {
+    "input_vector_count": 8,
+    "aggregator_outcomes": {
+      "mean": {
+        "distance_to_clean_mean_l2": 1.6578254699707031,
+        "retained_vectors": 8
+      },
+      "median": {
+        "distance_to_clean_mean_l2": 2.436204195022583,
+        "retained_vectors": 8
+      },
+      "trim20": {
+        "distance_to_clean_mean_l2": 1.6812412738800049,
+        "retained_vectors": 8
+      },
+      "driftguard": {
+        "distance_to_clean_mean_l2": 2.967676877975464,
+        "retained_vectors": 4
+      }
+    },
+    "scope": "one synthetic test condition"
+  },
+  "modeled_omitted_upload_check": {
+    "checks": 36,
+    "without_quorum": 36,
+    "install_issued": 0
+  },
+  "controlled_thermal_mask_summary": {
+    "low_temperature_persistence": {
+      "local_rl_shield": 4,
+      "local_rl_no_algorithm_shield": 4
+    },
+    "bounded_forecast_and_earlier_peak": {
+      "local_rl_shield": 2,
+      "local_rl_no_algorithm_shield": 4
+    },
+    "all_rejected_by_simulated_forecasts": {
+      "local_rl_shield": 0,
+      "local_rl_no_algorithm_shield": 4
+    },
+    "common_health_stop": {
+      "health_stop": true,
+      "algorithm_decision_made": false
+    }
+  }
+}

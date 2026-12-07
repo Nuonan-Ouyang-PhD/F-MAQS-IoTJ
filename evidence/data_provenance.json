@@ -1,0 +1,226 @@
+{
+  "test_source": {
+    "doi": "10.5281/zenodo.14502760",
+    "publisher_record": "https://zenodo.org/api/records/14502760",
+    "downloaded_archive_digest_verified": false,
+    "independence_unit": "Experimental campaign. Preserve all simultaneous mirrored device captures within its group."
+  },
+  "qualified_acquisitions": [
+    {
+      "case": "benign",
+      "role": "heldout_test",
+      "scope": "QUALIFIED",
+      "views": [
+        {
+          "eligible": 398,
+          "counts": {
+            "benign": 264,
+            "malicious": 0,
+            "unknown": 0,
+            "ambiguous": 0,
+            "unmatched": 134
+          },
+          "label_match_coverage": 0.6633165829145728,
+          "scored_eligible_view": false,
+          "pcap_sha256": "2e76c0919c6369e5b7e7c681f075852270d5d44b7b1f6b800e77fb44b0e38a61",
+          "label_csv_sha256": "3f8281eeaaa4cd68173409a65f5cb97b8b39aea4b78a7b5c94eea1be15531dba",
+          "offline_view_code": null
+        },
+        {
+          "eligible": 1478,
+          "counts": {
+            "benign": 1472,
+            "malicious": 0,
+            "unknown": 0,
+            "ambiguous": 0,
+            "unmatched": 6
+          },
+          "label_match_coverage": 0.9959404600811907,
+          "scored_eligible_view": true,
+          "pcap_sha256": "17e162c978f984161710f970f1115b81f9e7c869830f12bc2153ab96497e2670",
+          "label_csv_sha256": "c834955c89c799d4fec26256974015c4e58277b129e54dda0f6577d301854f41",
+          "offline_view_code": 1
+        },
+        {
+          "eligible": 474,
+          "counts": {
+            "benign": 474,
+            "malicious": 0,
+            "unknown": 0,
+            "ambiguous": 0,
+            "unmatched": 0
+          },
+          "label_match_coverage": 1.0,
+          "scored_eligible_view": true,
+          "pcap_sha256": "1c32eff82f280eaf2ecdb23c1a636d200d52958d1bef051a9aecd2f490a2a9bf",
+          "label_csv_sha256": "5d486c77bd1ac5e0342b1aa9468e6badfb4cc5d939955c26d164e0499ea358f2",
+          "offline_view_code": 2
+        }
+      ]
+    },
+    {
+      "case": "merlin",
+      "role": "heldout_test",
+      "scope": "QUALIFIED",
+      "views": [
+        {
+          "eligible": 272,
+          "counts": {
+            "benign": 188,
+            "malicious": 0,
+            "unknown": 0,
+            "ambiguous": 0,
+            "unmatched": 84
+          },
+          "label_match_coverage": 0.6911764705882353,
+          "scored_eligible_view": false,
+          "pcap_sha256": "2ed8cbba69219df00bb7ba15a20adab9e838fb91af7aa9e81638e6cf4248e6c6",
+          "label_csv_sha256": "3f8281eeaaa4cd68173409a65f5cb97b8b39aea4b78a7b5c94eea1be15531dba",
+          "offline_view_code": null
+        },
+        {
+          "eligible": 25342,
+          "counts": {
+            "benign": 342,
+            "malicious": 25000,
+            "unknown": 0,
+            "ambiguous": 0,
+            "unmatched": 0
+          },
+          "label_match_coverage": 1.0,
+          "scored_eligible_view": true,
+          "pcap_sha256": "66e820b9f6b88eb2331a060bcc511bde298a1a154ac3c2524c1d7447d0721b45",
+          "label_csv_sha256": "5d486c77bd1ac5e0342b1aa9468e6badfb4cc5d939955c26d164e0499ea358f2",
+          "offline_view_code": 3
+        }
+      ]
+    },
+    {
+      "case": "mirai-infection",
+      "role": "heldout_test",
+      "scope": "QUALIFIED",
+      "views": [
+        {
+          "eligible": 135529,
+          "counts": {
+            "benign": 334,
+            "malicious": 133845,
+            "unknown": 1210,
+            "ambiguous": 0,
+            "unmatched": 140
+          },
+          "label_match_coverage": 0.9900390322366431,
+          "scored_eligible_view": true,
+          "pcap_sha256": "96b15e6cee19a85a3e7bd44f9112551aca1b16e8263a34bcfb9a98d984cc9940",
+          "label_csv_sha256": "3f8281eeaaa4cd68173409a65f5cb97b8b39aea4b78a7b5c94eea1be15531dba",
+          "offline_view_code": 4
+        }
+      ]
+    }
+  ],
+  "prior_benchmarks": [
+    {
+      "parent": "CTU-Honeypot-Capture-4-1",
+      "role": "TRAIN_DEVELOPMENT",
+      "status": "APPROVED_KNOWN_TRAIN_DEV_ONLY",
+      "source_asset": {
+        "source_sha256": "3fb775c0391b6ad313a3f7845e634a277b07c3f6377346c2486ba63e1c22e90c",
+        "label_sha256": "aebe40ea0e03b120265a5c7bc140dd9b0d3fe2fce65559e84776b7dd5360e71e",
+        "known_pipeline_uses": [
+          "historical detector training",
+          "critic training fixture",
+          "WiFi pilot",
+          "new fixed-action calibration"
+        ],
+        "rows": 16921
+      }
+    },
+    {
+      "parent": "CTU-Honeypot-Capture-5-1",
+      "role": "RESERVED_FINAL_TEST",
+      "status": "BLOCKED_EXPOSURE_UNKNOWN",
+      "source_asset": {
+        "source_sha256": null,
+        "label_sha256": null,
+        "known_pipeline_uses": null,
+        "rows": null
+      }
+    },
+    {
+      "parent": "CTU-Honeypot-Capture-7-1",
+      "role": "DEVELOPMENT_CALIBRATION",
+      "status": "APPROVED_KNOWN_TRAIN_DEV_ONLY",
+      "source_asset": {
+        "source_sha256": "0ec756ff0e26fc6c7d985178a35206bd7bc5b8a33cc5c7a23d6bb0b103db2a2a",
+        "label_sha256": "fb37fb38393c48b064d3afd373b075ffe31063d4924a2df1c5d13fc490b830cc",
+        "known_pipeline_uses": [
+          "historical detector validation/model diagnostics"
+        ],
+        "rows": 6527
+      }
+    },
+    {
+      "parent": "CTU-IoT-Malware-Capture-1-1",
+      "role": "TRAIN_DEVELOPMENT",
+      "status": "APPROVED_KNOWN_TRAIN_DEV_ONLY",
+      "source_asset": {
+        "source_sha256": "8ebcd17af4e2d20b1cf7ad564760756f457a80b791a0757a2b1a624b2724969c",
+        "label_sha256": "953e8c27a9b2fcfc2776aa136baf9249e6dde4cf752b9192ac7ca0e63b86e232",
+        "known_pipeline_uses": [
+          "historical detector training",
+          "critic training fixture",
+          "WiFi pilot"
+        ],
+        "rows": 2280
+      }
+    },
+    {
+      "parent": "CTU-IoT-Malware-Capture-3-1",
+      "role": "DEVELOPMENT_CALIBRATION",
+      "status": "APPROVED_KNOWN_TRAIN_DEV_ONLY",
+      "source_asset": {
+        "source_sha256": "c674dc0c8d584fa66e6f00c60df973c5fbacad551c850a76d75ec9952641d00b",
+        "label_sha256": "9851009bbca03e15089fa1a356dd4b5eee4a98161a51703626058a0b507f50d0",
+        "known_pipeline_uses": [
+          "historical detector validation/model diagnostics"
+        ],
+        "rows": 398
+      }
+    },
+    {
+      "parent": "CTU-IoT-Malware-Capture-34-1",
+      "role": "RESERVED_FINAL_TEST",
+      "status": "BLOCKED_EXPOSURE_UNKNOWN",
+      "source_asset": {
+        "source_sha256": null,
+        "label_sha256": null,
+        "known_pipeline_uses": null,
+        "rows": null
+      }
+    },
+    {
+      "parent": "CTU-IoT-Malware-Capture-8-1",
+      "role": "RESERVED_FINAL_TEST",
+      "status": "BLOCKED_EXPOSURE_UNKNOWN",
+      "source_asset": {
+        "source_sha256": null,
+        "label_sha256": null,
+        "known_pipeline_uses": null,
+        "rows": null
+      }
+    }
+  ],
+  "test_parents_released_from_prior_benchmarks": [],
+  "scoring_protocol": "Compute separate case metrics and matched-label coverage; views and repeated replays are nested within parent.",
+  "training_fit_scope": "Only the approved two-parent development corpus. Held-out scoring remains disabled.",
+  "historical_scope": "UNSW-NB15 and ToN-IoT require independent parent qualification and source-label alignment. Archived assets do not document their final test eligibility.",
+  "prior_dataset_partition": {
+    "dataset": "Aposemat IoT-23 v1.0.0",
+    "official_source": "https://www.stratosphereips.org/datasets-iot23",
+    "recorded_archive_sha256": "ced07fb52b0fdeef9b44c65682490f67c1b1477c92feefbc80c44a2062351f35",
+    "roles_locked_for_development": true,
+    "final_test_release": "BLOCKED_PENDING_QUALIFICATION",
+    "reservation_rule": "Never read reserved captures for training, validation, tuning, or pilot replay. Keep original parents together with every shard and repair even if a derivative name differs.",
+    "sealed_split_sha256": "cd72512d99e334ba25ad6bb84a4b553640e77c55a3e926f78b0efcc9bdad9ee9"
+  }
+}

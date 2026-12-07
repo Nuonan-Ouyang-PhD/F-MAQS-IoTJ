@@ -1,0 +1,335 @@
+[
+  {
+    "meter_position": "pi4b",
+    "slot": 2,
+    "case": "merlin",
+    "method": "local_rl_no_algorithm_shield",
+    "seed": 101,
+    "run": "20261205T180033_compact_resource_pi4b_101_local_rl_no_algorithm_shield_merlin",
+    "status": "ABORTED_AUTHOR_DECISION",
+    "reason": "VALIDATED_TEMPERATURE_RANGE_GATE",
+    "original_status": "PAUSED",
+    "energy_j": null,
+    "temperature_at_stop_c": null,
+    "temperature_boundary_crossed": null,
+    "partial_valid_samples": 91,
+    "approval": {
+      "local_project_relative_path": "evidence/compact_pi4b_slot02_approval.json",
+      "sha256": "f5598c2803c8defd722f909c41e26f549d97051a2ec9c85016bcff079b0e3c03"
+    },
+    "raw_outcome": {
+      "local_project_relative_path": "runs/20261205T180033_compact_resource_pi4b_101_local_rl_no_algorithm_shield_merlin/episode_outcome.json",
+      "sha256": "9bf5a63c654905f361b4487b3b4073cc8f680ef093be9614127a6260d7a27673"
+    },
+    "episode_not_replaced": true
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 3,
+    "case": "mirai-infection",
+    "method": "local_rl_no_algorithm_shield",
+    "seed": 101,
+    "run": "20261205T180426_compact_resource_pi4b_101_local_rl_no_algorithm_shield_mirai-infection",
+    "status": "ABORTED_AUTHOR_DECISION",
+    "reason": "VALIDATED_TEMPERATURE_RANGE_GATE",
+    "original_status": "PAUSED",
+    "energy_j": null,
+    "temperature_at_stop_c": null,
+    "temperature_boundary_crossed": null,
+    "partial_valid_samples": 841,
+    "approval": {
+      "local_project_relative_path": "evidence/compact_pi4b_slot03_disposition.json",
+      "sha256": "b177ee799a613d582a4c8b07dac3f31932bb249800721003c78c2dbd817aab3c"
+    },
+    "raw_outcome": {
+      "local_project_relative_path": "runs/20261205T180426_compact_resource_pi4b_101_local_rl_no_algorithm_shield_mirai-infection/episode_outcome.json",
+      "sha256": "8a221ec51b8fa3c465c4279a7d2cf6b03553d0c3d1e32a275ea6e31861446e16"
+    },
+    "episode_not_replaced": true
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 41,
+    "case": "merlin",
+    "method": "fixed_high_quality",
+    "seed": 102,
+    "run": "20261206T022115_compact_resource_pi4b_102_fixed_high_quality_merlin",
+    "status": "EXCLUDED",
+    "reason": "PRE_REGISTERED_UDP_RECEIVE_FAILURE",
+    "original_status": "EXCLUDED",
+    "energy_j": null,
+    "temperature_at_stop_c": null,
+    "temperature_boundary_crossed": null,
+    "partial_valid_samples": null,
+    "approval": null,
+    "raw_outcome": {
+      "local_project_relative_path": "runs/20261206T022115_compact_resource_pi4b_102_fixed_high_quality_merlin/episode_outcome.json",
+      "sha256": "342f43223cc1a0ea65838b78a9c65dec53d9f887d36e66b75b21f3abb37981c6"
+    },
+    "episode_not_replaced": true
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 53,
+    "case": "merlin",
+    "method": "fixed_low_cost",
+    "seed": 103,
+    "run": "20261206T030508_compact_resource_pi4b_103_fixed_low_cost_merlin",
+    "status": "EXCLUDED",
+    "reason": "PRE_REGISTERED_UDP_RECEIVE_FAILURE",
+    "original_status": "EXCLUDED",
+    "energy_j": null,
+    "temperature_at_stop_c": null,
+    "temperature_boundary_crossed": null,
+    "partial_valid_samples": null,
+    "approval": null,
+    "raw_outcome": {
+      "local_project_relative_path": "runs/20261206T030508_compact_resource_pi4b_103_fixed_low_cost_merlin/episode_outcome.json",
+      "sha256": "d9eb3c8efb4408e2b8375eed93b13fd0a8852b2d362f14d6a8302958bf9fffd1"
+    },
+    "episode_not_replaced": true
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 84,
+    "case": "mirai-infection",
+    "method": "fixed_low_cost",
+    "seed": 104,
+    "run": "20261206T050357_compact_resource_pi4b_104_fixed_low_cost_mirai-infection",
+    "status": "ABORTED_AUTHOR_DECISION",
+    "reason": "VALIDATED_TEMPERATURE_RANGE_GATE",
+    "original_status": "PAUSED",
+    "energy_j": null,
+    "temperature_at_stop_c": null,
+    "temperature_boundary_crossed": null,
+    "partial_valid_samples": 2491,
+    "approval": {
+      "local_project_relative_path": "evidence/compact_pi4b_slot84_approval.json",
+      "sha256": "de70f9601d0e68062a6bd8ce83fb8e516c996f57aa9481e66edb6c40376f8a5b"
+    },
+    "raw_outcome": {
+      "local_project_relative_path": "runs/20261206T050357_compact_resource_pi4b_104_fixed_low_cost_mirai-infection/episode_outcome.json",
+      "sha256": "b0af2e43e3d540159c0005fbf54e939c170a54927c2f64ab92b9d4088b64817c"
+    },
+    "episode_not_replaced": true
+  },
+  {
+    "meter_position": "pi4b",
+    "slot": 134,
+    "case": "merlin",
+    "method": "fmaqs_shield",
+    "seed": 107,
+    "run": "20261206T121630_compact_resource_pi4b_107_fmaqs_shield_merlin",
+    "status": "EXCLUDED",
+    "reason": "PRE_REGISTERED_UDP_RECEIVE_FAILURE",
+    "original_status": "EXCLUDED",
+    "energy_j": null,
+    "temperature_at_stop_c": null,
+    "temperature_boundary_crossed": null,
+    "partial_valid_samples": null,
+    "approval": null,
+    "raw_outcome": {
+      "local_project_relative_path": "runs/20261206T121630_compact_resource_pi4b_107_fmaqs_shield_merlin/episode_outcome.json",
+      "sha256": "6270cbfc3d0169ec6f888cc6c29bdec3995704c7062f6e11a33cf4824669763b"
+    },
+    "episode_not_replaced": true
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 107,
+    "case": "merlin",
+    "method": "rule_shield",
+    "seed": 106,
+    "run": "20261207T011833_compact_resource_pi4b8g_106_rule_shield_merlin",
+    "status": "EXCLUDED",
+    "reason": "PRE_REGISTERED_UDP_RECEIVE_FAILURE",
+    "original_status": "EXCLUDED",
+    "energy_j": null,
+    "temperature_at_stop_c": null,
+    "temperature_boundary_crossed": null,
+    "partial_valid_samples": null,
+    "approval": null,
+    "raw_outcome": {
+      "local_project_relative_path": "runs/20261207T011833_compact_resource_pi4b8g_106_rule_shield_merlin/episode_outcome.json",
+      "sha256": "04411495782766526282de7e348f3bb42438c2e312d45d7a031949ba97a0905d"
+    },
+    "episode_not_replaced": true
+  },
+  {
+    "meter_position": "pi4b8g",
+    "slot": 184,
+    "case": "benign",
+    "method": "fixed_high_quality",
+    "seed": 109,
+    "run": "20261207T061410_compact_resource_pi4b8g_109_fixed_high_quality_benign",
+    "status": "EXCLUDED",
+    "reason": "PRE_REGISTERED_UDP_RECEIVE_FAILURE",
+    "original_status": "EXCLUDED",
+    "energy_j": null,
+    "temperature_at_stop_c": null,
+    "temperature_boundary_crossed": null,
+    "partial_valid_samples": null,
+    "approval": null,
+    "raw_outcome": {
+      "local_project_relative_path": "runs/20261207T061410_compact_resource_pi4b8g_109_fixed_high_quality_benign/episode_outcome.json",
+      "sha256": "29eae90a03e26abfd436391591484ced735dbfec610550eefbfc0f5f5cab1b53"
+    },
+    "episode_not_replaced": true
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 29,
+    "case": "merlin",
+    "method": "fixed_low_cost",
+    "seed": 102,
+    "run": "20261204T190318_compact_resource_pi5_102_fixed_low_cost_merlin",
+    "status": "ABORTED_ORIGINAL_PROTOCOL",
+    "reason": "TCP_CONTROL_REPLY_TIMEOUT",
+    "original_status": "PAUSED",
+    "energy_j": null,
+    "temperature_at_stop_c": null,
+    "temperature_boundary_crossed": null,
+    "partial_valid_samples": null,
+    "approval": {
+      "local_project_relative_path": "evidence/compact_pi5_slot29_approval.json",
+      "sha256": "467f2806ecd247505848ee6623e75fcddbcaceb582113d253d66c8ed7f3bf537"
+    },
+    "raw_outcome": {
+      "local_project_relative_path": "runs/20261204T190318_compact_resource_pi5_102_fixed_low_cost_merlin/episode_outcome.json",
+      "sha256": "ec088b851899ea322dfe8a55c58199ef0b61a4eaa5ca245c5cbe72bc1b15ad83"
+    },
+    "episode_not_replaced": true
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 42,
+    "case": "mirai-infection",
+    "method": "fixed_high_quality",
+    "seed": 102,
+    "run": "20261204T215911_compact_resource_pi5_102_fixed_high_quality_mirai-infection",
+    "status": "EXCLUDED",
+    "reason": "PRE_REGISTERED_POWER_COVERAGE_FAILURE",
+    "original_status": "EXCLUDED",
+    "energy_j": null,
+    "temperature_at_stop_c": null,
+    "temperature_boundary_crossed": null,
+    "partial_valid_samples": null,
+    "approval": null,
+    "raw_outcome": {
+      "local_project_relative_path": "runs/20261204T215911_compact_resource_pi5_102_fixed_high_quality_mirai-infection/episode_outcome.json",
+      "sha256": "5da93f79413780d0c0ca46cecab74d024e79a118da33eb7ec9edf07966e46f6c"
+    },
+    "episode_not_replaced": true
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 100,
+    "case": "benign",
+    "method": "rule_shield",
+    "seed": 105,
+    "run": "20261205T014040_compact_resource_pi5_105_rule_shield_benign",
+    "status": "EXCLUDED",
+    "reason": "PRE_REGISTERED_UDP_RECEIVE_FAILURE",
+    "original_status": "EXCLUDED",
+    "energy_j": null,
+    "temperature_at_stop_c": null,
+    "temperature_boundary_crossed": null,
+    "partial_valid_samples": null,
+    "approval": null,
+    "raw_outcome": {
+      "local_project_relative_path": "runs/20261205T014040_compact_resource_pi5_105_rule_shield_benign/episode_outcome.json",
+      "sha256": "9dd9ca9ce49bae1d3e2ffa49a41b65d3c627d0411c130e69d82427c21c808d6d"
+    },
+    "episode_not_replaced": true
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 158,
+    "case": "merlin",
+    "method": "local_rl_no_algorithm_shield",
+    "seed": 108,
+    "run": "20261205T052107_compact_resource_pi5_108_local_rl_no_algorithm_shield_merlin",
+    "status": "EXCLUDED",
+    "reason": "PRE_REGISTERED_UDP_RECEIVE_FAILURE",
+    "original_status": "EXCLUDED",
+    "energy_j": null,
+    "temperature_at_stop_c": null,
+    "temperature_boundary_crossed": null,
+    "partial_valid_samples": null,
+    "approval": null,
+    "raw_outcome": {
+      "local_project_relative_path": "runs/20261205T052107_compact_resource_pi5_108_local_rl_no_algorithm_shield_merlin/episode_outcome.json",
+      "sha256": "5f77ab13e09af8ecafd762902c9b10ff432df46a81ffa911326dbdb37cb61110"
+    },
+    "episode_not_replaced": true
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 173,
+    "case": "merlin",
+    "method": "fixed_low_cost",
+    "seed": 109,
+    "run": "20261205T061826_compact_resource_pi5_109_fixed_low_cost_merlin",
+    "status": "ABORTED_AUTHOR_DECISION",
+    "reason": "VALIDATED_TEMPERATURE_RANGE_GATE",
+    "original_status": "PAUSED",
+    "energy_j": null,
+    "temperature_at_stop_c": null,
+    "temperature_boundary_crossed": null,
+    "partial_valid_samples": null,
+    "approval": {
+      "local_project_relative_path": "evidence/compact_pi5_slot173_approval.json",
+      "sha256": "e0810a17f26acd2bb7eafc08a0edc6ce882b0a45942d849b84fa7009d4242597"
+    },
+    "raw_outcome": {
+      "local_project_relative_path": "runs/20261205T061826_compact_resource_pi5_109_fixed_low_cost_merlin/episode_outcome.json",
+      "sha256": "1517ca7eaf1a3f3bac01f4e7d360839695642bf8b9aa509a291364e9026645dd"
+    },
+    "episode_not_replaced": true
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 174,
+    "case": "mirai-infection",
+    "method": "fixed_low_cost",
+    "seed": 109,
+    "run": "20261205T085308_compact_resource_pi5_109_fixed_low_cost_mirai-infection",
+    "status": "ABORTED_AUTHOR_DECISION",
+    "reason": "VALIDATED_TEMPERATURE_RANGE_GATE",
+    "original_status": "PAUSED",
+    "energy_j": null,
+    "temperature_at_stop_c": null,
+    "temperature_boundary_crossed": null,
+    "partial_valid_samples": 1321,
+    "approval": {
+      "local_project_relative_path": "evidence/compact_pi5_slot174_approval.json",
+      "sha256": "5843475356f1d5f8e0917a287f3ea144e072e3a6a83f0839b0537260fc5b24cc"
+    },
+    "raw_outcome": {
+      "local_project_relative_path": "runs/20261205T085308_compact_resource_pi5_109_fixed_low_cost_mirai-infection/episode_outcome.json",
+      "sha256": "91df76f16b3d88140d652c59c9d8afe9f1eb53026838889a49f429e3b0c3bc4d"
+    },
+    "episode_not_replaced": true
+  },
+  {
+    "meter_position": "pi5",
+    "slot": 189,
+    "case": "mirai-infection",
+    "method": "rule_shield",
+    "seed": 109,
+    "run": "20261205T142219_compact_resource_pi5_109_rule_shield_mirai-infection",
+    "status": "EXCLUDED",
+    "reason": "PRE_REGISTERED_UDP_RECEIVE_FAILURE",
+    "original_status": "EXCLUDED",
+    "energy_j": null,
+    "temperature_at_stop_c": null,
+    "temperature_boundary_crossed": null,
+    "partial_valid_samples": null,
+    "approval": null,
+    "raw_outcome": {
+      "local_project_relative_path": "runs/20261205T142219_compact_resource_pi5_109_rule_shield_mirai-infection/episode_outcome.json",
+      "sha256": "3714dd1b8868d3c8727e8fe11186a6f225dbbdbf55bae553e744cbdd98f8e996"
+    },
+    "episode_not_replaced": true
+  }
+]

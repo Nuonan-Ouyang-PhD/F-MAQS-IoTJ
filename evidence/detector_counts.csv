@@ -1,0 +1,13 @@
+case,detector,eligible,unknown,tp,fn,fp,tn
+benign,TinyDL,1952,6,0,0,12,1934
+benign,FFNN,1952,6,0,0,12,1934
+benign,CNN,1952,6,0,0,12,1934
+benign,FISVDD,1952,6,0,0,120,1826
+merlin,TinyDL,25342,0,10000,15000,0,342
+merlin,FFNN,25342,0,15000,10000,0,342
+merlin,CNN,25342,0,15000,10000,0,342
+merlin,FISVDD,25342,0,25000,0,9,333
+mirai-infection,TinyDL,135529,1350,62262,71583,0,334
+mirai-infection,FFNN,135529,1350,62261,71584,0,334
+mirai-infection,CNN,135529,1350,56450,77395,0,334
+mirai-infection,FISVDD,135529,1350,132422,1423,0,334
