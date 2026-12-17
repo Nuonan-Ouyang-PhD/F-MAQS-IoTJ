@@ -1,0 +1,58 @@
+% Standalone vector artwork. All coordinates are in PDF points (bp).
+\documentclass{article}
+\renewcommand{\rmdefault}{cmr}
+\renewcommand{\sfdefault}{cmss}
+\usepackage[OT1]{fontenc}
+\usepackage[paperwidth=514bp,paperheight=155bp,margin=0pt,noheadfoot]{geometry}
+\usepackage{tikz}
+% Scalable text for small labels.
+\DeclareFontShape{OT1}{cmss}{m}{n}{<->cmss10}{}
+\DeclareFontShape{OT1}{cmss}{bx}{n}{<->cmssbx10}{}
+\pagestyle{empty}
+\newcommand{\sizeat}[1]{\sffamily\fontsize{#1bp}{11bp}\selectfont}
+\begin{document}
+\noindent\begin{tikzpicture}[x=1bp,y=1bp,every node/.style={inner sep=0pt,outer sep=0pt,font=\sizeat{8.5}}]
+\path[use as bounding box] (0,0) rectangle (514,155);
+\begin{pgfinterruptboundingbox}
+
+\definecolor{ink}{HTML}{142F40}
+\definecolor{training}{HTML}{005C60}
+\definecolor{muted}{HTML}{384A54}
+\definecolor{surface}{HTML}{F4F6F9}
+\definecolor{edge}{HTML}{768995}
+\definecolor{wash}{HTML}{E8F4F3}
+\tikzset{feedback/.style={->,>=latex,line width=.92bp,muted},
+         update/.style={feedback,training,dash pattern=on 3bp off 2bp}}
+% Left, bottom, width, heading, detail, heading color, border, fill.
+\newcommand{\stage}[8]{
+  \draw[draw=#7,fill=#8,line width=.68bp] (#1,#2) rectangle ++(#3,32);
+  \node[anchor=base,#6,font=\sizeat{8.7}\bfseries] at ({#1+#3/2},{#2+19.8}) {#4};
+  \node[anchor=base,muted,font=\sizeat{8}] at ({#1+#3/2},{#2+7}) {#5};
+}
+\begin{scope}[every node/.append style={anchor=base west,ink,font=\sizeat{8.6}}]
+\node at (2,145) {\bfseries ON EACH ENDPOINT};
+\node at (123,145) {One scheduling decision every 3 s};
+\node at (344,145) {One decision per eligible packet};
+\node[training] at (2,65) {\bfseries TRAINING ONLY};
+\node at (120,65) {Two rounds per training group};
+\node at (328,65) {Labels for t arrive after window t + 2};
+\end{scope}
+\stage{2}{103}{106}{State and forecast}{39 inputs at window start}{ink}{edge}{surface}
+\stage{126}{103}{117}{Admissible actions}{Filter by predicted costs}{ink}{edge}{surface}
+\stage{261}{103}{103}{Detector selection}{Critic and fallback}{ink}{edge}{surface}
+\stage{382}{103}{130}{Prefix classification}{One fixed detector per window}{ink}{edge}{surface}
+\foreach \xx in {108,243,364} \draw[feedback] (\xx,119) -- ++(17,0);
+\draw[feedback] (446,103) -- (446,85) -- (55,85) -- (55,102);
+\node[anchor=base west,muted,font=\sizeat{8.1}] at (97,89)
+  {Observed latency, estimated cost, confidence and available label history};
+\stage{2}{23}{125}{Coordinator}{Screen and average updates}{training}{training}{wash}
+\stage{161}{23}{139}{Local critic optimization}{Use ready transitions only}{training}{training}{wash}
+\stage{333}{23}{179}{Delayed reward and replay}{Bind next state and mask before sampling}{training}{training}{wash}
+\draw[update] (333,39) -- (301,39);
+\draw[update] (161,39) -- (128,39);
+\draw[update] (64,23) -- (64,9) -- (231,9) -- (231,22);
+\node[anchor=base west,training,font=\sizeat{8}] at (250,6)
+  {Install on all three clients, then retain final local updates};
+\end{pgfinterruptboundingbox}
+\end{tikzpicture}
+\end{document}

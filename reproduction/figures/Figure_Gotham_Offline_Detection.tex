@@ -1,0 +1,88 @@
+% Standalone vector artwork. All coordinates are in PDF points (bp).
+\documentclass{article}
+\renewcommand{\rmdefault}{cmr}
+\renewcommand{\sfdefault}{cmss}
+\usepackage[OT1]{fontenc}
+\usepackage[paperwidth=515.52bp,paperheight=246bp,margin=0pt,noheadfoot]{geometry}
+\usepackage{tikz}
+% Scalable text for small labels.
+\DeclareFontShape{OT1}{cmss}{m}{n}{<->cmss10}{}
+\DeclareFontShape{OT1}{cmss}{bx}{n}{<->cmssbx10}{}
+\pagestyle{empty}
+\newcommand{\sizeat}[1]{\sffamily\fontsize{#1bp}{11bp}\selectfont}
+\begin{document}
+\noindent\begin{tikzpicture}[x=1bp,y=1bp,every node/.style={inner sep=0pt,outer sep=0pt,font=\sizeat{8.5}}]
+\path[use as bounding box] (0,0) rectangle (515.52,246);
+\begin{pgfinterruptboundingbox}
+
+\color{black!90}
+% Glyphs with constant physical dimensions, including at the two axis endpoints.
+\newcommand{\ringmark}[2]{\draw[fill=white,line width=.75bp] (#1,#2) circle[radius=3bp];}
+\newcommand{\boxmark}[2]{\draw[fill=black!80,line width=.65bp] (#1,#2) ++(-3,-3) rectangle ++(6,6);}
+\newcommand{\trimark}[2]{\draw[fill=white,line width=.75bp] (#1,#2) ++(0,3.6) -- ++(3.4,-6.25) -- ++(-6.8,0) -- cycle;}
+\newcommand{\legenditem}[4]{#1{#2}{#3}\node[anchor=west] at ({#2+9},#3) {#4};}
+\newcommand{\noteat}[3]{\node[anchor=base west,font=\sizeat{8}] at (#1,#2) {#3};}
+
+\node[anchor=base west,font=\sizeat{11}\bfseries] at (20,225) {A\quad Detection rate};
+\node[anchor=base west,font=\sizeat{11}\bfseries] at (270,225) {B\quad False-positive rate};
+\foreach \xx in {65,315}{
+  \foreach \yy in {208,178,148,118,88} \draw[black!15,line width=.4bp] (\xx,\yy) -- ++(177,0);
+  \foreach \vv in {0,25,50,75,100}{
+    \draw[black!25,line width=.4bp] ({\xx+1.77*\vv},88) -- ++(0,120);
+    \node[anchor=base] at ({\xx+1.77*\vv},75) {\vv\%};
+  }
+  \foreach \yy/\labeltext in {193/TinyDL,163/FFNN,133/CNN,103/FISVDD}
+    \node[anchor=east] at ({\xx-10},\yy) {\labeltext};
+}
+% detector_counts.csv. Left axis origin, lane height, glyph, percentage (100 times the exact count ratio).
+\newcommand{\ratepoint}[4]{#3{{#1+1.77*(#4)}}{#2}}
+% merlin / TinyDL / TP 10000/25000
+\ratepoint{65}{193}{\boxmark}{40.0}
+% merlin / FFNN / TP 15000/25000
+\ratepoint{65}{163}{\boxmark}{60.0}
+% merlin / CNN / TP 15000/25000
+\ratepoint{65}{133}{\boxmark}{60.0}
+% merlin / FISVDD / TP 25000/25000
+\ratepoint{65}{103}{\boxmark}{100.0}
+% mirai-infection / TinyDL / TP 62262/133845
+\ratepoint{65}{184}{\trimark}{46.51798722402779}
+% mirai-infection / FFNN / TP 62261/133845
+\ratepoint{65}{154}{\trimark}{46.517240091150214}
+% mirai-infection / CNN / TP 56450/133845
+\ratepoint{65}{124}{\trimark}{42.17565093951959}
+% mirai-infection / FISVDD / TP 132422/133845
+\ratepoint{65}{94}{\trimark}{98.93682991520042}
+% benign / TinyDL / FP 12/1946
+\ratepoint{315}{202}{\ringmark}{0.6166495375128469}
+% benign / FFNN / FP 12/1946
+\ratepoint{315}{172}{\ringmark}{0.6166495375128469}
+% benign / CNN / FP 12/1946
+\ratepoint{315}{142}{\ringmark}{0.6166495375128469}
+% benign / FISVDD / FP 120/1946
+\ratepoint{315}{112}{\ringmark}{6.166495375128469}
+% merlin / TinyDL / FP 0/342
+\ratepoint{315}{193}{\boxmark}{0.0}
+% merlin / FFNN / FP 0/342
+\ratepoint{315}{163}{\boxmark}{0.0}
+% merlin / CNN / FP 0/342
+\ratepoint{315}{133}{\boxmark}{0.0}
+% merlin / FISVDD / FP 9/342
+\ratepoint{315}{103}{\boxmark}{2.6315789473684212}
+% mirai-infection / TinyDL / FP 0/334
+\ratepoint{315}{184}{\trimark}{0.0}
+% mirai-infection / FFNN / FP 0/334
+\ratepoint{315}{154}{\trimark}{0.0}
+% mirai-infection / CNN / FP 0/334
+\ratepoint{315}{124}{\trimark}{0.0}
+% mirai-infection / FISVDD / FP 0/334
+\ratepoint{315}{94}{\trimark}{0.0}
+
+\legenditem{\ringmark}{171.27}{52}{Normal}
+\legenditem{\boxmark}{230.67}{52}{Merlin}
+\legenditem{\trimark}{285.81}{52}{Mirai infection}
+\noteat{20}{33}{Label coverage (matched / eligible prefixes). Normal 1,946/1,952, Merlin 25,342/25,342, Mirai infection 134,179/135,529.}
+\noteat{20}{21}{Normal pools two device views within one acquisition. It has no matched positives, so detection rate is N/A.}
+\noteat{20}{9}{Rates use uniquely matched labels and describe the three named Gotham acquisitions.}
+\end{pgfinterruptboundingbox}
+\end{tikzpicture}
+\end{document}

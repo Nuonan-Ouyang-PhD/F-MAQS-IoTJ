@@ -1,0 +1,73 @@
+% Standalone vector artwork. All coordinates are in PDF points (bp).
+\documentclass{article}
+\renewcommand{\rmdefault}{cmr}
+\renewcommand{\sfdefault}{cmss}
+\usepackage[OT1]{fontenc}
+\usepackage[paperwidth=515.52bp,paperheight=310bp,margin=0pt,noheadfoot]{geometry}
+\usepackage{tikz}
+% Scalable text for small labels.
+\DeclareFontShape{OT1}{cmss}{m}{n}{<->cmss10}{}
+\DeclareFontShape{OT1}{cmss}{bx}{n}{<->cmssbx10}{}
+\pagestyle{empty}
+\newcommand{\sizeat}[1]{\sffamily\fontsize{#1bp}{11bp}\selectfont}
+\begin{document}
+\noindent\begin{tikzpicture}[x=1bp,y=1bp,every node/.style={inner sep=0pt,outer sep=0pt,font=\sizeat{8.5}}]
+\path[use as bounding box] (0,0) rectangle (515.52,310);
+\begin{pgfinterruptboundingbox}
+
+\color{black!90}
+% Glyphs with constant physical dimensions, including at the two axis endpoints.
+\newcommand{\ringmark}[2]{\draw[fill=white,line width=.75bp] (#1,#2) circle[radius=2.6bp];}
+\newcommand{\boxmark}[2]{\draw[fill=black!80,line width=.65bp] (#1,#2) ++(-2.6,-2.6) rectangle ++(5.2,5.2);}
+\newcommand{\trimark}[2]{\draw[fill=white,line width=.75bp] (#1,#2) ++(0,3) -- ++(3,-5.35) -- ++(-6,0) -- cycle;}
+\newcommand{\legenditem}[4]{#1{#2}{#3}\node[anchor=west] at ({#2+9},#3) {#4};}
+\newcommand{\noteat}[3]{\node[anchor=base west,font=\sizeat{8}] at (#1,#2) {#3};}
+
+\node[anchor=base west,font=\sizeat{13}\bfseries] at (18,290) {Policy simulation of full-view mean F1};
+\node[anchor=base west,font=\sizeat{10}\bfseries] at (165,267) {A\quad Merlin};
+\node[anchor=base west,font=\sizeat{10}\bfseries] at (346,267) {B\quad Mirai infection};
+\foreach \xx in {165,346}{
+  \foreach \ii in {0,...,7} \draw[black!15,line width=.4bp] (\xx,{252.5-23*\ii}) -- ++(148,0);
+  \foreach \vv in {0,0.25,0.50,0.75,1.00}{
+    \draw[black!25,line width=.4bp] ({\xx+148*\vv},91.5) -- ++(0,161);
+    \node[anchor=base,font=\sizeat{8}] at ({\xx+148*\vv},81) {\vv};
+  }
+}
+% simulation_trials.csv. Left axis origin, center height, means for 4 GB, 8 GB and Pi5.
+\newcommand{\means}[5]{
+  \ringmark{{#1+148*(#3)}}{{#2+7.5}}
+  \boxmark{{#1+148*(#4)}}{#2}
+  \trimark{{#1+148*(#5)}}{{#2-7.5}}
+}
+\node[anchor=east] at (154,241) {Fixed low cost};
+\means{165}{241}{0.9998200323941691}{0.9998200323941691}{0.9998200323941691}
+\means{346}{241}{0.9946557402907608}{0.9946557402907608}{0.9946557402907608}
+\node[anchor=east] at (154,218) {Fixed high quality};
+\means{165}{218}{0.5714285714285714}{0.5714285714285714}{0.5714285714285714}
+\means{346}{218}{0.6349798834309841}{0.6349798834309841}{0.6349798834309841}
+\node[anchor=east] at (154,195) {Rule shield};
+\means{165}{195}{0.5714285714285714}{0.5714285714285714}{0.5714285714285714}
+\means{346}{195}{0.6349798834309841}{0.6349798834309841}{0.6349798834309841}
+\node[anchor=east] at (154,172) {Local RL without algorithmic shield};
+\means{165}{172}{0.6706349206349206}{0.6706349206349206}{0.6704227915825602}
+\means{346}{172}{0.6164499913967288}{0.6167197320066244}{0.6161710525870671}
+\node[anchor=east] at (154,149) {Local RL with shield};
+\means{165}{149}{0.6706349206349206}{0.6705271982611921}{0.6704227915825602}
+\means{346}{149}{0.6164499913967288}{0.6167542557752443}{0.6161619847973205}
+\node[anchor=east] at (154,126) {Matched FedAvg with shield};
+\means{165}{126}{0.693877468088713}{0.6870048577918639}{0.690213256635353}
+\means{346}{126}{0.6332964334992514}{0.6329110417763532}{0.6410104531565757}
+\node[anchor=east] at (154,103) {F-MAQS with shield};
+\means{165}{103}{0.6838739318317263}{0.6793977643953355}{0.6813451792209483}
+\means{346}{103}{0.6306161186434269}{0.6283048314987054}{0.6334241824696801}
+
+\node[anchor=west] at (109,60.8) {Modeled board configuration};
+\legenditem{\ringmark}{233.0353}{60.8}{Pi4B 4 GB}
+\legenditem{\boxmark}{299}{60.8}{Pi4B 8 GB}
+\legenditem{\trimark}{365.606}{60.8}{Pi5 4 GB}
+\noteat{18}{38}{Each point is the mean full-view F1 for one acquisition, method and modeled board configuration.}
+\noteat{18}{26}{All points include the same nine complete registered seeds (101-109).}
+\noteat{18}{14}{The results describe policy simulation for the Merlin and Mirai infection acquisitions.}
+\end{pgfinterruptboundingbox}
+\end{tikzpicture}
+\end{document}
